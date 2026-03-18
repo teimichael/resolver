@@ -1,0 +1,3836 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 7,
+            "message": "Found more than One contract per file. 18 contracts found!",
+            "name": "one-contract-per-file"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.24 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @title tag in contract 'ERC20'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @author tag in contract 'ERC20'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in contract 'ERC20'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @notice tag in function 'totalSupply'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @return tag in function 'totalSupply'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Mismatch in @return names for function 'totalSupply'. Expected: [supply], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 46,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @param tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Mismatch in @param names for function 'balanceOf'. Expected: [who], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @return tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Mismatch in @return names for function 'balanceOf'. Expected: [value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 57,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Missing @notice tag in function 'allowance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Missing @param tag in function 'allowance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Mismatch in @param names for function 'allowance'. Expected: [owner, spender], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Missing @return tag in function 'allowance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Mismatch in @return names for function 'allowance'. Expected: [_allowance], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 76,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @notice tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @param tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Mismatch in @param names for function 'transfer'. Expected: [to, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @return tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Mismatch in @return names for function 'transfer'. Expected: [ok], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 36,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Missing @notice tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Missing @param tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Mismatch in @param names for function 'transferFrom'. Expected: [from, to, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Missing @return tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Mismatch in @return names for function 'transferFrom'. Expected: [ok], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 54,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Missing @notice tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Missing @param tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Mismatch in @param names for function 'approve'. Expected: [spender, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Missing @return tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Mismatch in @return names for function 'approve'. Expected: [ok], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 40,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "Missing @notice tag in event 'Transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "Missing @param tag in event 'Transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "Mismatch in @param names for event 'Transfer'. Expected: [from, to, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "GC: [value] on Event [Transfer] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 63,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @notice tag in event 'Approval'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @param tag in event 'Approval'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Mismatch in @param names for event 'Approval'. Expected: [owner, spender, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "GC: [value] on Event [Approval] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 69,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Missing @author tag in contract 'Ownable'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Missing @notice tag in contract 'Ownable'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Missing @notice tag in variable 'owner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Missing @notice tag in function 'Ownable'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Constructors should use the new constructor keyword.",
+            "name": "constructor-syntax"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 44,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Missing @notice tag in function 'transferOwnership'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 63,
+            "message": "Missing @notice tag in contract 'ERC721'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 65,
+            "message": "Missing @notice tag in function 'totalSupply'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 65,
+            "message": "Missing @return tag in function 'totalSupply'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 65,
+            "message": "Mismatch in @return names for function 'totalSupply'. Expected: [total], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Missing @notice tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Missing @param tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Mismatch in @param names for function 'balanceOf'. Expected: [_owner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Missing @return tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Mismatch in @return names for function 'balanceOf'. Expected: [balance], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 67,
+            "message": "Missing @notice tag in function 'ownerOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 67,
+            "message": "Missing @param tag in function 'ownerOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 67,
+            "message": "Mismatch in @param names for function 'ownerOf'. Expected: [_tokenId], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 67,
+            "message": "Missing @return tag in function 'ownerOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 67,
+            "message": "Mismatch in @return names for function 'ownerOf'. Expected: [owner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 68,
+            "message": "Missing @notice tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 68,
+            "message": "Missing @param tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 68,
+            "message": "Mismatch in @param names for function 'approve'. Expected: [_to, _tokenId], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 69,
+            "message": "Missing @notice tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 69,
+            "message": "Missing @param tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 69,
+            "message": "Mismatch in @param names for function 'transfer'. Expected: [_to, _tokenId], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 70,
+            "message": "Missing @notice tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 70,
+            "message": "Missing @param tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 70,
+            "message": "Mismatch in @param names for function 'transferFrom'. Expected: [_from, _to, _tokenId], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 73,
+            "message": "Missing @notice tag in event 'Transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 73,
+            "message": "Missing @param tag in event 'Transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 73,
+            "message": "Mismatch in @param names for event 'Transfer'. Expected: [from, to, tokenId], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 73,
+            "message": "GC: [from] on Event [Transfer] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 73,
+            "message": "GC: [to] on Event [Transfer] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 73,
+            "message": "GC: [tokenId] on Event [Transfer] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 74,
+            "message": "Missing @notice tag in event 'Approval'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 74,
+            "message": "Missing @param tag in event 'Approval'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 74,
+            "message": "Mismatch in @param names for event 'Approval'. Expected: [owner, approved, tokenId], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 74,
+            "message": "GC: [owner] on Event [Approval] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 74,
+            "message": "GC: [approved] on Event [Approval] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 74,
+            "message": "GC: [tokenId] on Event [Approval] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 83,
+            "message": "Missing @notice tag in function 'supportsInterface'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 83,
+            "message": "Missing @param tag in function 'supportsInterface'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 83,
+            "message": "Mismatch in @param names for function 'supportsInterface'. Expected: [_interfaceID], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 83,
+            "message": "Missing @return tag in function 'supportsInterface'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 83,
+            "message": "Mismatch in @return count for function 'supportsInterface'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 86,
+            "message": "Missing @title tag in contract 'GeneScienceInterface'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 86,
+            "message": "Missing @author tag in contract 'GeneScienceInterface'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 86,
+            "message": "Missing @notice tag in contract 'GeneScienceInterface'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 88,
+            "message": "Missing @notice tag in function 'isGeneScience'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 88,
+            "message": "Missing @return tag in function 'isGeneScience'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 88,
+            "message": "Mismatch in @return count for function 'isGeneScience'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 94,
+            "message": "Missing @notice tag in function 'mixGenes'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 94,
+            "message": "Mismatch in @param names for function 'mixGenes'. Expected: [genes1, genes2, g1, g2, targetBlock], Found: [genes1, genes2]",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 96,
+            "message": "Missing @notice tag in function 'getPureFromGene'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 96,
+            "message": "Missing @param tag in function 'getPureFromGene'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 96,
+            "message": "Mismatch in @param names for function 'getPureFromGene'. Expected: [gene], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 96,
+            "message": "Missing @return tag in function 'getPureFromGene'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 96,
+            "message": "Mismatch in @return count for function 'getPureFromGene'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 99,
+            "message": "Missing @notice tag in function 'getSex'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 99,
+            "message": "Missing @param tag in function 'getSex'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 99,
+            "message": "Mismatch in @param names for function 'getSex'. Expected: [gene], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 99,
+            "message": "Missing @return tag in function 'getSex'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 99,
+            "message": "Mismatch in @return count for function 'getSex'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 102,
+            "message": "Missing @notice tag in function 'getWizzType'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 102,
+            "message": "Missing @param tag in function 'getWizzType'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 102,
+            "message": "Mismatch in @param names for function 'getWizzType'. Expected: [gene], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 102,
+            "message": "Missing @return tag in function 'getWizzType'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 102,
+            "message": "Mismatch in @return count for function 'getWizzType'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 104,
+            "message": "Missing @notice tag in function 'clearWizzType'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 104,
+            "message": "Missing @param tag in function 'clearWizzType'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 104,
+            "message": "Mismatch in @param names for function 'clearWizzType'. Expected: [_gene], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 104,
+            "message": "Missing @return tag in function 'clearWizzType'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 104,
+            "message": "Mismatch in @return count for function 'clearWizzType'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 110,
+            "message": "Missing @notice tag in contract 'PandaAccessControl'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 129,
+            "message": "Missing @notice tag in event 'ContractUpgrade'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 129,
+            "message": "Missing @param tag in event 'ContractUpgrade'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 129,
+            "message": "Mismatch in @param names for event 'ContractUpgrade'. Expected: [newContract], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 129,
+            "message": "GC: [newContract] on Event [ContractUpgrade] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 132,
+            "message": "Missing @notice tag in variable 'ceoAddress'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 133,
+            "message": "Missing @notice tag in variable 'cfoAddress'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 134,
+            "message": "Missing @notice tag in variable 'cooAddress'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 137,
+            "message": "Missing @notice tag in variable 'paused'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 141,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 147,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 153,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 158,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 168,
+            "message": "Missing @notice tag in function 'setCEO'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 169,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 176,
+            "message": "Missing @notice tag in function 'setCFO'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 177,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 184,
+            "message": "Missing @notice tag in function 'setCOO'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 185,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 194,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 200,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 206,
+            "message": "Missing @notice tag in function 'pause'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 231,
+            "message": "Missing @notice tag in contract 'PandaBase'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 234,
+            "message": "Missing @notice tag in variable 'GEN0_TOTAL_COUNT'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 235,
+            "message": "Missing @notice tag in variable 'gen0CreatedCount'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 240,
+            "message": "Missing @notice tag in event 'Birth'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 240,
+            "message": "Missing @param tag in event 'Birth'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 240,
+            "message": "Mismatch in @param names for event 'Birth'. Expected: [owner, pandaId, matronId, sireId, genes], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 244,
+            "message": "Missing @notice tag in event 'Transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 244,
+            "message": "Missing @param tag in event 'Transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 244,
+            "message": "Mismatch in @param names for event 'Transfer'. Expected: [from, to, tokenId], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 244,
+            "message": "GC: [from] on Event [Transfer] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 244,
+            "message": "GC: [to] on Event [Transfer] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 244,
+            "message": "GC: [tokenId] on Event [Transfer] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 303,
+            "message": "Missing @notice tag in variable 'cooldowns'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 316,
+            "message": "Missing @notice tag in variable 'secondsPerBlock'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 325,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 329,
+            "message": "Missing @notice tag in variable 'pandaIndexToOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 333,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 338,
+            "message": "Missing @notice tag in variable 'pandaIndexToApproved'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 343,
+            "message": "Missing @notice tag in variable 'sireAllowedToAddress'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 348,
+            "message": "Missing @notice tag in variable 'saleAuction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 353,
+            "message": "Missing @notice tag in variable 'siringAuction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 358,
+            "message": "Missing @notice tag in variable 'geneScience'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 361,
+            "message": "Missing @notice tag in variable 'saleAuctionERC20'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 365,
+            "message": "Missing @notice tag in variable 'wizzPandaQuota'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 366,
+            "message": "Missing @notice tag in variable 'wizzPandaCount'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 370,
+            "message": "Missing @notice tag in function 'getWizzPandaQuotaOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 370,
+            "message": "Missing @param tag in function 'getWizzPandaQuotaOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 370,
+            "message": "Mismatch in @param names for function 'getWizzPandaQuotaOf'. Expected: [_tp], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 370,
+            "message": "Missing @return tag in function 'getWizzPandaQuotaOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 370,
+            "message": "Mismatch in @return count for function 'getWizzPandaQuotaOf'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 52,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 370,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 374,
+            "message": "Missing @notice tag in function 'getWizzPandaCountOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 374,
+            "message": "Missing @param tag in function 'getWizzPandaCountOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 374,
+            "message": "Mismatch in @param names for function 'getWizzPandaCountOf'. Expected: [_tp], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 374,
+            "message": "Missing @return tag in function 'getWizzPandaCountOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 374,
+            "message": "Mismatch in @return count for function 'getWizzPandaCountOf'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 52,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 374,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 378,
+            "message": "Missing @notice tag in function 'setTotalWizzPandaOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 378,
+            "message": "Missing @param tag in function 'setTotalWizzPandaOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 378,
+            "message": "Mismatch in @param names for function 'setTotalWizzPandaOf'. Expected: [_tp, _total], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 379,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 380,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 384,
+            "message": "Missing @notice tag in function 'getWizzTypeOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 384,
+            "message": "Missing @param tag in function 'getWizzTypeOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 384,
+            "message": "Mismatch in @param names for function 'getWizzTypeOf'. Expected: [_id], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 384,
+            "message": "Missing @return tag in function 'getWizzTypeOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 384,
+            "message": "Mismatch in @return count for function 'getWizzTypeOf'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 46,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 384,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 390,
+            "message": "Missing @notice tag in function '_transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 390,
+            "message": "Missing @param tag in function '_transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 390,
+            "message": "Mismatch in @param names for function '_transfer'. Expected: [_from, _to, _tokenId], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 392,
+            "message": "GC: For [ ownershipTokenCount ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 397,
+            "message": "GC: For [ ownershipTokenCount ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 416,
+            "message": "Function body contains 87 lines but allowed no more than 50 lines",
+            "name": "function-max-lines"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 416,
+            "message": "Missing @notice tag in function '_createPanda'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 416,
+            "message": "Missing @return tag in function '_createPanda'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 416,
+            "message": "Mismatch in @return count for function '_createPanda'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 424,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 430,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 431,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 432,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 449,
+            "message": "GC: For [ cooldownIndex ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 26,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 454,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 465,
+            "message": "GC: For [ wizzPandaCount ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 468,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 469,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 470,
+            "message": "GC: For [ gen0CreatedCount ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 488,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 507,
+            "message": "Missing @notice tag in function 'setSecondsPerBlock'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 507,
+            "message": "Missing @param tag in function 'setSecondsPerBlock'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 507,
+            "message": "Mismatch in @param names for function 'setSecondsPerBlock'. Expected: [secs], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 508,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 514,
+            "message": "Missing @author tag in contract 'ERC721Metadata'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 514,
+            "message": "Missing @notice tag in contract 'ERC721Metadata'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 516,
+            "message": "Missing @notice tag in function 'getMetadata'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 516,
+            "message": "Missing @param tag in function 'getMetadata'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 516,
+            "message": "Mismatch in @param count for function 'getMetadata'. Expected: 2, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 516,
+            "message": "Missing @return tag in function 'getMetadata'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 516,
+            "message": "Mismatch in @return names for function 'getMetadata'. Expected: [buffer, count], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 544,
+            "message": "Missing @notice tag in contract 'PandaOwnership'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 547,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 548,
+            "message": "Missing @notice tag in variable 'symbol'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 548,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 550,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 550,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 26,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "error",
+            "line": 551,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 553,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 553,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 26,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "error",
+            "line": 554,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 26,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "error",
+            "line": 555,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 26,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "error",
+            "line": 556,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 26,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "error",
+            "line": 557,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 26,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "error",
+            "line": 558,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 26,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "error",
+            "line": 559,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 26,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "error",
+            "line": 560,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 16,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 561,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 26,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "error",
+            "line": 561,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 16,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 561,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 26,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "error",
+            "line": 562,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 26,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "error",
+            "line": 563,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 568,
+            "message": "Missing @param tag in function 'supportsInterface'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 568,
+            "message": "Mismatch in @param names for function 'supportsInterface'. Expected: [_interfaceID], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 568,
+            "message": "Missing @return tag in function 'supportsInterface'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 568,
+            "message": "Mismatch in @return count for function 'supportsInterface'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 583,
+            "message": "Missing @notice tag in function '_owns'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 583,
+            "message": "Missing @return tag in function '_owns'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 583,
+            "message": "Mismatch in @return count for function '_owns'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 590,
+            "message": "Missing @notice tag in function '_approvedFor'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 590,
+            "message": "Missing @return tag in function '_approvedFor'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 590,
+            "message": "Mismatch in @return count for function '_approvedFor'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 599,
+            "message": "Missing @notice tag in function '_approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 599,
+            "message": "Missing @param tag in function '_approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 599,
+            "message": "Mismatch in @param names for function '_approve'. Expected: [_tokenId, _approved], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 606,
+            "message": "Missing @return tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 606,
+            "message": "Mismatch in @return names for function 'balanceOf'. Expected: [count], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 624,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 628,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 632,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 633,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 636,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 656,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 681,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 685,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 687,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 688,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 696,
+            "message": "Missing @return tag in function 'totalSupply'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 696,
+            "message": "Mismatch in @return count for function 'totalSupply'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 49,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 696,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 702,
+            "message": "Missing @param tag in function 'ownerOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 702,
+            "message": "Mismatch in @param names for function 'ownerOf'. Expected: [_tokenId], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 702,
+            "message": "Missing @return tag in function 'ownerOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 702,
+            "message": "Mismatch in @return names for function 'ownerOf'. Expected: [owner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 709,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 718,
+            "message": "Missing @return tag in function 'tokensOfOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 718,
+            "message": "Mismatch in @return names for function 'tokensOfOwner'. Expected: [ownerTokens], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 29,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 733,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 49,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 733,
+            "message": "GC: For [ catId ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 21,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 736,
+            "message": "GC: For [ resultIndex ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 747,
+            "message": "Missing @notice tag in function '_memcpy'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 747,
+            "message": "Missing @param tag in function '_memcpy'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 747,
+            "message": "Mismatch in @param names for function '_memcpy'. Expected: [_dest, _src, _len], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 747,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 34,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 747,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 45,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 747,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 15,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 749,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 750,
+            "message": "Avoid to use inline assembly. It is acceptable only in rare cases",
+            "name": "no-inline-assembly"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 759,
+            "message": "Avoid to use inline assembly. It is acceptable only in rare cases",
+            "name": "no-inline-assembly"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 769,
+            "message": "Missing @notice tag in function '_toString'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 769,
+            "message": "Missing @param tag in function '_toString'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 769,
+            "message": "Mismatch in @param names for function '_toString'. Expected: [_rawBytes, _stringLength], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 769,
+            "message": "Missing @return tag in function '_toString'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 769,
+            "message": "Mismatch in @return count for function '_toString'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 774,
+            "message": "Avoid to use inline assembly. It is acceptable only in rare cases",
+            "name": "no-inline-assembly"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 792,
+            "message": "Missing @notice tag in contract 'PandaBreeding'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 794,
+            "message": "Missing @notice tag in variable 'GENSIS_TOTAL_COUNT'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 798,
+            "message": "Missing @notice tag in event 'Pregnant'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 798,
+            "message": "Missing @param tag in event 'Pregnant'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 798,
+            "message": "Mismatch in @param names for event 'Pregnant'. Expected: [owner, matronId, sireId, cooldownEndBlock], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 798,
+            "message": "GC: [owner] on Event [Pregnant] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 798,
+            "message": "GC: [matronId] on Event [Pregnant] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 798,
+            "message": "GC: [sireId] on Event [Pregnant] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 798,
+            "message": "GC: [cooldownEndBlock] on Event [Pregnant] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 800,
+            "message": "Missing @notice tag in event 'Abortion'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 800,
+            "message": "Missing @param tag in event 'Abortion'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 800,
+            "message": "Mismatch in @param names for event 'Abortion'. Expected: [owner, matronId, sireId], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 800,
+            "message": "GC: [owner] on Event [Abortion] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 800,
+            "message": "GC: [matronId] on Event [Abortion] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 800,
+            "message": "GC: [sireId] on Event [Abortion] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 808,
+            "message": "Missing @notice tag in variable 'pregnantPandas'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 810,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 815,
+            "message": "Missing @notice tag in function 'setGeneScienceAddress'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 819,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 828,
+            "message": "Missing @notice tag in function '_isReadyToBreed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 828,
+            "message": "Missing @param tag in function '_isReadyToBreed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 828,
+            "message": "Mismatch in @param names for function '_isReadyToBreed'. Expected: [_kit], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 828,
+            "message": "Missing @return tag in function '_isReadyToBreed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 828,
+            "message": "Mismatch in @return count for function '_isReadyToBreed'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 45,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 832,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 838,
+            "message": "Missing @notice tag in function '_isSiringPermitted'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 838,
+            "message": "Missing @param tag in function '_isSiringPermitted'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 838,
+            "message": "Mismatch in @param names for function '_isSiringPermitted'. Expected: [_sireId, _matronId], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 838,
+            "message": "Missing @return tag in function '_isSiringPermitted'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 838,
+            "message": "Mismatch in @return count for function '_isSiringPermitted'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 850,
+            "message": "Missing @notice tag in function '_triggerCooldown'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 859,
+            "message": "GC: For [ _kitten ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 870,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 877,
+            "message": "Missing @notice tag in function 'setAutoBirthFee'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 877,
+            "message": "Missing @param tag in function 'setAutoBirthFee'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 877,
+            "message": "Mismatch in @param names for function 'setAutoBirthFee'. Expected: [val], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 883,
+            "message": "Missing @notice tag in function '_isReadyToGiveBirth'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 883,
+            "message": "Missing @param tag in function '_isReadyToGiveBirth'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 883,
+            "message": "Mismatch in @param names for function '_isReadyToGiveBirth'. Expected: [_matron], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 883,
+            "message": "Missing @return tag in function '_isReadyToGiveBirth'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 883,
+            "message": "Mismatch in @return count for function '_isReadyToGiveBirth'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 48,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 884,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 890,
+            "message": "Missing @return tag in function 'isReadyToBreed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 890,
+            "message": "Mismatch in @return count for function 'isReadyToBreed'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 894,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 901,
+            "message": "Missing @notice tag in function 'isPregnant'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 901,
+            "message": "Missing @return tag in function 'isPregnant'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 901,
+            "message": "Mismatch in @return count for function 'isPregnant'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 905,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 916,
+            "message": "Missing @notice tag in function '_isValidMatingPair'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 916,
+            "message": "Missing @return tag in function '_isValidMatingPair'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 916,
+            "message": "Mismatch in @return count for function '_isValidMatingPair'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 963,
+            "message": "Missing @notice tag in function '_canBreedWithViaAuction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 963,
+            "message": "Missing @param tag in function '_canBreedWithViaAuction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 963,
+            "message": "Mismatch in @param names for function '_canBreedWithViaAuction'. Expected: [_matronId, _sireId], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 963,
+            "message": "Missing @return tag in function '_canBreedWithViaAuction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 963,
+            "message": "Mismatch in @return count for function '_canBreedWithViaAuction'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 978,
+            "message": "Missing @return tag in function 'canBreedWith'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 978,
+            "message": "Mismatch in @return count for function 'canBreedWith'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 982,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 983,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 990,
+            "message": "Missing @notice tag in function '_exchangeMatronSireId'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 990,
+            "message": "Missing @param tag in function '_exchangeMatronSireId'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 990,
+            "message": "Mismatch in @param names for function '_exchangeMatronSireId'. Expected: [_matronId, _sireId], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 990,
+            "message": "Missing @return tag in function '_exchangeMatronSireId'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 990,
+            "message": "Mismatch in @return count for function '_exchangeMatronSireId'. Expected: 2, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1000,
+            "message": "Missing @notice tag in function '_breedWith'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1000,
+            "message": "Missing @param tag in function '_breedWith'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1000,
+            "message": "Mismatch in @param names for function '_breedWith'. Expected: [_matronId, _sireId, _owner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1020,
+            "message": "GC: For [ pregnantPandas ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1038,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1038,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1041,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1057,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1063,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1069,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1072,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1091,
+            "message": "Function body contains 66 lines but allowed no more than 50 lines",
+            "name": "function-max-lines"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1091,
+            "message": "Mismatch in @param names for function 'giveBirth'. Expected: [_matronId, _childGenes, _factors], Found: [_matronId]",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1100,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1103,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1123,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 31,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1131,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1148,
+            "message": "GC: For [ pregnantPandas ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1152,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1168,
+            "message": "Missing @author tag in contract 'ClockAuctionBase'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1188,
+            "message": "Missing @notice tag in variable 'nonFungibleContract'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1192,
+            "message": "Missing @notice tag in variable 'ownerCut'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1195,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1197,
+            "message": "Missing @notice tag in event 'AuctionCreated'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1197,
+            "message": "Missing @param tag in event 'AuctionCreated'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1197,
+            "message": "Mismatch in @param names for event 'AuctionCreated'. Expected: [tokenId, startingPrice, endingPrice, duration], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1197,
+            "message": "GC: [tokenId] on Event [AuctionCreated] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1197,
+            "message": "GC: [startingPrice] on Event [AuctionCreated] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1197,
+            "message": "GC: [endingPrice] on Event [AuctionCreated] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1197,
+            "message": "GC: [duration] on Event [AuctionCreated] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1198,
+            "message": "Missing @notice tag in event 'AuctionSuccessful'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1198,
+            "message": "Missing @param tag in event 'AuctionSuccessful'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1198,
+            "message": "Mismatch in @param names for event 'AuctionSuccessful'. Expected: [tokenId, totalPrice, winner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1198,
+            "message": "GC: [tokenId] on Event [AuctionSuccessful] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1198,
+            "message": "GC: [totalPrice] on Event [AuctionSuccessful] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1198,
+            "message": "GC: [winner] on Event [AuctionSuccessful] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1199,
+            "message": "Missing @notice tag in event 'AuctionCancelled'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1199,
+            "message": "Missing @param tag in event 'AuctionCancelled'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1199,
+            "message": "Mismatch in @param names for event 'AuctionCancelled'. Expected: [tokenId], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1199,
+            "message": "GC: [tokenId] on Event [AuctionCancelled] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1204,
+            "message": "Missing @notice tag in function '_owns'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1204,
+            "message": "Missing @return tag in function '_owns'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1204,
+            "message": "Mismatch in @return count for function '_owns'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1212,
+            "message": "Missing @notice tag in function '_escrow'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1221,
+            "message": "Missing @notice tag in function '_transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1230,
+            "message": "Missing @notice tag in function '_addAuction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1233,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1233,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1246,
+            "message": "Missing @notice tag in function '_cancelAuction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1246,
+            "message": "Missing @param tag in function '_cancelAuction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1246,
+            "message": "Mismatch in @param names for function '_cancelAuction'. Expected: [_tokenId, _seller], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1254,
+            "message": "Function body contains 58 lines but allowed no more than 50 lines",
+            "name": "function-max-lines"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1254,
+            "message": "Missing @notice tag in function '_bid'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1254,
+            "message": "Missing @param tag in function '_bid'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1254,
+            "message": "Mismatch in @param names for function '_bid'. Expected: [_tokenId, _bidAmount], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1254,
+            "message": "Missing @return tag in function '_bid'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1254,
+            "message": "Mismatch in @return count for function '_bid'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1265,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1269,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1269,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1319,
+            "message": "Missing @notice tag in function '_removeAuction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1325,
+            "message": "Missing @notice tag in function '_isOnAuction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1325,
+            "message": "Missing @return tag in function '_isOnAuction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1325,
+            "message": "Mismatch in @return count for function '_isOnAuction'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1333,
+            "message": "Missing @notice tag in function '_currentPrice'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1333,
+            "message": "Missing @param tag in function '_currentPrice'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1333,
+            "message": "Mismatch in @param names for function '_currentPrice'. Expected: [_auction], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1333,
+            "message": "Missing @return tag in function '_currentPrice'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1333,
+            "message": "Mismatch in @return count for function '_currentPrice'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1359,
+            "message": "Missing @notice tag in function '_computeCurrentPrice'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1359,
+            "message": "Missing @param tag in function '_computeCurrentPrice'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1359,
+            "message": "Mismatch in @param names for function '_computeCurrentPrice'. Expected: [_startingPrice, _endingPrice, _duration, _secondsPassed], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1359,
+            "message": "Missing @return tag in function '_computeCurrentPrice'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1359,
+            "message": "Mismatch in @return count for function '_computeCurrentPrice'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1374,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1398,
+            "message": "Missing @notice tag in function '_computeCut'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1398,
+            "message": "Missing @return tag in function '_computeCut'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1398,
+            "message": "Mismatch in @return count for function '_computeCut'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1416,
+            "message": "Missing @author tag in contract 'Pausable'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1416,
+            "message": "Missing @notice tag in contract 'Pausable'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1417,
+            "message": "Missing @notice tag in event 'Pause'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1418,
+            "message": "Missing @notice tag in event 'Unpause'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1420,
+            "message": "Missing @notice tag in variable 'paused'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1427,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1435,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1442,
+            "message": "Missing @notice tag in function 'pause'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1442,
+            "message": "Missing @return tag in function 'pause'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1442,
+            "message": "Mismatch in @return count for function 'pause'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1442,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1451,
+            "message": "Missing @notice tag in function 'unpause'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1451,
+            "message": "Missing @return tag in function 'unpause'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1451,
+            "message": "Mismatch in @return count for function 'unpause'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1451,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1461,
+            "message": "Missing @author tag in contract 'ClockAuction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1466,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1466,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1474,
+            "message": "Missing @notice tag in function 'ClockAuction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1474,
+            "message": "Constructors should use the new constructor keyword.",
+            "name": "constructor-syntax"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1475,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1475,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1479,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1487,
+            "message": "Missing @notice tag in function 'withdrawBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1490,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 20,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1496,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "level": "warning",
+            "line": 1496,
+            "message": "Variable \"res\" is unused",
+            "name": "no-unused-vars"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

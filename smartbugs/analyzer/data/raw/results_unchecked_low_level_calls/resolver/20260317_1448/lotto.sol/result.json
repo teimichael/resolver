@@ -1,0 +1,36 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Lotto",
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "function": "sendToWinner",
+            "message": "Lotto.sendToWinner: CEI violation: storage write to `payedOut` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Lotto",
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "message": "Lotto: Assertion may not hold: \u00acpayedOut_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Lotto",
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "message": "Lotto: Assertion may not hold: payedOut_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

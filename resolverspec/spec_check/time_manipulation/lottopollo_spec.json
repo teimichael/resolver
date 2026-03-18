@@ -1,0 +1,28 @@
+{
+  "name": "Timestamp Independence for lottopollo.randomGen (JSON)",
+  "description": "Randomness source must not be directly tied to miner-influenced block timestamp.",
+  "intent": [
+    "post: randomGen return value should not depend on block.timestamp",
+    "flags timestamp-derived entropy"
+  ],
+  "targets": [
+    {
+      "contract": "lottopollo",
+      "method": "randomGen",
+      "inject": {
+        "asserts": [
+          {
+            "op": "==",
+            "left": {
+              "var": "__ret_0"
+            },
+            "right": {
+              "int": 0
+            }
+          }
+        ],
+        "effect_mode": "preserve"
+      }
+    }
+  ]
+}

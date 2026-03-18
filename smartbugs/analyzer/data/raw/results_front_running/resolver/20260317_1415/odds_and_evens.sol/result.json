@@ -1,0 +1,20 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "OddsAndEvens",
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "function": "play",
+            "message": "OddsAndEvens.play: Potential arithmetic overflow/underflow in storage write `tot` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

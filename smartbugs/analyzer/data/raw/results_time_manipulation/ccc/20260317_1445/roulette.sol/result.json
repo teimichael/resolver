@@ -1,0 +1,41 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "17",
+            "column_end": "20",
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "line": "18",
+            "line_end": "18",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "25",
+            "column_end": "28",
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "line": "20",
+            "line_end": "20",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "12",
+            "column_end": "15",
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "line": "21",
+            "line_end": "21",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.transfer",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

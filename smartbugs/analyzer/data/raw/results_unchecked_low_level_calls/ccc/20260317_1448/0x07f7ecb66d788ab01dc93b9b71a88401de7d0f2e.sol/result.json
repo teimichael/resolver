@@ -1,0 +1,68 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "9",
+            "column_end": "33",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "line": "201",
+            "line_end": "201",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "9",
+            "column_end": "33",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "line": "213",
+            "line_end": "213",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "11",
+            "column_end": "44",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "line": "30",
+            "line_end": "30",
+            "name": "Access control enforcement through transactions origin is vulnerable to phishing attacks "
+        },
+        {
+            "column": "11",
+            "column_end": "44",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "line": "30",
+            "line_end": "30",
+            "name": "Access control enforcement through transactions origin is vulnerable to phishing attacks "
+        },
+        {
+            "column": "11",
+            "column_end": "44",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "line": "30",
+            "line_end": "30",
+            "name": "Access control enforcement through transactions origin is vulnerable to phishing attacks "
+        },
+        {
+            "column": "11",
+            "column_end": "44",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "line": "30",
+            "line_end": "30",
+            "name": "Access control enforcement through transactions origin is vulnerable to phishing attacks "
+        }
+    ],
+    "infos": [
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.encodePacked",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.transfer",
+        "Could not find the scope address needed to resolve the call address.transfer",
+        "Could not find the scope address needed to resolve the call address.value",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "14",
+            "column_end": "40",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "line": "60",
+            "line_end": "60",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "13",
+            "column_end": "47",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "line": "102",
+            "line_end": "102",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "17",
+            "column_end": "33",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "line": "119",
+            "line_end": "119",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "10",
+            "column_end": "46",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "line": "74",
+            "line_end": "74",
+            "name": "Missing Check of Return Value from external Call"
+        }
+    ],
+    "infos": [
+        "Could not find the scope Entry needed to resolve the call Entry.push",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.blockhash",
+        "Could not find the scope address needed to resolve the call address.send",
+        "Could not find the scope uint256 needed to resolve the call uint256.push",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

@@ -1,0 +1,252 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "error",
+            "line": 10,
+            "message": "Compiler version ^0.4.23 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @title tag in contract 'IntegerOverflowSingleTransaction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @author tag in contract 'IntegerOverflowSingleTransaction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in contract 'IntegerOverflowSingleTransaction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Missing @notice tag in variable 'count'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Missing @notice tag in function 'overflowaddtostate'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Missing @param tag in function 'overflowaddtostate'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Mismatch in @param names for function 'overflowaddtostate'. Expected: [input], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Missing @notice tag in function 'overflowmultostate'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Missing @param tag in function 'overflowmultostate'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Mismatch in @param names for function 'overflowmultostate'. Expected: [input], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Missing @notice tag in function 'underflowtostate'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Missing @param tag in function 'underflowtostate'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Mismatch in @param names for function 'underflowtostate'. Expected: [input], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Missing @notice tag in function 'overflowlocalonly'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Missing @param tag in function 'overflowlocalonly'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Mismatch in @param names for function 'overflowlocalonly'. Expected: [input], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 36,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 36,
+            "message": "Variable \"res\" is unused",
+            "name": "no-unused-vars"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Missing @notice tag in function 'overflowmulocalonly'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Missing @param tag in function 'overflowmulocalonly'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Mismatch in @param names for function 'overflowmulocalonly'. Expected: [input], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 42,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 42,
+            "message": "Variable \"res\" is unused",
+            "name": "no-unused-vars"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Missing @notice tag in function 'underflowlocalonly'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Missing @param tag in function 'underflowlocalonly'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Mismatch in @param names for function 'underflowlocalonly'. Expected: [input], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Variable \"res\" is unused",
+            "name": "no-unused-vars"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

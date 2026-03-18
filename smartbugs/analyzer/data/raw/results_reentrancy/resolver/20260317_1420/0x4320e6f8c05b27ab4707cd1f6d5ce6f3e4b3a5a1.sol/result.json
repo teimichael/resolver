@@ -1,0 +1,52 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "ACCURAL_DEPOSIT",
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "function": "Collect",
+            "message": "ACCURAL_DEPOSIT.Collect: CEI violation: storage write to `balances` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "ACCURAL_DEPOSIT",
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "message": "ACCURAL_DEPOSIT: Assertion may not hold: true == false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ACCURAL_DEPOSIT",
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "message": "ACCURAL_DEPOSIT: Assertion may not hold: true == false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ACCURAL_DEPOSIT",
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "function": "Deposit",
+            "message": "ACCURAL_DEPOSIT.Deposit: Potential arithmetic overflow/underflow in storage write `balances` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ACCURAL_DEPOSIT",
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "function": "Collect",
+            "message": "ACCURAL_DEPOSIT.Collect: Potential arithmetic overflow/underflow in storage write `balances` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

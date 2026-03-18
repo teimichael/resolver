@@ -1,0 +1,3300 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 7,
+            "message": "Found more than One contract per file. 6 contracts found!",
+            "name": "one-contract-per-file"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.13 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'SafeMath'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'SafeMath'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'SafeMath'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in function 'sub'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @param tag in function 'sub'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Mismatch in @param names for function 'sub'. Expected: [a, b], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @return tag in function 'sub'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Mismatch in @return count for function 'sub'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 16,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 50,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 12,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in function 'add'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @param tag in function 'add'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Mismatch in @param names for function 'add'. Expected: [a, b], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @return tag in function 'add'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Mismatch in @return count for function 'add'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 16,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 50,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 12,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Missing @title tag in contract 'ERC20Basic'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Missing @author tag in contract 'ERC20Basic'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Missing @notice tag in contract 'ERC20Basic'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Missing @notice tag in variable 'totalSupply'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Missing @notice tag in variable 'owner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Missing @notice tag in variable 'animator'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Missing @notice tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Missing @param tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Mismatch in @param names for function 'balanceOf'. Expected: [who], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Missing @return tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Mismatch in @return count for function 'balanceOf'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 53,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Missing @notice tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Missing @param tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Mismatch in @param names for function 'transfer'. Expected: [to, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 33,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Missing @notice tag in event 'Transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Missing @param tag in event 'Transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Mismatch in @param names for event 'Transfer'. Expected: [from, to, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "GC: [value] on Event [Transfer] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 60,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Missing @notice tag in function 'commitDividend'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Missing @param tag in function 'commitDividend'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Mismatch in @param names for function 'commitDividend'. Expected: [who], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Missing @title tag in contract 'ERC20'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Missing @author tag in contract 'ERC20'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Missing @notice tag in contract 'ERC20'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Missing @notice tag in function 'allowance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Missing @param tag in function 'allowance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Mismatch in @param names for function 'allowance'. Expected: [owner, spender], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Missing @return tag in function 'allowance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Mismatch in @return count for function 'allowance'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 72,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 33,
+            "message": "Missing @notice tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 33,
+            "message": "Missing @param tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 33,
+            "message": "Mismatch in @param names for function 'transferFrom'. Expected: [from, to, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 33,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 51,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 33,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Missing @notice tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Missing @param tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Mismatch in @param names for function 'approve'. Expected: [spender, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 37,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Missing @notice tag in event 'Approval'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Missing @param tag in event 'Approval'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Mismatch in @param names for event 'Approval'. Expected: [owner, spender, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "GC: [value] on Event [Approval] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 66,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 38,
+            "message": "Missing @title tag in contract 'BasicToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 38,
+            "message": "Missing @author tag in contract 'BasicToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 38,
+            "message": "Missing @notice tag in contract 'BasicToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 28,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 42,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 51,
+            "message": "Missing @notice tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 51,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 34,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 51,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 70,
+            "message": "Missing @notice tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 70,
+            "message": "Mismatch in @return names for function 'balanceOf'. Expected: [balance], Found: [An]",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 70,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 56,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 70,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 75,
+            "message": "Missing @title tag in contract 'StandardToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 75,
+            "message": "Missing @author tag in contract 'StandardToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 75,
+            "message": "Missing @notice tag in contract 'StandardToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 76,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 76,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 84,
+            "message": "Missing @notice tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 84,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 53,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 84,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 98,
+            "message": "Missing @notice tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 98,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 38,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 98,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 110,
+            "message": "Missing @notice tag in function 'allowance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 110,
+            "message": "Mismatch in @return names for function 'allowance'. Expected: [remaining], Found: [A]",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 110,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 74,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 110,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 118,
+            "message": "Contract has 16 states declarations but allowed no more than 15",
+            "name": "max-states-count"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 118,
+            "message": "Missing @author tag in contract 'SmartBillions'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 118,
+            "message": "Missing @notice tag in contract 'SmartBillions'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 121,
+            "message": "Missing @notice tag in variable 'name'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 121,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 122,
+            "message": "Missing @notice tag in variable 'symbol'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 122,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 123,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 123,
+            "message": "Missing @notice tag in variable 'decimals'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 123,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 131,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 137,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 139,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 139,
+            "message": "Missing @notice tag in variable 'walletBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 142,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 142,
+            "message": "Missing @notice tag in variable 'investStart'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 143,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 143,
+            "message": "Missing @notice tag in variable 'investBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 144,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 144,
+            "message": "Missing @notice tag in variable 'investBalanceMax'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 145,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 145,
+            "message": "Missing @notice tag in variable 'dividendPeriod'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 146,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 146,
+            "message": "Missing @notice tag in variable 'dividends'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 149,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 149,
+            "message": "Missing @notice tag in variable 'maxWin'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 150,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 150,
+            "message": "Missing @notice tag in variable 'hashFirst'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 151,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 151,
+            "message": "Missing @notice tag in variable 'hashLast'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 152,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 152,
+            "message": "Missing @notice tag in variable 'hashNext'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 153,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 153,
+            "message": "Missing @notice tag in variable 'hashBetSum'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 154,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 154,
+            "message": "Missing @notice tag in variable 'hashBetMax'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 155,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 155,
+            "message": "Missing @notice tag in variable 'hashes'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 159,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 159,
+            "message": "Missing @notice tag in variable 'hashesSize'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 159,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 160,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 160,
+            "message": "Missing @notice tag in variable 'coldStoreLast'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 163,
+            "message": "Missing @notice tag in event 'LogBet'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 163,
+            "message": "Missing @param tag in event 'LogBet'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 163,
+            "message": "Mismatch in @param names for event 'LogBet'. Expected: [player, bethash, blocknumber, betsize], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 163,
+            "message": "GC: [bethash] on Event [LogBet] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 163,
+            "message": "GC: [blocknumber] on Event [LogBet] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 163,
+            "message": "GC: [betsize] on Event [LogBet] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 42,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 163,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 56,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 163,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 74,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 163,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 164,
+            "message": "Missing @notice tag in event 'LogLoss'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 164,
+            "message": "Missing @param tag in event 'LogLoss'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 164,
+            "message": "Mismatch in @param names for event 'LogLoss'. Expected: [player, bethash, hash], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 164,
+            "message": "GC: [bethash] on Event [LogLoss] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 164,
+            "message": "GC: [hash] on Event [LogLoss] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 43,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 164,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 57,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 164,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 165,
+            "message": "Missing @notice tag in event 'LogWin'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 165,
+            "message": "Missing @param tag in event 'LogWin'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 165,
+            "message": "Mismatch in @param names for event 'LogWin'. Expected: [player, bethash, hash, prize], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 165,
+            "message": "GC: [bethash] on Event [LogWin] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 165,
+            "message": "GC: [hash] on Event [LogWin] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 165,
+            "message": "GC: [prize] on Event [LogWin] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 42,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 165,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 56,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 165,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 67,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 165,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 166,
+            "message": "Missing @notice tag in event 'LogInvestment'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 166,
+            "message": "Missing @param tag in event 'LogInvestment'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 166,
+            "message": "Mismatch in @param names for event 'LogInvestment'. Expected: [investor, partner, amount], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 166,
+            "message": "GC: [amount] on Event [LogInvestment] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 76,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 166,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 167,
+            "message": "Missing @notice tag in event 'LogRecordWin'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 167,
+            "message": "Missing @param tag in event 'LogRecordWin'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 167,
+            "message": "Mismatch in @param names for event 'LogRecordWin'. Expected: [player, amount], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 167,
+            "message": "GC: [amount] on Event [LogRecordWin] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 48,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 167,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 168,
+            "message": "Missing @notice tag in event 'LogLate'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 168,
+            "message": "Missing @param tag in event 'LogLate'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 168,
+            "message": "Mismatch in @param names for event 'LogLate'. Expected: [player, playerBlockNumber, currentBlockNumber], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 168,
+            "message": "GC: [playerBlockNumber] on Event [LogLate] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 168,
+            "message": "GC: [currentBlockNumber] on Event [LogLate] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 42,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 168,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 65,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 168,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 169,
+            "message": "Missing @notice tag in event 'LogDividend'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 169,
+            "message": "Missing @param tag in event 'LogDividend'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 169,
+            "message": "Mismatch in @param names for event 'LogDividend'. Expected: [investor, amount, period], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 169,
+            "message": "GC: [amount] on Event [LogDividend] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 169,
+            "message": "GC: [period] on Event [LogDividend] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 49,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 169,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 62,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 169,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 182,
+            "message": "Missing @notice tag in function 'SmartBillions'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 182,
+            "message": "Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 195,
+            "message": "Missing @notice tag in function 'hashesLength'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 195,
+            "message": "Missing @return tag in function 'hashesLength'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 195,
+            "message": "Mismatch in @return count for function 'hashesLength'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 38,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 195,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 56,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 195,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 203,
+            "message": "Missing @notice tag in function 'walletBalanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 203,
+            "message": "Missing @return tag in function 'walletBalanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 203,
+            "message": "Mismatch in @return count for function 'walletBalanceOf'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 55,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 203,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 73,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 203,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 211,
+            "message": "Missing @notice tag in function 'walletPeriodOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 211,
+            "message": "Missing @return tag in function 'walletPeriodOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 211,
+            "message": "Mismatch in @return count for function 'walletPeriodOf'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 54,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 211,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 72,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 211,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 219,
+            "message": "Missing @notice tag in function 'walletBlockOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 219,
+            "message": "Missing @return tag in function 'walletBlockOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 219,
+            "message": "Mismatch in @return count for function 'walletBlockOf'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 53,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 219,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 71,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 219,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 227,
+            "message": "Missing @notice tag in function 'betValueOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 227,
+            "message": "Missing @return tag in function 'betValueOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 227,
+            "message": "Mismatch in @return count for function 'betValueOf'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 50,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 227,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 68,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 227,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 235,
+            "message": "Missing @notice tag in function 'betHashOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 235,
+            "message": "Missing @return tag in function 'betHashOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 235,
+            "message": "Mismatch in @return count for function 'betHashOf'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 49,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 235,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 67,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 235,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 243,
+            "message": "Missing @notice tag in function 'betBlockNumberOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 243,
+            "message": "Missing @return tag in function 'betBlockNumberOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 243,
+            "message": "Mismatch in @return count for function 'betBlockNumberOf'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 56,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 243,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 74,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 243,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 250,
+            "message": "Missing @notice tag in function 'dividendsBlocks'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 250,
+            "message": "Missing @return tag in function 'dividendsBlocks'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 250,
+            "message": "Mismatch in @return count for function 'dividendsBlocks'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 41,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 250,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 59,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 250,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 254,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 267,
+            "message": "Missing @notice tag in function 'changeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 278,
+            "message": "Missing @notice tag in function 'changeAnimator'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 289,
+            "message": "Missing @notice tag in function 'setInvestStart'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 29,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 289,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 290,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 298,
+            "message": "Missing @notice tag in function 'setBetMax'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 298,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 305,
+            "message": "Missing @notice tag in function 'resetBet'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 316,
+            "message": "Missing @notice tag in function 'coldStore'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 316,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 318,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 32,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 318,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 12,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 319,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 320,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 320,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 56,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 320,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 323,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 329,
+            "message": "Missing @notice tag in function 'hotStore'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 33,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 329,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 338,
+            "message": "Missing @notice tag in function 'houseKeeping'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 31,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 339,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 11,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 344,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 21,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 349,
+            "message": "GC: For [ dividendPeriod ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 360,
+            "message": "Missing @notice tag in function 'payWallet'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 47,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 361,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 362,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 369,
+            "message": "Missing @notice tag in function 'pay'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 369,
+            "message": "Missing @param tag in function 'pay'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 369,
+            "message": "Mismatch in @param names for function 'pay'. Expected: [_amount], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 369,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 370,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 12,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 371,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 378,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 379,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 380,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 381,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 391,
+            "message": "Missing @notice tag in function 'investDirect'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 37,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 391,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 399,
+            "message": "Missing @notice tag in function 'invest'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 47,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 399,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 401,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 402,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 410,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 413,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 414,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 416,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 417,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 418,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 419,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 420,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 421,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 422,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 436,
+            "message": "Missing @notice tag in function 'disinvest'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 437,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 439,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 450,
+            "message": "Missing @notice tag in function 'payDividends'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 451,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 459,
+            "message": "Missing @notice tag in function 'commitDividend'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 459,
+            "message": "Missing @param tag in function 'commitDividend'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 459,
+            "message": "Mismatch in @param names for function 'commitDividend'. Expected: [_who], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 460,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 468,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 469,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 34,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 470,
+            "message": "GC: For [ last ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 482,
+            "message": "Missing @notice tag in function 'betPrize'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 482,
+            "message": "Missing @param tag in function 'betPrize'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 482,
+            "message": "Mismatch in @param names for function 'betPrize'. Expected: [_player, _hash], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 482,
+            "message": "Missing @return tag in function 'betPrize'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 482,
+            "message": "Mismatch in @return count for function 'betPrize'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 59,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 482,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 76,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 482,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 513,
+            "message": "Missing @notice tag in function 'betOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 513,
+            "message": "Missing @param tag in function 'betOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 513,
+            "message": "Mismatch in @param names for function 'betOf'. Expected: [_who], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 513,
+            "message": "Missing @return tag in function 'betOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 513,
+            "message": "Mismatch in @return count for function 'betOf'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 43,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 513,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 61,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 513,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 516,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 518,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 43,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 523,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 540,
+            "message": "Missing @notice tag in function 'won'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 550,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 12,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 551,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 556,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 27,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 560,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 21,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 567,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 581,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 581,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 589,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 589,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 598,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 25,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 598,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 598,
+            "message": "Fallback function must be simple",
+            "name": "no-complex-fallback"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 617,
+            "message": "Missing @notice tag in function 'play'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 617,
+            "message": "Missing @return tag in function 'play'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 617,
+            "message": "Mismatch in @return count for function 'play'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 29,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 617,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 45,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 617,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 32,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 618,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 625,
+            "message": "Missing @notice tag in function 'playRandom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 625,
+            "message": "Missing @return tag in function 'playRandom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 625,
+            "message": "Mismatch in @return count for function 'playRandom'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 51,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 625,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 67,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 625,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 32,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 626,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 633,
+            "message": "Missing @notice tag in function 'playSystem'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 633,
+            "message": "Mismatch in @param names for function 'playSystem'. Expected: [_hash, _partner], Found: [_partner]",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 633,
+            "message": "Missing @return tag in function 'playSystem'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 633,
+            "message": "Mismatch in @return count for function 'playSystem'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 63,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 633,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 25,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 633,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 79,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 633,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 636,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 636,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 642,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 21,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 652,
+            "message": "GC: For [ hashNext ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 660,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 672,
+            "message": "Missing @notice tag in function 'addHashes'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 672,
+            "message": "Missing @return tag in function 'addHashes'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 672,
+            "message": "Mismatch in @return count for function 'addHashes'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 672,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 52,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 672,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 673,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 48,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 673,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 674,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 30,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 681,
+            "message": "GC: For [ n ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 12,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 684,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 694,
+            "message": "Missing @notice tag in function 'addHashes128'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 694,
+            "message": "Missing @return tag in function 'addHashes128'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 694,
+            "message": "Mismatch in @return count for function 'addHashes128'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 47,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 694,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 698,
+            "message": "Missing @notice tag in function 'calcHashes'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 698,
+            "message": "Missing @param tag in function 'calcHashes'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 698,
+            "message": "Mismatch in @param names for function 'calcHashes'. Expected: [_lastb, _delta], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 698,
+            "message": "Missing @return tag in function 'calcHashes'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 698,
+            "message": "Mismatch in @return count for function 'calcHashes'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 64,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 698,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 81,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 698,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 700,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 702,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 704,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 706,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 708,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 710,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 712,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 714,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 716,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 718,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 722,
+            "message": "Missing @notice tag in function 'getHash'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 722,
+            "message": "Missing @param tag in function 'getHash'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 722,
+            "message": "Mismatch in @param names for function 'getHash'. Expected: [_block], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 722,
+            "message": "Missing @return tag in function 'getHash'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 722,
+            "message": "Mismatch in @return count for function 'getHash'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 44,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 722,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 722,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 723,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 724,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 728,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 735,
+            "message": "Missing @notice tag in function 'putHash'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 735,
+            "message": "Missing @return tag in function 'putHash'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 735,
+            "message": "Mismatch in @return count for function 'putHash'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 736,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 26,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 737,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 740,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 748,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 752,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 762,
+            "message": "Missing @notice tag in function 'putHashes'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 762,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 763,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 21,
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "level": "warning",
+            "line": 764,
+            "message": "GC: For [ n ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

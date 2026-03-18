@@ -1,0 +1,53 @@
+{
+  "name": "Owner Preservation for Unprotected.changeOwner (JSON)",
+  "description": "Owner should not be changed by arbitrary callers.",
+  "intent": [
+    "post: owner_out == owner_in",
+    "declared effect: rd(self, (Unprotected,owner))",
+    "disallowed by policy: wr(self, (Unprotected,owner))"
+  ],
+  "targets": [
+    {
+      "contract": "Unprotected",
+      "method": "changeOwner",
+      "inject": {
+        "pre_reads": [
+          {
+            "field": "owner",
+            "as": "owner_before_spec",
+            "trace": "in"
+          }
+        ],
+        "post_reads": [
+          {
+            "field": "owner",
+            "as": "owner_after_spec",
+            "trace": "out"
+          }
+        ],
+        "asserts": [
+          {
+            "op": "==",
+            "left": {
+              "var": "owner_after_spec"
+            },
+            "right": {
+              "var": "owner_before_spec"
+            }
+          }
+        ],
+        "declared_effects": [
+          {
+            "kind": "read",
+            "addr": "this",
+            "field": {
+              "contract": "Unprotected",
+              "name": "owner"
+            }
+          }
+        ],
+        "effect_mode": "replace"
+      }
+    }
+  ]
+}

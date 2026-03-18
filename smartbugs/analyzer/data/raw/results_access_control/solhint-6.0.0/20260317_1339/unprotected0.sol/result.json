@@ -1,0 +1,84 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 2,
+            "filename": "dataset/access_control/unprotected0.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.15 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/access_control/unprotected0.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'Unprotected'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/access_control/unprotected0.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'Unprotected'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/access_control/unprotected0.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'Unprotected'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/access_control/unprotected0.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/access_control/unprotected0.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Missing @notice tag in function 'Unprotected'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/access_control/unprotected0.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Missing @notice tag in function 'changeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/access_control/unprotected0.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Missing @param tag in function 'changeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/access_control/unprotected0.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Mismatch in @param names for function 'changeOwner'. Expected: [_newOwner], Found: []",
+            "name": "use-natspec"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

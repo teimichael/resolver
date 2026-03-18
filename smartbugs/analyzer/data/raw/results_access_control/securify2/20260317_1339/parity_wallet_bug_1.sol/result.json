@@ -1,0 +1,15 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [
+        "exception (solc.exceptions.SolcError: fixed_pragma.sol:267:13: DeclarationError: Identifier not found.)"
+    ],
+    "findings": [],
+    "infos": [],
+    "parser": {
+        "id": "securify2",
+        "mode": "solidity",
+        "version": "2025-09-12"
+    }
+}

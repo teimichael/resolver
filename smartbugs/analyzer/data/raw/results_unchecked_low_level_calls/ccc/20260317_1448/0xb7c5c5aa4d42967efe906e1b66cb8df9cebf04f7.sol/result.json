@@ -1,0 +1,33 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "9",
+            "column_end": "52",
+            "filename": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+            "line": "25",
+            "line_end": "25",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "9",
+            "column_end": "52",
+            "filename": "dataset/unchecked_low_level_calls/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol",
+            "line": "25",
+            "line_end": "25",
+            "name": "Reentrancy Vulnerability"
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.value",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

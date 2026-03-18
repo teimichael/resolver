@@ -1,0 +1,76 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "contract": "EtherStore",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "function": "withdrawFunds",
+            "impact": "High",
+            "line": 20,
+            "line_end": 30,
+            "message": "Reentrancy in EtherStore.withdrawFunds(uint256) (../sb/etherstore.sol#20-30):\n\tExternal calls:\n\t- require(bool)(msg.sender.call.value(_weiToWithdraw)()) (../sb/etherstore.sol#27)\n\tState variables written after the call(s):\n\t- balances[msg.sender] -= _weiToWithdraw (../sb/etherstore.sol#28)\n\tEtherStore.balances (../sb/etherstore.sol#14) can be used in cross function reentrancies:\n\t- EtherStore.balances (../sb/etherstore.sol#14)\n\t- EtherStore.depositFunds() (../sb/etherstore.sol#16-18)\n\t- EtherStore.withdrawFunds(uint256) (../sb/etherstore.sol#20-30)\n\t- lastWithdrawTime[msg.sender] = now (../sb/etherstore.sol#29)\n\tEtherStore.lastWithdrawTime (../sb/etherstore.sol#13) can be used in cross function reentrancies:\n\t- EtherStore.lastWithdrawTime (../sb/etherstore.sol#13)\n\t- EtherStore.withdrawFunds(uint256) (../sb/etherstore.sol#20-30)\n",
+            "name": "reentrancy-eth"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "EtherStore",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "function": "withdrawFunds",
+            "impact": "Low",
+            "line": 20,
+            "line_end": 30,
+            "message": "EtherStore.withdrawFunds(uint256) (../sb/etherstore.sol#20-30) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- require(bool)(now >= lastWithdrawTime[msg.sender] + 604800) (../sb/etherstore.sol#25)\n",
+            "name": "timestamp"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "impact": "Informational",
+            "line": 8,
+            "message": "Version constraint ^0.4.10 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ExpExponentCleanup\n\t- NestedArrayFunctionCallDecoder\n\t- ZeroFunctionSelector\n\t- DelegateCallReturnValue\n\t- ECRecoverMalformedInput\n\t- SkipEmptyStringLiteral\n\t- ConstantOptimizerSubtraction.\nIt is used by:\n\t- ^0.4.10 (../sb/etherstore.sol#8)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "contract": "EtherStore",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "function": "withdrawFunds",
+            "impact": "Informational",
+            "line": 20,
+            "line_end": 30,
+            "message": "Low level call in EtherStore.withdrawFunds(uint256) (../sb/etherstore.sol#20-30):\n\t- require(bool)(msg.sender.call.value(_weiToWithdraw)()) (../sb/etherstore.sol#27)\n",
+            "name": "low-level-calls"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "impact": "Informational",
+            "line": 20,
+            "message": "Parameter EtherStore.withdrawFunds(uint256)._weiToWithdraw (../sb/etherstore.sol#20) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "impact": "Optimization",
+            "line": 12,
+            "message": "EtherStore.withdrawalLimit (../sb/etherstore.sol#12) should be constant \n",
+            "name": "constable-states"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

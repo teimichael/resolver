@@ -1,0 +1,26 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "9",
+            "column_end": "34",
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "line": "45",
+            "line_end": "45",
+            "name": "Missing Check of Return Value from external Call"
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.transfer",
+        "Could not find the scope address needed to resolve the call address.value",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

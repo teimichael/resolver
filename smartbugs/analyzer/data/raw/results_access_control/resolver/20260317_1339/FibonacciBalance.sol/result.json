@@ -1,0 +1,34 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "FibonacciBalance",
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "message": "FibonacciBalance: Assertion may not hold: __low_call_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FibonacciBalance",
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "message": "FibonacciBalance: Assertion may not hold: __low_call_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FibonacciBalance",
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "function": "withdraw",
+            "message": "FibonacciBalance.withdraw: Potential arithmetic overflow/underflow in storage write `withdrawalCounter` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

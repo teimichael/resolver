@@ -1,0 +1,28 @@
+{
+  "name": "Timestamp Independence for TimedCrowdsale.isSaleFinished (JSON)",
+  "description": "Sale-finished predicate should avoid direct dependence on block timestamp.",
+  "intent": [
+    "post: isSaleFinished must not be miner-time dependent",
+    "flags direct timestamp threshold checks"
+  ],
+  "targets": [
+    {
+      "contract": "TimedCrowdsale",
+      "method": "isSaleFinished",
+      "inject": {
+        "asserts": [
+          {
+            "op": "==",
+            "left": {
+              "var": "__ret_0"
+            },
+            "right": {
+              "bool": false
+            }
+          }
+        ],
+        "effect_mode": "preserve"
+      }
+    }
+  ]
+}

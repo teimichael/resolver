@@ -1,0 +1,51 @@
+======================================================================
+SmartBugs Evaluation Summary – Resolver / ResolType
+======================================================================
+
+Dataset  : 143 contracts across 10 vulnerability categories
+Run date : derived from 'runid' field in CSV data
+
+── Resolver ────────────────────────────────────────────────
+  Successful analyses : 143/143 (100.0%)
+  Detection rate      : 88.1%  (security-finding metric)
+  Any-finding rate    : 88.1%
+  Mean analysis time  : 1.0s
+  Max  analysis time  : 2.6s
+
+  Per-category detection rates (Resolver):
+    Reentrancy                 100.0%
+    Access Control              88.9%
+    Arithmetic                  93.3%
+    Unchecked Calls             86.5%
+    Bad Randomness              62.5%
+    Front Running              100.0%
+    Denial of Service           66.7%
+    Short Address              100.0%
+    Time Manip.                 60.0%
+    Other                      100.0%
+
+  Finding-type breakdown (Resolver):
+  AW    = assertion_warning: violated safety/property assertion inferred or checked by Resolver.
+  ARITH = arithmetic_warning: suspicious arithmetic behavior such as overflow/underflow risk.
+  CEI   = cei_violation: checks-effects-interactions ordering is violated or interaction is unsafe.
+  None  = Resolver emitted no findings for the sample.
+
+  Category                    AW  ARITH  CEI  None  Total
+  Reentrancy                  11     23   30     0     31
+  Access Control              13      8    1     2     18
+  Arithmetic                   5     13    0     1     15
+  Unchecked Calls             34     18   14     7     52
+  Bad Randomness               3      3    2     3      8
+  Front Running                3      1    0     0      4
+  Denial of Service            3      2    2     2      6
+  Short Address                0      1    0     0      1
+  Time Manip.                  2      2    1     2      5
+  Other                        3      1    1     0      3
+
+── Baseline tools ──────────────────────────────────────────
+  Slither         detect=82.5%  success=97.2%  mean_time=1.1s
+  Solhint         detect=77.6%  success=100.0%  mean_time=1.7s
+  Securify2       detect= 0.0%  success= 0.0%  mean_time=0.7s
+  CCC             detect= 0.0%  success= 0.0%  mean_time=40.5s
+
+======================================================================

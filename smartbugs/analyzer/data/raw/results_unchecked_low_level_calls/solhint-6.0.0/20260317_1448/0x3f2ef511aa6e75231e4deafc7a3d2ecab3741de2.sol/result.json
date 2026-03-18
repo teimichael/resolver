@@ -1,0 +1,196 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.19 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'WhaleGiveaway2'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'WhaleGiveaway2'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'WhaleGiveaway2'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @notice tag in variable 'Owner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Variable name must be in mixedCase Owner",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in variable 'minEligibility'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Missing @notice tag in function 'redeem'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 12,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Missing @notice tag in function 'withdraw'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 33,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Missing @notice tag in function 'Command'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Missing @param tag in function 'Command'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Mismatch in @param names for function 'Command'. Expected: [adr, data], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Function name must be in mixedCase",
+            "name": "func-name-mixedcase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 45,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol",
+            "level": "warning",
+            "line": 45,
+            "message": "Avoid to use \".call.value()()\"",
+            "name": "avoid-call-value"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

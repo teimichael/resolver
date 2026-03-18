@@ -1,0 +1,1268 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 7,
+            "message": "Found more than One contract per file. 9 contracts found!",
+            "name": "one-contract-per-file"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.16 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Missing @author tag in contract 'SafeMath'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Missing @notice tag in contract 'SafeMath'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in function 'mul'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @param tag in function 'mul'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Mismatch in @param names for function 'mul'. Expected: [a, b], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @return tag in function 'mul'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Mismatch in @return count for function 'mul'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @notice tag in function 'div'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @param tag in function 'div'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Mismatch in @param names for function 'div'. Expected: [a, b], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @return tag in function 'div'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Mismatch in @return count for function 'div'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Missing @notice tag in function 'sub'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Missing @param tag in function 'sub'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Mismatch in @param names for function 'sub'. Expected: [a, b], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Missing @return tag in function 'sub'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Mismatch in @return count for function 'sub'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Missing @notice tag in function 'add'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Missing @param tag in function 'add'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Mismatch in @param names for function 'add'. Expected: [a, b], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Missing @return tag in function 'add'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Mismatch in @return count for function 'add'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 44,
+            "message": "Missing @author tag in contract 'ERC20Basic'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 44,
+            "message": "Missing @notice tag in contract 'ERC20Basic'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 45,
+            "message": "Missing @notice tag in variable 'totalSupply'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Missing @notice tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Missing @param tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Mismatch in @param names for function 'balanceOf'. Expected: [who], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Missing @return tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Mismatch in @return count for function 'balanceOf'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Missing @notice tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Missing @param tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Mismatch in @param names for function 'transfer'. Expected: [to, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Missing @return tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Mismatch in @return count for function 'transfer'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Missing @notice tag in event 'Transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Missing @param tag in event 'Transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Mismatch in @param names for event 'Transfer'. Expected: [from, to, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "GC: [value] on Event [Transfer] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 55,
+            "message": "Missing @author tag in contract 'BasicToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 55,
+            "message": "Missing @notice tag in contract 'BasicToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 58,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 65,
+            "message": "Missing @notice tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 65,
+            "message": "Missing @return tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 65,
+            "message": "Mismatch in @return count for function 'transfer'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 67,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 27,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 67,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 81,
+            "message": "Missing @notice tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 81,
+            "message": "Mismatch in @return names for function 'balanceOf'. Expected: [balance], Found: [An]",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 90,
+            "message": "Missing @author tag in contract 'ERC20'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 90,
+            "message": "Missing @notice tag in contract 'ERC20'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 91,
+            "message": "Missing @notice tag in function 'allowance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 91,
+            "message": "Missing @param tag in function 'allowance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 91,
+            "message": "Mismatch in @param names for function 'allowance'. Expected: [owner, spender], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 91,
+            "message": "Missing @return tag in function 'allowance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 91,
+            "message": "Mismatch in @return count for function 'allowance'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 92,
+            "message": "Missing @notice tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 92,
+            "message": "Missing @param tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 92,
+            "message": "Mismatch in @param names for function 'transferFrom'. Expected: [from, to, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 92,
+            "message": "Missing @return tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 92,
+            "message": "Mismatch in @return count for function 'transferFrom'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 93,
+            "message": "Missing @notice tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 93,
+            "message": "Missing @param tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 93,
+            "message": "Mismatch in @param names for function 'approve'. Expected: [spender, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 93,
+            "message": "Missing @return tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 93,
+            "message": "Mismatch in @return count for function 'approve'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 94,
+            "message": "Missing @notice tag in event 'Approval'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 94,
+            "message": "Missing @param tag in event 'Approval'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 94,
+            "message": "Mismatch in @param names for event 'Approval'. Expected: [owner, spender, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 94,
+            "message": "GC: [value] on Event [Approval] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 105,
+            "message": "Missing @author tag in contract 'StandardToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 105,
+            "message": "Missing @notice tag in contract 'StandardToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Missing @notice tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Missing @return tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Mismatch in @return count for function 'transferFrom'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 117,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 118,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 27,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 118,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 119,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 119,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 138,
+            "message": "Missing @notice tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 138,
+            "message": "Missing @return tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 138,
+            "message": "Mismatch in @return count for function 'approve'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 150,
+            "message": "Missing @notice tag in function 'allowance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 150,
+            "message": "Mismatch in @return names for function 'allowance'. Expected: [remaining], Found: [A]",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 160,
+            "message": "Missing @author tag in contract 'Ownable'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 160,
+            "message": "Missing @notice tag in contract 'Ownable'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 161,
+            "message": "Missing @notice tag in variable 'owner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 164,
+            "message": "Missing @notice tag in event 'OwnershipTransferred'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 164,
+            "message": "Missing @param tag in event 'OwnershipTransferred'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 164,
+            "message": "Mismatch in @param names for event 'OwnershipTransferred'. Expected: [previousOwner, newOwner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 171,
+            "message": "Missing @notice tag in function 'Ownable'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 171,
+            "message": "Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 180,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 189,
+            "message": "Missing @notice tag in function 'transferOwnership'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 58,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 189,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 190,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 201,
+            "message": "Missing @author tag in contract 'Pausable'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 201,
+            "message": "Missing @notice tag in contract 'Pausable'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 202,
+            "message": "Missing @notice tag in event 'Pause'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 203,
+            "message": "Missing @notice tag in event 'Unpause'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 205,
+            "message": "Missing @notice tag in variable 'paused'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 212,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 220,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 227,
+            "message": "Missing @notice tag in function 'pause'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 44,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 227,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 235,
+            "message": "Missing @notice tag in function 'unpause'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 43,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 235,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 247,
+            "message": "Missing @author tag in contract 'PausableToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 247,
+            "message": "Missing @notice tag in contract 'PausableToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 249,
+            "message": "Missing @notice tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 249,
+            "message": "Missing @param tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 249,
+            "message": "Mismatch in @param names for function 'transfer'. Expected: [_to, _value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 249,
+            "message": "Missing @return tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 249,
+            "message": "Mismatch in @return count for function 'transfer'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 253,
+            "message": "Missing @notice tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 253,
+            "message": "Missing @param tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 253,
+            "message": "Mismatch in @param names for function 'transferFrom'. Expected: [_from, _to, _value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 253,
+            "message": "Missing @return tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 253,
+            "message": "Mismatch in @return count for function 'transferFrom'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 257,
+            "message": "Missing @notice tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 257,
+            "message": "Missing @param tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 257,
+            "message": "Mismatch in @param names for function 'approve'. Expected: [_spender, _value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 257,
+            "message": "Missing @return tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 257,
+            "message": "Mismatch in @return count for function 'approve'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 261,
+            "message": "Missing @notice tag in function 'batchTransfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 261,
+            "message": "Missing @param tag in function 'batchTransfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 261,
+            "message": "Mismatch in @param names for function 'batchTransfer'. Expected: [_receivers, _value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 261,
+            "message": "Missing @return tag in function 'batchTransfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 261,
+            "message": "Mismatch in @return count for function 'batchTransfer'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 262,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 265,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 265,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 266,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 27,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 266,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 269,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 31,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 269,
+            "message": "GC: For [ i ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 282,
+            "message": "Missing @author tag in contract 'BecToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 282,
+            "message": "Missing @notice tag in contract 'BecToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 289,
+            "message": "Missing @notice tag in variable 'name'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 290,
+            "message": "Missing @notice tag in variable 'symbol'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 291,
+            "message": "Missing @notice tag in variable 'version'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 29,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "error",
+            "line": 291,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 292,
+            "message": "Missing @notice tag in variable 'decimals'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 297,
+            "message": "Missing @notice tag in function 'BecToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 297,
+            "message": "Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 302,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 302,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "level": "warning",
+            "line": 304,
+            "message": "Provide an error message for revert",
+            "name": "reason-string"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

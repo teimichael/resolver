@@ -1,0 +1,116 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/access_control/mycontract.sol",
+            "level": "error",
+            "line": 8,
+            "message": "Compiler version ^0.4.24 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/mycontract.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @title tag in contract 'MyContract'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/mycontract.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @author tag in contract 'MyContract'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/mycontract.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in contract 'MyContract'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/mycontract.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/mycontract.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in function 'MyContract'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/mycontract.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Constructors should use the new constructor keyword.",
+            "name": "constructor-syntax"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/mycontract.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Missing @notice tag in function 'sendTo'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/mycontract.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Missing @param tag in function 'sendTo'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/mycontract.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Mismatch in @param names for function 'sendTo'. Expected: [receiver, amount], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 39,
+            "filename": "dataset/access_control/mycontract.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/access_control/mycontract.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/access_control/mycontract.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Avoid to use tx.origin",
+            "name": "avoid-tx-origin"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

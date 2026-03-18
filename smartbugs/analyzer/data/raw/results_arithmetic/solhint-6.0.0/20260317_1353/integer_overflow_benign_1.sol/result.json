@@ -1,0 +1,100 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/integer_overflow_benign_1.sol",
+            "level": "error",
+            "line": 10,
+            "message": "Compiler version ^0.4.19 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/integer_overflow_benign_1.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @title tag in contract 'IntegerOverflowBenign1'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/integer_overflow_benign_1.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @author tag in contract 'IntegerOverflowBenign1'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/integer_overflow_benign_1.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in contract 'IntegerOverflowBenign1'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/integer_overflow_benign_1.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/integer_overflow_benign_1.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Missing @notice tag in variable 'count'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/integer_overflow_benign_1.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @notice tag in function 'run'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/integer_overflow_benign_1.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @param tag in function 'run'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/integer_overflow_benign_1.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Mismatch in @param names for function 'run'. Expected: [input], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/arithmetic/integer_overflow_benign_1.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/arithmetic/integer_overflow_benign_1.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Variable \"res\" is unused",
+            "name": "no-unused-vars"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

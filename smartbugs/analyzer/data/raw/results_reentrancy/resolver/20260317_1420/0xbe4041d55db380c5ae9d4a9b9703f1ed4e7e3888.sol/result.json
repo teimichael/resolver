@@ -1,0 +1,22 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "MONEY_BOX",
+            "filename": "dataset/reentrancy/0xbe4041d55db380c5ae9d4a9b9703f1ed4e7e3888.sol",
+            "function": "Collect",
+            "message": "MONEY_BOX.Collect: CEI violation: storage write to `Acc` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

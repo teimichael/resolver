@@ -1,0 +1,320 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "wager",
+            "message": "FiftyFlip.wager: CEI violation: storage write to `totalAmountToWhale` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "wager",
+            "message": "FiftyFlip.wager: CEI violation: storage write to `bets` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "wager",
+            "message": "FiftyFlip.wager: CEI violation: storage write to `bets` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "wager",
+            "message": "FiftyFlip.wager: CEI violation: storage write to `bets` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "wager",
+            "message": "FiftyFlip.wager: CEI violation: storage write to `bets` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: this.balance >= ((lockedInBets_0 + jackpotSize_0) + devFeeSize_0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: bet_0.player == 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: amount_0 >= MIN_BET_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: amount_0 <= MAX_BET_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: __call_getCollateralBalance >= (2 * amount_0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: block.number <= ticketLastBlock_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: secretSigner_0 == __call_ecrecover",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: this.balance >= ((lockedInBets_0 + jackpotSize_0) + devFeeSize_0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: bet_0.player != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: bet_0.amount != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: true == false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: donateAmount_0[msg.sender] >= amount_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: this.balance >= ((lockedInBets_0 + jackpotSize_0) + devFeeSize_0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: bet_0.amount != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: block.number > (bet_0.blockNumber + BET_EXPIRATION_BLOCKS_0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: this.balance >= ((lockedInBets_0 + jackpotSize_0) + devFeeSize_0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: devFeeSize_0 >= withdrawAmount_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: withdrawAmount_0 <= this.balance",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: devFeeSize_0 <= this.balance",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: msg.sender == autoPlayBot_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: this.balance >= ((lockedInBets_0 + jackpotSize_0) + devFeeSize_0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: devFeeSize_0 >= withdrawAmount_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: withdrawAmount_0 <= this.balance",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: devFeeSize_0 <= this.balance",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: lockedInBets_0 == 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "message": "FiftyFlip: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "wager",
+            "message": "FiftyFlip.wager: Potential arithmetic overflow/underflow in storage write `jackpotSize` (operators: *, +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "wager",
+            "message": "FiftyFlip.wager: Potential arithmetic overflow/underflow in storage write `devFeeSize` (operators: *, +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "wager",
+            "message": "FiftyFlip.wager: Potential arithmetic overflow/underflow in storage write `lockedInBets` (operators: *, +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "wager",
+            "message": "FiftyFlip.wager: Potential arithmetic overflow/underflow in storage write `totalAmountToWhale` (operators: *, +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "play",
+            "message": "FiftyFlip.play: Potential arithmetic overflow/underflow in storage write `lockedInBets` (operators: *, -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "donateForContractHealth",
+            "message": "FiftyFlip.donateForContractHealth: Potential arithmetic overflow/underflow in storage write `donateAmount` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "sendRefund",
+            "message": "FiftyFlip.sendRefund: Potential arithmetic overflow/underflow in storage write `lockedInBets` (operators: *, -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

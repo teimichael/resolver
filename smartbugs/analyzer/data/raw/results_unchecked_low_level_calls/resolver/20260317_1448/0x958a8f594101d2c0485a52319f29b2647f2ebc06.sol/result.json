@@ -1,0 +1,33 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Owned",
+            "filename": "dataset/unchecked_low_level_calls/0x958a8f594101d2c0485a52319f29b2647f2ebc06.sol",
+            "message": "Owned: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Owned",
+            "filename": "dataset/unchecked_low_level_calls/0x958a8f594101d2c0485a52319f29b2647f2ebc06.sol",
+            "message": "Owned: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Marriage",
+            "filename": "dataset/unchecked_low_level_calls/0x958a8f594101d2c0485a52319f29b2647f2ebc06.sol",
+            "message": "Marriage: Assertion may not hold: majorEvents_0.length == 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

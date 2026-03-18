@@ -1,0 +1,38 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Private_Bank",
+            "filename": "dataset/reentrancy/0xb5e1b1ee15c6fa0e48fce100125569d430f1bd12.sol",
+            "function": "CashOut",
+            "message": "Private_Bank.CashOut: CEI violation: storage write to `balances` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Private_Bank",
+            "filename": "dataset/reentrancy/0xb5e1b1ee15c6fa0e48fce100125569d430f1bd12.sol",
+            "function": "Deposit",
+            "message": "Private_Bank.Deposit: Potential arithmetic overflow/underflow in storage write `balances` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Private_Bank",
+            "filename": "dataset/reentrancy/0xb5e1b1ee15c6fa0e48fce100125569d430f1bd12.sol",
+            "function": "CashOut",
+            "message": "Private_Bank.CashOut: Potential arithmetic overflow/underflow in storage write `balances` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

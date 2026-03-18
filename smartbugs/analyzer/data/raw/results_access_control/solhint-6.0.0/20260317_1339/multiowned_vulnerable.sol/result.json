@@ -1,0 +1,236 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 7,
+            "message": "Found more than One contract per file. 2 contracts found!",
+            "name": "one-contract-per-file"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.23 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @author tag in contract 'MultiOwnable'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in contract 'MultiOwnable'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Missing @notice tag in variable 'root'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in variable 'owners'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 29,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 38,
+            "message": "Missing @notice tag in function 'newOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 38,
+            "message": "Missing @param tag in function 'newOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 38,
+            "message": "Mismatch in @param names for function 'newOwner'. Expected: [_owner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 38,
+            "message": "Missing @return tag in function 'newOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 38,
+            "message": "Mismatch in @return count for function 'newOwner'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Missing @notice tag in function 'deleteOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Missing @param tag in function 'deleteOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Mismatch in @param names for function 'deleteOwner'. Expected: [_owner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Missing @return tag in function 'deleteOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Mismatch in @return count for function 'deleteOwner'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 50,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 54,
+            "message": "Missing @title tag in contract 'TestContract'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 54,
+            "message": "Missing @author tag in contract 'TestContract'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 54,
+            "message": "Missing @notice tag in contract 'TestContract'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 56,
+            "message": "Missing @notice tag in function 'withdrawAll'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 56,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 60,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "level": "warning",
+            "line": 60,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

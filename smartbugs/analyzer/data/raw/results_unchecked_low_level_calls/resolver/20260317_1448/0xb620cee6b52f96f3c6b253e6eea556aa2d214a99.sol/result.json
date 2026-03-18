@@ -1,0 +1,127 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "DrainMe",
+            "filename": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+            "function": "becomePlayer",
+            "message": "DrainMe.becomePlayer: CEI violation: storage write to `approvedPlayers` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "DrainMe",
+            "filename": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+            "message": "DrainMe: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DrainMe",
+            "filename": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+            "message": "DrainMe: Assertion may not hold: msg.value >= 20000000000000000",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DrainMe",
+            "filename": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+            "message": "DrainMe: Assertion may not hold: approvedPlayers_0[msg.sender] != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DrainMe",
+            "filename": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+            "message": "DrainMe: Assertion may not hold: msg.value >= 10000000000000000",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DrainMe",
+            "filename": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+            "message": "DrainMe: Assertion may not hold: approvedPlayers_0[msg.sender] != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DrainMe",
+            "filename": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+            "message": "DrainMe: Assertion may not hold: msg.value >= 5000000000000000",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DrainMe",
+            "filename": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+            "message": "DrainMe: Assertion may not hold: approvedPlayers_0[msg.sender] != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DrainMe",
+            "filename": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+            "message": "DrainMe: Assertion may not hold: msg.value >= 5000000000000000",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DrainMe",
+            "filename": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+            "message": "DrainMe: Assertion may not hold: approvedPlayers_0[msg.sender] != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DrainMe",
+            "filename": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+            "message": "DrainMe: Assertion may not hold: approvedPlayers_0[msg.sender] != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DrainMe",
+            "filename": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+            "message": "DrainMe: Assertion may not hold: approvedPlayers_0[msg.sender] != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DrainMe",
+            "filename": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+            "message": "DrainMe: Assertion may not hold: approvedPlayers_0[msg.sender] != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DrainMe",
+            "filename": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+            "message": "DrainMe: Assertion may not hold: msg.value >= 10000000000000000",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DrainMe",
+            "filename": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+            "message": "DrainMe: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DrainMe",
+            "filename": "dataset/unchecked_low_level_calls/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol",
+            "message": "DrainMe: Assertion may not hold: msg.sender == winner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

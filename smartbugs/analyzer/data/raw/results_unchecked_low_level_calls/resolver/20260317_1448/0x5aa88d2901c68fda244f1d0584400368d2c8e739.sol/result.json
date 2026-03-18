@@ -1,0 +1,26 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "MultiplicatorX3",
+            "filename": "dataset/unchecked_low_level_calls/0x5aa88d2901c68fda244f1d0584400368d2c8e739.sol",
+            "message": "MultiplicatorX3: Assertion may not hold: msg.sender == Owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "MultiplicatorX3",
+            "filename": "dataset/unchecked_low_level_calls/0x5aa88d2901c68fda244f1d0584400368d2c8e739.sol",
+            "message": "MultiplicatorX3: Assertion may not hold: msg.sender == Owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Unchecked Low-Level Call Policy for 0xf2570186500a46986f3139f65afedc2afe4f445d.sol (JSON)",
+  "description": "Critical methods should not contain unchecked low-level call/send effects under this policy.",
+  "intent": [
+    "policy: disallow low-level external interaction effects (invk/send) in targeted methods",
+    "effect_mode=replace with empty declared effects to surface undeclared invk/send as findings"
+  ],
+  "targets": [
+    {
+      "contract": "RealOldFuckMaker",
+      "method": "makeOldFucks",
+      "inject": {
+        "declared_effects": [],
+        "effect_mode": "replace"
+      }
+    }
+  ]
+}

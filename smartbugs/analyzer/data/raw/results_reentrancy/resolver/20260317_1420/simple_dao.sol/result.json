@@ -1,0 +1,38 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "SimpleDAO",
+            "filename": "dataset/reentrancy/simple_dao.sol",
+            "function": "withdraw",
+            "message": "SimpleDAO.withdraw: CEI violation: storage write to `credit` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "SimpleDAO",
+            "filename": "dataset/reentrancy/simple_dao.sol",
+            "function": "donate",
+            "message": "SimpleDAO.donate: Potential arithmetic overflow/underflow in storage write `credit` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SimpleDAO",
+            "filename": "dataset/reentrancy/simple_dao.sol",
+            "function": "withdraw",
+            "message": "SimpleDAO.withdraw: Potential arithmetic overflow/underflow in storage write `credit` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

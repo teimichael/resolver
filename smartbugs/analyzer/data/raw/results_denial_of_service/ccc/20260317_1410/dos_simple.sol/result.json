@@ -1,0 +1,25 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "13",
+            "column_end": "15",
+            "filename": "dataset/denial_of_service/dos_simple.sol",
+            "line": "17",
+            "line_end": "19",
+            "name": "Operation may lead to a denial of essential contract function."
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.push",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

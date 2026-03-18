@@ -1,0 +1,100 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "contract": "SimpleWallet",
+            "filename": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+            "function": "sendMoney",
+            "impact": "Medium",
+            "line": 31,
+            "line_end": 34,
+            "message": "SimpleWallet.sendMoney(address,uint256,bytes) (../sb/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol#31-34) ignores return value by _target.call.value(_value)(_data) (../sb/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol#33)\n",
+            "name": "unchecked-lowlevel"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+            "impact": "Low",
+            "line": 31,
+            "message": "SimpleWallet.sendMoney(address,uint256,bytes)._target (../sb/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol#31) lacks a zero-check on :\n\t\t- _target.call.value(_value)(_data) (../sb/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol#33)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.24 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData.\nIt is used by:\n\t- ^0.4.24 (../sb/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "contract": "SimpleWallet",
+            "filename": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+            "function": "sendMoney",
+            "impact": "Informational",
+            "line": 31,
+            "line_end": 34,
+            "message": "Low level call in SimpleWallet.sendMoney(address,uint256,bytes) (../sb/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol#31-34):\n\t- _target.call.value(_value)(_data) (../sb/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol#33)\n",
+            "name": "low-level-calls"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+            "impact": "Informational",
+            "line": 31,
+            "message": "Parameter SimpleWallet.sendMoney(address,uint256,bytes)._data (../sb/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol#31) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+            "impact": "Informational",
+            "line": 31,
+            "message": "Parameter SimpleWallet.sendMoney(address,uint256,bytes)._target (../sb/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol#31) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+            "impact": "Informational",
+            "line": 27,
+            "message": "Parameter SimpleWallet.withdraw(uint256)._value (../sb/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol#27) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+            "impact": "Informational",
+            "line": 31,
+            "message": "Parameter SimpleWallet.sendMoney(address,uint256,bytes)._value (../sb/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol#31) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "SimpleWallet",
+            "filename": "dataset/unchecked_low_level_calls/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol",
+            "function": "sendMoney",
+            "impact": "Optimization",
+            "line": 31,
+            "line_end": 34,
+            "message": "sendMoney(address,uint256,bytes) should be declared external:\n\t- SimpleWallet.sendMoney(address,uint256,bytes) (../sb/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol#31-34)\n",
+            "name": "external-function"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

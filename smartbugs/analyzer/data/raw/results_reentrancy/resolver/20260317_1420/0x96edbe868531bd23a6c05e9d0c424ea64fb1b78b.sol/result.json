@@ -1,0 +1,22 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "PENNY_BY_PENNY",
+            "filename": "dataset/reentrancy/0x96edbe868531bd23a6c05e9d0c424ea64fb1b78b.sol",
+            "function": "Collect",
+            "message": "PENNY_BY_PENNY.Collect: CEI violation: storage write to `Acc` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

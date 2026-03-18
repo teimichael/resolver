@@ -1,0 +1,314 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "houseKeeping",
+            "message": "SmartBillions.houseKeeping: CEI violation: storage write to `dividendPeriod` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "SafeMath",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SafeMath: Assertion may not hold: b_0 <= a_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "BasicToken",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "BasicToken: Assertion may not hold: msg.data.length >= (size + 4)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "StandardToken",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "StandardToken: Assertion may not hold: \u00ac((_value_0 != 0) && (allowed_0[msg.sender][_spender_0] != 0)) != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: msg.sender == owner",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: _who_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: msg.sender == animator",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: _who_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: msg.sender == owner",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: ((investStart_0 == 1 \u2227 hashFirst_0 > 0) \u2227 block.number < _when_0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: msg.sender == owner",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: msg.sender == owner",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: msg.sender == owner",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: (_amount_0 > 0 \u2227 this.balance >= ((((investBalance_0 * 9) / 10) + walletBalance_0) + _amount_0))",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: ((_amount_0 <= (this.balance / 400)) != 0 \u2227 (coldStoreLast_0 + (((4 * 60) * 24) * 7)) <= block.number)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: ((investStart_0 > 1 \u2227 block.number < (investStart_0 + (hashesSize_0 * 5))) \u2227 investBalance_0 < investBalanceMax_0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: investStart_0 == 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: investStart_0 == 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: block.number > player_0.blockNum",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: (msg.value <= 1000000000000000000 \u2227 msg.value < hashBetMax_0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "message": "SmartBillions: Assertion may not hold: ((hashFirst_0 == 0 \u2227 _sadd_0 > 0) \u2227 _sadd_0 <= hashesSize_0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "resetBet",
+            "message": "SmartBillions.resetBet: Potential arithmetic overflow/underflow in storage write `hashNext` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "houseKeeping",
+            "message": "SmartBillions.houseKeeping: Potential arithmetic overflow/underflow in storage write `dividendPeriod` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "payWallet",
+            "message": "SmartBillions.payWallet: Potential arithmetic overflow/underflow in storage write `walletBalance` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "pay",
+            "message": "SmartBillions.pay: Potential arithmetic overflow/underflow in storage write `walletBalance` (operators: +, -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "invest",
+            "message": "SmartBillions.invest: Potential arithmetic overflow/underflow in storage write `investBalance` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "invest",
+            "message": "SmartBillions.invest: Potential arithmetic overflow/underflow in storage write `walletBalance` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "invest",
+            "message": "SmartBillions.invest: Potential arithmetic overflow/underflow in storage write `walletBalance` (operators: *, +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "disinvest",
+            "message": "SmartBillions.disinvest: Potential arithmetic overflow/underflow in storage write `investBalance` (operators: *, -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "commitDividend",
+            "message": "SmartBillions.commitDividend: Potential arithmetic overflow/underflow in storage write `walletBalance` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "playSystem",
+            "message": "SmartBillions.playSystem: Potential arithmetic overflow/underflow in storage write `dividends` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "playSystem",
+            "message": "SmartBillions.playSystem: Potential arithmetic overflow/underflow in storage write `walletBalance` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "playSystem",
+            "message": "SmartBillions.playSystem: Potential arithmetic overflow/underflow in storage write `hashNext` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "playSystem",
+            "message": "SmartBillions.playSystem: Potential arithmetic overflow/underflow in storage write `hashNext` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "playSystem",
+            "message": "SmartBillions.playSystem: Potential arithmetic overflow/underflow in storage write `hashBetSum` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "addHashes",
+            "message": "SmartBillions.addHashes: Potential arithmetic overflow/underflow in storage write `hashes.length` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "addHashes",
+            "message": "SmartBillions.addHashes: Potential arithmetic overflow/underflow in storage write `hashFirst` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "addHashes",
+            "message": "SmartBillions.addHashes: Potential arithmetic overflow/underflow in storage write `hashLast` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "putHash",
+            "message": "SmartBillions.putHash: Potential arithmetic overflow/underflow in storage write `hashes` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SmartBillions",
+            "filename": "dataset/bad_randomness/smart_billions.sol",
+            "function": "putHash",
+            "message": "SmartBillions.putHash: Potential arithmetic overflow/underflow in storage write `hashLast` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

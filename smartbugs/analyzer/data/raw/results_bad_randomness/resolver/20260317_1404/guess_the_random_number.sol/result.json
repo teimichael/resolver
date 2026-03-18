@@ -1,0 +1,26 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "GuessTheRandomNumberChallenge",
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "message": "GuessTheRandomNumberChallenge: Assertion may not hold: msg.value == 1000000000000000000",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "GuessTheRandomNumberChallenge",
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "message": "GuessTheRandomNumberChallenge: Assertion may not hold: msg.value == 1000000000000000000",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

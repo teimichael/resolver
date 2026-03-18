@@ -1,0 +1,40 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "EthTxOrderDependenceMinimal",
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "message": "EthTxOrderDependenceMinimal: Assertion may not hold: \u00acclaimed_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "EthTxOrderDependenceMinimal",
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "message": "EthTxOrderDependenceMinimal: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "EthTxOrderDependenceMinimal",
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "message": "EthTxOrderDependenceMinimal: Assertion may not hold: \u00acclaimed_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "EthTxOrderDependenceMinimal",
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "message": "EthTxOrderDependenceMinimal: Assertion may not hold: submission_0 < 10",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

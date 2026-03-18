@@ -1,0 +1,1044 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "error",
+            "line": 8,
+            "message": "Compiler version ^0.4.0 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @title tag in contract 'Lotto'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @author tag in contract 'Lotto'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in contract 'Lotto'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in variable 'blocksPerRound'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @notice tag in variable 'ticketPrice'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Missing @notice tag in variable 'blockReward'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @notice tag in function 'getBlocksPerRound'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @return tag in function 'getBlocksPerRound'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Mismatch in @return count for function 'getBlocksPerRound'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 52,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Missing @notice tag in function 'getTicketPrice'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Missing @return tag in function 'getTicketPrice'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Mismatch in @return count for function 'getTicketPrice'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 49,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 29,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Missing @notice tag in function 'getRoundIndex'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Missing @return tag in function 'getRoundIndex'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Mismatch in @return count for function 'getRoundIndex'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 49,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Missing @notice tag in function 'getIsCashed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Missing @param tag in function 'getIsCashed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Mismatch in @param names for function 'getIsCashed'. Expected: [roundIndex, subpotIndex], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Missing @return tag in function 'getIsCashed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Mismatch in @return count for function 'getIsCashed'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 27,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 43,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Missing @notice tag in function 'calculateWinner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Missing @param tag in function 'calculateWinner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Mismatch in @param names for function 'calculateWinner'. Expected: [roundIndex, subpotIndex], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Missing @return tag in function 'calculateWinner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Mismatch in @return count for function 'calculateWinner'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 31,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 48,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 79,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 62,
+            "message": "GC: For [ buyerIndex ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 72,
+            "message": "Missing @notice tag in function 'getDecisionBlockNumber'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 72,
+            "message": "Missing @param tag in function 'getDecisionBlockNumber'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 72,
+            "message": "Mismatch in @param names for function 'getDecisionBlockNumber'. Expected: [roundIndex, subpotIndex], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 72,
+            "message": "Missing @return tag in function 'getDecisionBlockNumber'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 72,
+            "message": "Mismatch in @return count for function 'getDecisionBlockNumber'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 72,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 38,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 72,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 54,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 72,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 90,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 72,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 76,
+            "message": "Missing @notice tag in function 'getSubpotsCount'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 76,
+            "message": "Missing @param tag in function 'getSubpotsCount'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 76,
+            "message": "Mismatch in @param names for function 'getSubpotsCount'. Expected: [roundIndex], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 76,
+            "message": "Missing @return tag in function 'getSubpotsCount'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 76,
+            "message": "Mismatch in @return count for function 'getSubpotsCount'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 76,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 31,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 76,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 65,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 76,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 80,
+            "message": "GC: For [ subpotsCount ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 85,
+            "message": "Missing @notice tag in function 'getSubpot'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 85,
+            "message": "Missing @param tag in function 'getSubpot'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 85,
+            "message": "Mismatch in @param names for function 'getSubpot'. Expected: [roundIndex], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 85,
+            "message": "Missing @return tag in function 'getSubpot'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 85,
+            "message": "Mismatch in @return count for function 'getSubpot'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 85,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 25,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 85,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 59,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 85,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 89,
+            "message": "Missing @notice tag in function 'cash'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 89,
+            "message": "Missing @param tag in function 'cash'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 89,
+            "message": "Mismatch in @param names for function 'cash'. Expected: [roundIndex, subpotIndex], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 89,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 20,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 89,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 37,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 89,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 93,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 109,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 111,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 115,
+            "message": "Missing @notice tag in function 'getHashOfBlock'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 115,
+            "message": "Missing @param tag in function 'getHashOfBlock'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 115,
+            "message": "Mismatch in @param names for function 'getHashOfBlock'. Expected: [blockIndex], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 115,
+            "message": "Missing @return tag in function 'getHashOfBlock'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 115,
+            "message": "Mismatch in @return count for function 'getHashOfBlock'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 115,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 30,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 115,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 64,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 115,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 119,
+            "message": "Missing @notice tag in function 'getBuyers'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 119,
+            "message": "Missing @param tag in function 'getBuyers'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 119,
+            "message": "Mismatch in @param names for function 'getBuyers'. Expected: [roundIndex, buyer], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 119,
+            "message": "Missing @return tag in function 'getBuyers'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 119,
+            "message": "Mismatch in @return count for function 'getBuyers'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 119,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 25,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 119,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 41,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 119,
+            "message": "Variable \"buyer\" is unused",
+            "name": "no-unused-vars"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 123,
+            "message": "Missing @notice tag in function 'getTicketsCountByBuyer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 123,
+            "message": "Missing @param tag in function 'getTicketsCountByBuyer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 123,
+            "message": "Mismatch in @param names for function 'getTicketsCountByBuyer'. Expected: [roundIndex, buyer], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 123,
+            "message": "Missing @return tag in function 'getTicketsCountByBuyer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 123,
+            "message": "Mismatch in @return count for function 'getTicketsCountByBuyer'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 123,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 38,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 123,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 87,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 123,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Missing @notice tag in function 'getPot'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Missing @param tag in function 'getPot'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Mismatch in @param names for function 'getPot'. Expected: [roundIndex], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Missing @return tag in function 'getPot'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Mismatch in @return count for function 'getPot'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 56,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 131,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 131,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 131,
+            "message": "Fallback function must be simple",
+            "name": "no-complex-fallback"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 141,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 146,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 33,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 149,
+            "message": "GC: For [ rounds ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 150,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 153,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 154,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "level": "warning",
+            "line": 157,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

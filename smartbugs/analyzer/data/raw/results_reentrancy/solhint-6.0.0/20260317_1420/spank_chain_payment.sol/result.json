@@ -1,0 +1,2756 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Found more than One contract per file. 5 contracts found!",
+            "name": "one-contract-per-file"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "error",
+            "line": 9,
+            "message": "Compiler version ^0.4.23 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Missing @title tag in contract 'Token'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Missing @author tag in contract 'Token'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Missing @notice tag in contract 'Token'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Missing @notice tag in variable 'totalSupply'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Missing @notice tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Mismatch in @return names for function 'balanceOf'. Expected: [balance], Found: [The]",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Mismatch in @return names for function 'transfer'. Expected: [success], Found: [Whether]",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "Mismatch in @return names for function 'transferFrom'. Expected: [success], Found: [Whether]",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Mismatch in @return names for function 'approve'. Expected: [success], Found: [Whether]",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 52,
+            "message": "Missing @notice tag in function 'allowance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 52,
+            "message": "Mismatch in @return names for function 'allowance'. Expected: [remaining], Found: [Amount]",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 54,
+            "message": "Missing @notice tag in event 'Transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 54,
+            "message": "Missing @param tag in event 'Transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 54,
+            "message": "Mismatch in @param names for event 'Transfer'. Expected: [_from, _to, _value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 54,
+            "message": "GC: [_value] on Event [Transfer] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 55,
+            "message": "Missing @notice tag in event 'Approval'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 55,
+            "message": "Missing @param tag in event 'Approval'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 55,
+            "message": "Mismatch in @param names for event 'Approval'. Expected: [_owner, _spender, _value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 55,
+            "message": "GC: [_value] on Event [Approval] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 58,
+            "message": "Missing @title tag in contract 'ECTools'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 58,
+            "message": "Missing @author tag in contract 'ECTools'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 58,
+            "message": "Missing @notice tag in contract 'ECTools'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 62,
+            "message": "Missing @notice tag in function 'recoverSigner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 62,
+            "message": "Missing @param tag in function 'recoverSigner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 62,
+            "message": "Mismatch in @param names for function 'recoverSigner'. Expected: [_hashedMsg, _sig], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 62,
+            "message": "Missing @return tag in function 'recoverSigner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 62,
+            "message": "Mismatch in @return count for function 'recoverSigner'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 63,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 76,
+            "message": "Avoid to use inline assembly. It is acceptable only in rare cases",
+            "name": "no-inline-assembly"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 91,
+            "message": "Missing @notice tag in function 'isSignedBy'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 91,
+            "message": "Missing @param tag in function 'isSignedBy'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 91,
+            "message": "Mismatch in @param names for function 'isSignedBy'. Expected: [_hashedMsg, _sig, _addr], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 91,
+            "message": "Missing @return tag in function 'isSignedBy'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 91,
+            "message": "Mismatch in @return count for function 'isSignedBy'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 92,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 98,
+            "message": "Missing @notice tag in function 'hexstrToBytes'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 98,
+            "message": "Missing @param tag in function 'hexstrToBytes'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 98,
+            "message": "Mismatch in @param names for function 'hexstrToBytes'. Expected: [_hexstr], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 98,
+            "message": "Missing @return tag in function 'hexstrToBytes'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 98,
+            "message": "Mismatch in @return count for function 'hexstrToBytes'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 99,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 100,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 103,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 15,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 106,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 109,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 19,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 110,
+            "message": "GC: For [ k ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Missing @notice tag in function 'parseInt16Char'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Missing @param tag in function 'parseInt16Char'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Mismatch in @param names for function 'parseInt16Char'. Expected: [_char], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Missing @return tag in function 'parseInt16Char'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Mismatch in @return count for function 'parseInt16Char'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 65,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 15,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 119,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 37,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 119,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 121,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 44,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 121,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 123,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 44,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 123,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 126,
+            "message": "Provide an error message for revert",
+            "name": "reason-string"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 132,
+            "message": "Missing @notice tag in function 'uintToBytes32'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 132,
+            "message": "Missing @param tag in function 'uintToBytes32'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 132,
+            "message": "Mismatch in @param names for function 'uintToBytes32'. Expected: [_uint], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 132,
+            "message": "Missing @return tag in function 'uintToBytes32'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 132,
+            "message": "Mismatch in @return names for function 'uintToBytes32'. Expected: [b], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 29,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 132,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 134,
+            "message": "Avoid to use inline assembly. It is acceptable only in rare cases",
+            "name": "no-inline-assembly"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 139,
+            "message": "Missing @notice tag in function 'toEthereumSignedMessage'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 139,
+            "message": "Missing @param tag in function 'toEthereumSignedMessage'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 139,
+            "message": "Mismatch in @param names for function 'toEthereumSignedMessage'. Expected: [_msg], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 139,
+            "message": "Missing @return tag in function 'toEthereumSignedMessage'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 139,
+            "message": "Mismatch in @return count for function 'toEthereumSignedMessage'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 140,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 141,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 147,
+            "message": "Missing @notice tag in function 'uintToString'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 147,
+            "message": "Missing @param tag in function 'uintToString'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 147,
+            "message": "Mismatch in @param names for function 'uintToString'. Expected: [_uint], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 147,
+            "message": "Missing @return tag in function 'uintToString'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 147,
+            "message": "Mismatch in @return names for function 'uintToString'. Expected: [str], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 28,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 147,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 148,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 149,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 151,
+            "message": "GC: For [ len ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 155,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 157,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 16,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 159,
+            "message": "GC: For [ i ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 167,
+            "message": "Missing @notice tag in function 'substring'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 167,
+            "message": "Missing @param tag in function 'substring'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 167,
+            "message": "Mismatch in @param names for function 'substring'. Expected: [_str, _startIndex, _endIndex], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 167,
+            "message": "Missing @return tag in function 'substring'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 167,
+            "message": "Mismatch in @return count for function 'substring'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 38,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 167,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 56,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 167,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 169,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 169,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 170,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 170,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 171,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 171,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 15,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 174,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 52,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 174,
+            "message": "GC: For [ i ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 180,
+            "message": "Missing @title tag in contract 'StandardToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 180,
+            "message": "Missing @author tag in contract 'StandardToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 180,
+            "message": "Missing @notice tag in contract 'StandardToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 182,
+            "message": "Missing @notice tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 182,
+            "message": "Missing @param tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 182,
+            "message": "Mismatch in @param names for function 'transfer'. Expected: [_to, _value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 182,
+            "message": "Missing @return tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 182,
+            "message": "Mismatch in @return names for function 'transfer'. Expected: [success], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 187,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 187,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 194,
+            "message": "Missing @notice tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 194,
+            "message": "Missing @param tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 194,
+            "message": "Mismatch in @param names for function 'transferFrom'. Expected: [_from, _to, _value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 194,
+            "message": "Missing @return tag in function 'transferFrom'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 194,
+            "message": "Mismatch in @return names for function 'transferFrom'. Expected: [success], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 197,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 197,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 47,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 197,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 205,
+            "message": "Missing @notice tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 205,
+            "message": "Missing @param tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 205,
+            "message": "Mismatch in @param names for function 'balanceOf'. Expected: [_owner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 205,
+            "message": "Missing @return tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 205,
+            "message": "Mismatch in @return names for function 'balanceOf'. Expected: [balance], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 209,
+            "message": "Missing @notice tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 209,
+            "message": "Missing @param tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 209,
+            "message": "Mismatch in @param names for function 'approve'. Expected: [_spender, _value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 209,
+            "message": "Missing @return tag in function 'approve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 209,
+            "message": "Mismatch in @return names for function 'approve'. Expected: [success], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 215,
+            "message": "Missing @notice tag in function 'allowance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 215,
+            "message": "Missing @param tag in function 'allowance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 215,
+            "message": "Mismatch in @param names for function 'allowance'. Expected: [_owner, _spender], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 215,
+            "message": "Missing @return tag in function 'allowance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 215,
+            "message": "Mismatch in @return names for function 'allowance'. Expected: [remaining], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 219,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 220,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 223,
+            "message": "Missing @title tag in contract 'HumanStandardToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 223,
+            "message": "Missing @author tag in contract 'HumanStandardToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 223,
+            "message": "Missing @notice tag in contract 'HumanStandardToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 233,
+            "message": "Missing @notice tag in variable 'name'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 234,
+            "message": "Missing @notice tag in variable 'decimals'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 235,
+            "message": "Missing @notice tag in variable 'symbol'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 236,
+            "message": "Missing @notice tag in variable 'version'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 30,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "error",
+            "line": 236,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 238,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 238,
+            "message": "Missing @param tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 238,
+            "message": "Mismatch in @param names for function '<anonymous>'. Expected: [_initialAmount, _tokenName, _decimalUnits, _tokenSymbol], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 252,
+            "message": "Missing @notice tag in function 'approveAndCall'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 252,
+            "message": "Missing @param tag in function 'approveAndCall'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 252,
+            "message": "Mismatch in @param names for function 'approveAndCall'. Expected: [_spender, _value, _extraData], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 252,
+            "message": "Missing @return tag in function 'approveAndCall'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 252,
+            "message": "Mismatch in @return names for function 'approveAndCall'. Expected: [success], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 259,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 259,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 47,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 259,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 264,
+            "message": "Missing @title tag in contract 'LedgerChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 264,
+            "message": "Missing @author tag in contract 'LedgerChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 264,
+            "message": "Missing @notice tag in contract 'LedgerChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 266,
+            "message": "Missing @notice tag in variable 'NAME'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 267,
+            "message": "Missing @notice tag in variable 'VERSION'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 269,
+            "message": "Missing @notice tag in variable 'numChannels'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 271,
+            "message": "Missing @notice tag in event 'DidLCOpen'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 271,
+            "message": "Missing @param tag in event 'DidLCOpen'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 271,
+            "message": "Mismatch in @param names for event 'DidLCOpen'. Expected: [channelId, partyA, partyI, ethBalanceA, token, tokenBalanceA, LCopenTimeout], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 278,
+            "message": "Variable name must be in mixedCase LCopenTimeout",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 281,
+            "message": "Missing @notice tag in event 'DidLCJoin'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 281,
+            "message": "Missing @param tag in event 'DidLCJoin'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 281,
+            "message": "Mismatch in @param names for event 'DidLCJoin'. Expected: [channelId, ethBalanceI, tokenBalanceI], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 281,
+            "message": "GC: [ethBalanceI] on Event [DidLCJoin] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 281,
+            "message": "GC: [tokenBalanceI] on Event [DidLCJoin] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 287,
+            "message": "Missing @notice tag in event 'DidLCDeposit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 287,
+            "message": "Missing @param tag in event 'DidLCDeposit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 287,
+            "message": "Mismatch in @param names for event 'DidLCDeposit'. Expected: [channelId, recipient, deposit, isToken], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 287,
+            "message": "GC: [deposit] on Event [DidLCDeposit] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 287,
+            "message": "GC: [isToken] on Event [DidLCDeposit] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 294,
+            "message": "Missing @notice tag in event 'DidLCUpdateState'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 294,
+            "message": "Missing @param tag in event 'DidLCUpdateState'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 294,
+            "message": "Mismatch in @param names for event 'DidLCUpdateState'. Expected: [channelId, sequence, numOpenVc, ethBalanceA, tokenBalanceA, ethBalanceI, tokenBalanceI, vcRoot, updateLCtimeout], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 294,
+            "message": "GC: [sequence] on Event [DidLCUpdateState] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 294,
+            "message": "GC: [numOpenVc] on Event [DidLCUpdateState] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 294,
+            "message": "GC: [ethBalanceA] on Event [DidLCUpdateState] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 294,
+            "message": "GC: [tokenBalanceA] on Event [DidLCUpdateState] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 294,
+            "message": "GC: [ethBalanceI] on Event [DidLCUpdateState] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 294,
+            "message": "GC: [tokenBalanceI] on Event [DidLCUpdateState] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 294,
+            "message": "GC: [updateLCtimeout] on Event [DidLCUpdateState] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 306,
+            "message": "Missing @notice tag in event 'DidLCClose'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 306,
+            "message": "Missing @param tag in event 'DidLCClose'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 306,
+            "message": "Mismatch in @param names for event 'DidLCClose'. Expected: [channelId, sequence, ethBalanceA, tokenBalanceA, ethBalanceI, tokenBalanceI], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 306,
+            "message": "GC: [sequence] on Event [DidLCClose] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 306,
+            "message": "GC: [ethBalanceA] on Event [DidLCClose] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 306,
+            "message": "GC: [tokenBalanceA] on Event [DidLCClose] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 306,
+            "message": "GC: [ethBalanceI] on Event [DidLCClose] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 306,
+            "message": "GC: [tokenBalanceI] on Event [DidLCClose] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 315,
+            "message": "Missing @notice tag in event 'DidVCInit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 315,
+            "message": "Missing @param tag in event 'DidVCInit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 315,
+            "message": "Mismatch in @param names for event 'DidVCInit'. Expected: [lcId, vcId, proof, sequence, partyA, partyB, balanceA, balanceB], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 315,
+            "message": "GC: [sequence] on Event [DidVCInit] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 315,
+            "message": "GC: [partyA] on Event [DidVCInit] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 315,
+            "message": "GC: [partyB] on Event [DidVCInit] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 315,
+            "message": "GC: [balanceA] on Event [DidVCInit] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 315,
+            "message": "GC: [balanceB] on Event [DidVCInit] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 326,
+            "message": "Missing @notice tag in event 'DidVCSettle'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 326,
+            "message": "Missing @param tag in event 'DidVCSettle'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 326,
+            "message": "Mismatch in @param names for event 'DidVCSettle'. Expected: [lcId, vcId, updateSeq, updateBalA, updateBalB, challenger, updateVCtimeout], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 326,
+            "message": "GC: [updateSeq] on Event [DidVCSettle] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 326,
+            "message": "GC: [updateBalA] on Event [DidVCSettle] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 326,
+            "message": "GC: [updateBalB] on Event [DidVCSettle] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 326,
+            "message": "GC: [challenger] on Event [DidVCSettle] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 326,
+            "message": "GC: [updateVCtimeout] on Event [DidVCSettle] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 336,
+            "message": "Missing @notice tag in event 'DidVCClose'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 336,
+            "message": "Missing @param tag in event 'DidVCClose'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 336,
+            "message": "Mismatch in @param names for event 'DidVCClose'. Expected: [lcId, vcId, balanceA, balanceB], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 336,
+            "message": "GC: [balanceA] on Event [DidVCClose] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 336,
+            "message": "GC: [balanceB] on Event [DidVCClose] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 351,
+            "message": "Variable name must be in mixedCase VCrootHash",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 352,
+            "message": "Variable name must be in mixedCase LCopenTimeout",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 361,
+            "message": "GC: For [ VirtualChannel ] struct, packing seems inefficient. Try rearranging to achieve 32bytes slots",
+            "name": "gas-struct-packing"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 377,
+            "message": "Missing @notice tag in variable 'virtualChannels'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 378,
+            "message": "Missing @notice tag in variable 'Channels'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 378,
+            "message": "Variable name must be in mixedCase Channels",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 380,
+            "message": "Missing @notice tag in function 'createChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 380,
+            "message": "Missing @param tag in function 'createChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 380,
+            "message": "Mismatch in @param names for function 'createChannel'. Expected: [_lcID, _partyI, _confirmTime, _token, _balances], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 390,
+            "message": "Error message for require is too long: 33 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 390,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 391,
+            "message": "Error message for require is too long: 41 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 391,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 392,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 39,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 392,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 401,
+            "message": "Error message for require is too long: 37 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 401,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 406,
+            "message": "Error message for require is too long: 37 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 406,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 420,
+            "message": "Missing @notice tag in function 'LCOpenTimeout'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 420,
+            "message": "Missing @param tag in function 'LCOpenTimeout'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 420,
+            "message": "Mismatch in @param names for function 'LCOpenTimeout'. Expected: [_lcID], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 420,
+            "message": "Function name must be in mixedCase",
+            "name": "func-name-mixedcase"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 421,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 422,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 430,
+            "message": "Error message for require is too long: 37 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 430,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 439,
+            "message": "Missing @notice tag in function 'joinChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 439,
+            "message": "Missing @param tag in function 'joinChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 439,
+            "message": "Mismatch in @param names for function 'joinChannel'. Expected: [_lcID, _balances], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 441,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 442,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 445,
+            "message": "Error message for require is too long: 39 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 445,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 449,
+            "message": "Error message for require is too long: 35 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 449,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 457,
+            "message": "GC: For [ numChannels ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 465,
+            "message": "Missing @notice tag in function 'deposit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 465,
+            "message": "Missing @param tag in function 'deposit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 465,
+            "message": "Mismatch in @param names for function 'deposit'. Expected: [_lcID, recipient, _balance, isToken], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 466,
+            "message": "Error message for require is too long: 38 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 466,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 467,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 476,
+            "message": "Error message for require is too long: 39 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 476,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 486,
+            "message": "Error message for require is too long: 39 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 486,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 495,
+            "message": "Missing @notice tag in function 'consensusCloseChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 495,
+            "message": "Missing @param tag in function 'consensusCloseChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 495,
+            "message": "Mismatch in @param names for function 'consensusCloseChannel'. Expected: [_lcID, _sequence, _balances, _sigA, _sigI], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 506,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 509,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 510,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 528,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 529,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 539,
+            "message": "Error message for require is too long: 41 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 539,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 540,
+            "message": "Error message for require is too long: 41 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 540,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 543,
+            "message": "GC: For [ numChannels ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 550,
+            "message": "Function body contains 61 lines but allowed no more than 50 lines",
+            "name": "function-max-lines"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 550,
+            "message": "Missing @notice tag in function 'updateLCstate'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 550,
+            "message": "Missing @param tag in function 'updateLCstate'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 550,
+            "message": "Mismatch in @param names for function 'updateLCstate'. Expected: [_lcID, updateParams, _VCroot, _sigA, _sigI], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 553,
+            "message": "Variable name must be in mixedCase _VCroot",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 560,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 561,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 562,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 562,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 563,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 563,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 566,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 585,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 586,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 615,
+            "message": "Missing @notice tag in function 'initVCstate'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 615,
+            "message": "Missing @param tag in function 'initVCstate'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 615,
+            "message": "Mismatch in @param names for function 'initVCstate'. Expected: [_lcID, _vcID, _proof, _partyA, _partyB, _bond, _balances, sigA], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 633,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 640,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 643,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 662,
+            "message": "Function body contains 60 lines but allowed no more than 50 lines",
+            "name": "function-max-lines"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 662,
+            "message": "Missing @notice tag in function 'settleVC'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 662,
+            "message": "Missing @param tag in function 'settleVC'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 662,
+            "message": "Mismatch in @param names for function 'settleVC'. Expected: [_lcID, _vcID, updateSeq, _partyA, _partyB, updateBal, sigA], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 676,
+            "message": "Error message for require is too long: 43 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 676,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 677,
+            "message": "Error message for require is too long: 50 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 677,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 681,
+            "message": "Error message for require is too long: 36 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 681,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 689,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 707,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 725,
+            "message": "Missing @notice tag in function 'closeVirtualChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 725,
+            "message": "Missing @param tag in function 'closeVirtualChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 725,
+            "message": "Mismatch in @param names for function 'closeVirtualChannel'. Expected: [_lcID, _vcID], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 729,
+            "message": "Error message for require is too long: 34 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 729,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 732,
+            "message": "GC: For [ Channels ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 756,
+            "message": "Function body contains 60 lines but allowed no more than 50 lines",
+            "name": "function-max-lines"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 756,
+            "message": "Missing @notice tag in function 'byzantineCloseChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 756,
+            "message": "Missing @param tag in function 'byzantineCloseChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 756,
+            "message": "Mismatch in @param names for function 'byzantineCloseChannel'. Expected: [_lcID], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 761,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 762,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 776,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 783,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 803,
+            "message": "Error message for require is too long: 45 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 803,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 807,
+            "message": "Error message for require is too long: 45 counted / 32 allowed",
+            "name": "reason-string"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 807,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 814,
+            "message": "GC: For [ numChannels ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 819,
+            "message": "Missing @notice tag in function '_isContained'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 819,
+            "message": "Missing @param tag in function '_isContained'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 819,
+            "message": "Mismatch in @param names for function '_isContained'. Expected: [_hash, _proof, _root], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 819,
+            "message": "Missing @return tag in function '_isContained'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 819,
+            "message": "Mismatch in @return count for function '_isContained'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 31,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 823,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 824,
+            "message": "Avoid to use inline assembly. It is acceptable only in rare cases",
+            "name": "no-inline-assembly"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 837,
+            "message": "Missing @notice tag in function 'getChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 837,
+            "message": "Missing @param tag in function 'getChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 837,
+            "message": "Mismatch in @param names for function 'getChannel'. Expected: [id], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 837,
+            "message": "Missing @return tag in function 'getChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 837,
+            "message": "Mismatch in @return count for function 'getChannel'. Expected: 12, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 868,
+            "message": "Missing @notice tag in function 'getVirtualChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 868,
+            "message": "Missing @param tag in function 'getVirtualChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 868,
+            "message": "Mismatch in @param names for function 'getVirtualChannel'. Expected: [id], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 868,
+            "message": "Missing @return tag in function 'getVirtualChannel'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "level": "warning",
+            "line": 868,
+            "message": "Mismatch in @return count for function 'getVirtualChannel'. Expected: 11, Found: 0",
+            "name": "use-natspec"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

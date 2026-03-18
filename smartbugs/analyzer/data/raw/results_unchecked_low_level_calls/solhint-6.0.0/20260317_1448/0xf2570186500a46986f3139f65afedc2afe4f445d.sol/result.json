@@ -1,0 +1,108 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0xf2570186500a46986f3139f65afedc2afe4f445d.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.16 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0xf2570186500a46986f3139f65afedc2afe4f445d.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'RealOldFuckMaker'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0xf2570186500a46986f3139f65afedc2afe4f445d.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'RealOldFuckMaker'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0xf2570186500a46986f3139f65afedc2afe4f445d.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'RealOldFuckMaker'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xf2570186500a46986f3139f65afedc2afe4f445d.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xf2570186500a46986f3139f65afedc2afe4f445d.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in function 'makeOldFucks'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xf2570186500a46986f3139f65afedc2afe4f445d.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @param tag in function 'makeOldFucks'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xf2570186500a46986f3139f65afedc2afe4f445d.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Mismatch in @param names for function 'makeOldFucks'. Expected: [number], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xf2570186500a46986f3139f65afedc2afe4f445d.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 33,
+            "filename": "dataset/unchecked_low_level_calls/0xf2570186500a46986f3139f65afedc2afe4f445d.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "GC: For [ i ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/0xf2570186500a46986f3139f65afedc2afe4f445d.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 30,
+            "filename": "dataset/unchecked_low_level_calls/0xf2570186500a46986f3139f65afedc2afe4f445d.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "SafeMath",
+            "filename": "dataset/front_running/ERC20.sol",
+            "message": "SafeMath: Assertion may not hold: (c_0 / a_0) == b_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SafeMath",
+            "filename": "dataset/front_running/ERC20.sol",
+            "message": "SafeMath: Assertion may not hold: b_0 > 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SafeMath",
+            "filename": "dataset/front_running/ERC20.sol",
+            "message": "SafeMath: Assertion may not hold: b_0 <= a_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SafeMath",
+            "filename": "dataset/front_running/ERC20.sol",
+            "message": "SafeMath: Assertion may not hold: b_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ERC20",
+            "filename": "dataset/front_running/ERC20.sol",
+            "message": "ERC20: Assertion may not hold: value_0 <= _balances_0[msg.sender]",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ERC20",
+            "filename": "dataset/front_running/ERC20.sol",
+            "message": "ERC20: Assertion may not hold: to_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ERC20",
+            "filename": "dataset/front_running/ERC20.sol",
+            "message": "ERC20: Assertion may not hold: spender_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ERC20",
+            "filename": "dataset/front_running/ERC20.sol",
+            "message": "ERC20: Assertion may not hold: value_0 <= _balances_0[from_0]",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ERC20",
+            "filename": "dataset/front_running/ERC20.sol",
+            "message": "ERC20: Assertion may not hold: value_0 <= _allowed_0[from_0][msg.sender]",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ERC20",
+            "filename": "dataset/front_running/ERC20.sol",
+            "message": "ERC20: Assertion may not hold: to_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

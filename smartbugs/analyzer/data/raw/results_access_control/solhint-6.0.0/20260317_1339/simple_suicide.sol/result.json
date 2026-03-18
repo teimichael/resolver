@@ -1,0 +1,60 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/access_control/simple_suicide.sol",
+            "level": "error",
+            "line": 8,
+            "message": "Compiler version ^0.4.0 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/simple_suicide.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @title tag in contract 'SimpleSuicide'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/simple_suicide.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @author tag in contract 'SimpleSuicide'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/simple_suicide.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in contract 'SimpleSuicide'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/simple_suicide.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in function 'sudicideAnyone'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/simple_suicide.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

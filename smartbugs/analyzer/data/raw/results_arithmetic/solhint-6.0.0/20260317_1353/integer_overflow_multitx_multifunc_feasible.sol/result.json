@@ -1,0 +1,92 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+            "level": "error",
+            "line": 10,
+            "message": "Compiler version ^0.4.23 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @title tag in contract 'IntegerOverflowMultiTxMultiFuncFeasible'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @author tag in contract 'IntegerOverflowMultiTxMultiFuncFeasible'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in contract 'IntegerOverflowMultiTxMultiFuncFeasible'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in variable 'count'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Missing @notice tag in function 'init'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @notice tag in function 'run'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @param tag in function 'run'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Mismatch in @param names for function 'run'. Expected: [input], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/integer_overflow_multitx_multifunc_feasible.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

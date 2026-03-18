@@ -1,0 +1,236 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.2 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'OddsAndEvens'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'OddsAndEvens'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'OddsAndEvens'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Missing @notice tag in variable 'players'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Missing @notice tag in function 'OddsAndEvens'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)",
+            "name": "func-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Missing @notice tag in function 'play'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Missing @param tag in function 'play'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Mismatch in @param names for function 'play'. Expected: [number], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 31,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 29,
+            "message": "GC: For [ tot ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Missing @notice tag in function 'andTheWinnerIs'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 36,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 38,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 45,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Missing @notice tag in function 'getProfit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 27,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 49,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 16,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 50,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/odds_and_evens.sol",
+            "level": "warning",
+            "line": 50,
+            "message": "Variable \"res\" is unused",
+            "name": "no-unused-vars"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

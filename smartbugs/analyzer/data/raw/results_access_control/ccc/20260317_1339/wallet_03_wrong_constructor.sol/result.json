@@ -1,0 +1,41 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "6",
+            "column_end": "9",
+            "filename": "dataset/access_control/wallet_03_wrong_constructor.sol",
+            "line": "19",
+            "line_end": "21",
+            "name": "Non constructor function insufficiently restricts writes to to access control variables"
+        },
+        {
+            "column": "10",
+            "column_end": "37",
+            "filename": "dataset/access_control/wallet_03_wrong_constructor.sol",
+            "line": "30",
+            "line_end": "30",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "10",
+            "column_end": "37",
+            "filename": "dataset/access_control/wallet_03_wrong_constructor.sol",
+            "line": "30",
+            "line_end": "30",
+            "name": "Operation may lead to a denial of essential contract function."
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.transfer",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

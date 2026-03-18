@@ -1,0 +1,26 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "FreeEth",
+            "filename": "dataset/unchecked_low_level_calls/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol",
+            "message": "FreeEth: Assertion may not hold: msg.sender == Owner_2",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "FreeEth",
+            "filename": "dataset/unchecked_low_level_calls/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol",
+            "message": "FreeEth: Assertion may not hold: msg.sender == Owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

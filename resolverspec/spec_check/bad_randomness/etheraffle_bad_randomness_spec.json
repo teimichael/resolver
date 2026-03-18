@@ -1,0 +1,28 @@
+{
+  "name": "Weak Entropy Check for Ethraffle_v4b.chooseWinner (JSON)",
+  "description": "Winner selection should not be derived from miner/caller-influenced seeds.",
+  "intent": [
+    "random winner generation must avoid predictable entropy",
+    "flags unresolved pseudo-randomness obligations"
+  ],
+  "targets": [
+    {
+      "contract": "Ethraffle_v4b",
+      "method": "chooseWinner",
+      "inject": {
+        "asserts": [
+          {
+            "op": "==",
+            "left": {
+              "var": "seed3_0"
+            },
+            "right": {
+              "int": 0
+            }
+          }
+        ],
+        "effect_mode": "preserve"
+      }
+    }
+  ]
+}

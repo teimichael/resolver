@@ -1,0 +1,22 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [],
+    "infos": [
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.add",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.blockhash",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.sub",
+        "Could not find the scope address needed to resolve the call address.transfer",
+        "Could not find the scope uint256 needed to resolve the call uint256.push",
+        "Could not find the scope uint256 needed to resolve the call uint256.sub",
+        "Could not find the scope var needed to resolve the call var.sub",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

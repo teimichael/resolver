@@ -1,0 +1,38 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "BANK_SAFE",
+            "filename": "dataset/reentrancy/0x561eac93c92360949ab1f1403323e6db345cbf31.sol",
+            "function": "Collect",
+            "message": "BANK_SAFE.Collect: CEI violation: storage write to `balances` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "BANK_SAFE",
+            "filename": "dataset/reentrancy/0x561eac93c92360949ab1f1403323e6db345cbf31.sol",
+            "function": "Deposit",
+            "message": "BANK_SAFE.Deposit: Potential arithmetic overflow/underflow in storage write `balances` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "BANK_SAFE",
+            "filename": "dataset/reentrancy/0x561eac93c92360949ab1f1403323e6db345cbf31.sol",
+            "function": "Collect",
+            "message": "BANK_SAFE.Collect: Potential arithmetic overflow/underflow in storage write `balances` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

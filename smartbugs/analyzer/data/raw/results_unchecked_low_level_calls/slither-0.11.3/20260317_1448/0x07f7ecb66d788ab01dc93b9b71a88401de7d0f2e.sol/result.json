@@ -1,0 +1,216 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "function": "payout",
+            "impact": "High",
+            "line": 185,
+            "line_end": 192,
+            "message": "PoCGame.payout(address) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#185-192) sends eth to arbitrary user\n\tDangerous calls:\n\t- winner.transfer(ethToTransfer) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#190)\n",
+            "name": "arbitrary-send-eth"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "function": "loseWager",
+            "impact": "High",
+            "line": 209,
+            "line_end": 216,
+            "message": "PoCGame.loseWager(uint256) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#209-216) sends eth to arbitrary user\n\tDangerous calls:\n\t- whale.call.value(amount)(bytes4(keccak256()(donate()))) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#213)\n",
+            "name": "arbitrary-send-eth"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "function": "play",
+            "impact": "High",
+            "line": 141,
+            "line_end": 169,
+            "message": "PoCGame.play() (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#141-169) uses a weak PRNG: \"winningNumber = uint256(keccak256()(abi.encodePacked(blockhash(uint256)(blockNumber),msg.sender))) % difficulty + 1 (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#153)\" \n",
+            "name": "weak-prng"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "function": "donateToWhale",
+            "impact": "Medium",
+            "line": 197,
+            "line_end": 204,
+            "message": "PoCGame.donateToWhale(uint256) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#197-204) ignores return value by whale.call.value(amount)(bytes4(keccak256()(donate()))) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#201)\n",
+            "name": "unchecked-lowlevel"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "function": "loseWager",
+            "impact": "Medium",
+            "line": 209,
+            "line_end": 216,
+            "message": "PoCGame.loseWager(uint256) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#209-216) ignores return value by whale.call.value(amount)(bytes4(keccak256()(donate()))) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#213)\n",
+            "name": "unchecked-lowlevel"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "impact": "Low",
+            "line": 67,
+            "message": "PoCGame.constructor(address,uint256).whaleAddress (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#67) lacks a zero-check on :\n\t\t- whale = whaleAddress (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#73)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "function": "loseWager",
+            "impact": "Low",
+            "line": 209,
+            "line_end": 216,
+            "message": "Reentrancy in PoCGame.loseWager(uint256) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#209-216):\n\tExternal calls:\n\t- whale.call.value(amount)(bytes4(keccak256()(donate()))) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#213)\n\tState variables written after the call(s):\n\t- totalDonated += amount (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#214)\n",
+            "name": "reentrancy-benign"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "function": "donateToWhale",
+            "impact": "Low",
+            "line": 197,
+            "line_end": 204,
+            "message": "Reentrancy in PoCGame.donateToWhale(uint256) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#197-204):\n\tExternal calls:\n\t- whale.call.value(amount)(bytes4(keccak256()(donate()))) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#201)\n\tState variables written after the call(s):\n\t- totalDonated += amount (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#202)\n",
+            "name": "reentrancy-benign"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "function": "donateToWhale",
+            "impact": "Low",
+            "line": 197,
+            "line_end": 204,
+            "message": "Reentrancy in PoCGame.donateToWhale(uint256) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#197-204):\n\tExternal calls:\n\t- whale.call.value(amount)(bytes4(keccak256()(donate()))) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#201)\n\tEvent emitted after the call(s):\n\t- Donate(amount,whale,msg.sender) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#203)\n",
+            "name": "reentrancy-events"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "function": "loseWager",
+            "impact": "Low",
+            "line": 209,
+            "line_end": 216,
+            "message": "Reentrancy in PoCGame.loseWager(uint256) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#209-216):\n\tExternal calls:\n\t- whale.call.value(amount)(bytes4(keccak256()(donate()))) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#213)\n\tEvent emitted after the call(s):\n\t- Lose(amount,msg.sender) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#215)\n",
+            "name": "reentrancy-events"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.24 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData.\nIt is used by:\n\t- ^0.4.24 (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "function": "loseWager",
+            "impact": "Informational",
+            "line": 209,
+            "line_end": 216,
+            "message": "Low level call in PoCGame.loseWager(uint256) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#209-216):\n\t- whale.call.value(amount)(bytes4(keccak256()(donate()))) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#213)\n",
+            "name": "low-level-calls"
+        },
+        {
+            "confidence": "High",
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "function": "donateToWhale",
+            "impact": "Informational",
+            "line": 197,
+            "line_end": 204,
+            "message": "Low level call in PoCGame.donateToWhale(uint256) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#197-204):\n\t- whale.call.value(amount)(bytes4(keccak256()(donate()))) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#201)\n",
+            "name": "low-level-calls"
+        },
+        {
+            "confidence": "High",
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "function": "AdjustBetAmounts",
+            "impact": "Informational",
+            "line": 93,
+            "line_end": 100,
+            "message": "Function PoCGame.AdjustBetAmounts(uint256) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#93-100) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "function": "OpenToThePublic",
+            "impact": "Informational",
+            "line": 83,
+            "line_end": 88,
+            "message": "Function PoCGame.OpenToThePublic() (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#83-88) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "function": "AdjustDifficulty",
+            "impact": "Informational",
+            "line": 105,
+            "line_end": 112,
+            "message": "Function PoCGame.AdjustDifficulty(uint256) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#105-112) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "function": "payout",
+            "impact": "Informational",
+            "line": 185,
+            "line_end": 192,
+            "message": "Reentrancy in PoCGame.payout(address) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#185-192):\n\tExternal calls:\n\t- winner.transfer(ethToTransfer) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#190)\n\tEvent emitted after the call(s):\n\t- Win(ethToTransfer,winner) (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#191)\n",
+            "name": "reentrancy-unlimited-gas"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "impact": "Informational",
+            "line": 57,
+            "message": "PoCGame.randomSeed (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#57) is never used in PoCGame (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#9-291)\n",
+            "name": "unused-state"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol",
+            "impact": "Optimization",
+            "line": 57,
+            "message": "PoCGame.randomSeed (../sb/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol#57) should be constant \n",
+            "name": "constable-states"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

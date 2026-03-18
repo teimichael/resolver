@@ -1,0 +1,54 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "High",
+            "contract": "IntegerOverflowAdd",
+            "filename": "dataset/arithmetic/insecure_transfer.sol",
+            "function": "transfer",
+            "impact": "Medium",
+            "line": 9,
+            "line_end": 21,
+            "message": "IntegerOverflowAdd (../sb/insecure_transfer.sol#9-21) has incorrect ERC20 function interface:IntegerOverflowAdd.transfer(address,uint256) (../sb/insecure_transfer.sol#13-19)\n",
+            "name": "erc20-interface"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/insecure_transfer.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.10 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ExpExponentCleanup\n\t- NestedArrayFunctionCallDecoder\n\t- ZeroFunctionSelector\n\t- DelegateCallReturnValue\n\t- ECRecoverMalformedInput\n\t- SkipEmptyStringLiteral\n\t- ConstantOptimizerSubtraction.\nIt is used by:\n\t- ^0.4.10 (../sb/insecure_transfer.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/insecure_transfer.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/insecure_transfer.sol",
+            "impact": "Informational",
+            "line": 13,
+            "message": "Parameter IntegerOverflowAdd.transfer(address,uint256)._value (../sb/insecure_transfer.sol#13) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/insecure_transfer.sol",
+            "impact": "Informational",
+            "line": 13,
+            "message": "Parameter IntegerOverflowAdd.transfer(address,uint256)._to (../sb/insecure_transfer.sol#13) is not in mixedCase\n",
+            "name": "naming-convention"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

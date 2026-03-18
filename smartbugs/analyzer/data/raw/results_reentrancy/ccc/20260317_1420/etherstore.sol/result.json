@@ -1,0 +1,49 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "17",
+            "column_end": "54",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "line": "27",
+            "line_end": "27",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "40",
+            "column_end": "43",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "line": "29",
+            "line_end": "29",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "17",
+            "column_end": "20",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "line": "25",
+            "line_end": "25",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "9",
+            "column_end": "42",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "line": "17",
+            "line_end": "17",
+            "name": "Result of expression can be over- or under-flown by external entity"
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.value",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

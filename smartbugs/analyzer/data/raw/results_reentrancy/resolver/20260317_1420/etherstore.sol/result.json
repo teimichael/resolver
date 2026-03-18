@@ -1,0 +1,66 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "EtherStore",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "function": "withdrawFunds",
+            "message": "EtherStore.withdrawFunds: CEI violation: storage write to `balances` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "EtherStore",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "function": "withdrawFunds",
+            "message": "EtherStore.withdrawFunds: CEI violation: storage write to `lastWithdrawTime` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "EtherStore",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "message": "EtherStore: Assertion may not hold: balances_0[msg.sender] >= _weiToWithdraw_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "EtherStore",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "message": "EtherStore: Assertion may not hold: _weiToWithdraw_0 <= withdrawalLimit_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "EtherStore",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "message": "EtherStore: Assertion may not hold: now >= (lastWithdrawTime_0[msg.sender] + 604800)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "EtherStore",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "message": "EtherStore: Assertion may not hold: __low_call_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "EtherStore",
+            "filename": "dataset/reentrancy/etherstore.sol",
+            "function": "depositFunds",
+            "message": "EtherStore.depositFunds: Potential arithmetic overflow/underflow in storage write `balances` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

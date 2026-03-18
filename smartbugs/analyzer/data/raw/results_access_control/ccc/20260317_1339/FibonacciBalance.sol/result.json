@@ -1,0 +1,42 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "17",
+            "column_end": "56",
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "line": "38",
+            "line_end": "38",
+            "name": "No whitelisting of calls proxied to another contract"
+        },
+        {
+            "column": "33",
+            "column_end": "42",
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "line": "59",
+            "line_end": "59",
+            "name": "Result of expression can be over- or under-flown by external entity"
+        },
+        {
+            "column": "21",
+            "column_end": "56",
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "line": "60",
+            "line_end": "60",
+            "name": "Result of expression can be over- or under-flown by external entity"
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.delegatecall",
+        "Could not find the scope address needed to resolve the call address.transfer",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

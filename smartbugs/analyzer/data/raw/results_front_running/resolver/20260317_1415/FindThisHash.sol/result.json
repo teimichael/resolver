@@ -1,0 +1,19 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "FindThisHash",
+            "filename": "dataset/front_running/FindThisHash.sol",
+            "message": "FindThisHash: Assertion may not hold: hash_0 == __call_sha3",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

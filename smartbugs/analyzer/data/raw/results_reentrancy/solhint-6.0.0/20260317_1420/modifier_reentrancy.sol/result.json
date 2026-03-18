@@ -1,0 +1,252 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 7,
+            "message": "Found more than One contract per file. 3 contracts found!",
+            "name": "one-contract-per-file"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.24 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'ModifierEntrancy'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'ModifierEntrancy'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'ModifierEntrancy'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in variable 'tokenBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @notice tag in function 'airDrop'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 50,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 7,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Missing @title tag in contract 'Bank'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Missing @author tag in contract 'Bank'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Missing @notice tag in contract 'Bank'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Missing @notice tag in function 'supportsToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Missing @return tag in function 'supportsToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Mismatch in @return count for function 'supportsToken'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 37,
+            "message": "Missing @title tag in contract 'attack'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 37,
+            "message": "Missing @author tag in contract 'attack'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 37,
+            "message": "Missing @notice tag in contract 'attack'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 37,
+            "message": "Contract, Structs and Enums should be in CapWords",
+            "name": "contract-name-capwords"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 38,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Missing @notice tag in function 'supportsToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Missing @return tag in function 'supportsToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Mismatch in @return count for function 'supportsToken'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Missing @notice tag in function 'call'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Missing @param tag in function 'call'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Mismatch in @param names for function 'call'. Expected: [token], Found: []",
+            "name": "use-natspec"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

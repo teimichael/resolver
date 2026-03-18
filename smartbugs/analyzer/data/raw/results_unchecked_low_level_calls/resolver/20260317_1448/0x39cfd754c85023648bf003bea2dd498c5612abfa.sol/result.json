@@ -1,0 +1,38 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "TokenBank",
+            "filename": "dataset/unchecked_low_level_calls/0x39cfd754c85023648bf003bea2dd498c5612abfa.sol",
+            "function": "WithdrawToHolder",
+            "message": "TokenBank.WithdrawToHolder: CEI violation: storage write to `Holders` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TokenBank",
+            "filename": "dataset/unchecked_low_level_calls/0x39cfd754c85023648bf003bea2dd498c5612abfa.sol",
+            "function": "Deposit",
+            "message": "TokenBank.Deposit: Potential arithmetic overflow/underflow in storage write `Holders` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "TokenBank",
+            "filename": "dataset/unchecked_low_level_calls/0x39cfd754c85023648bf003bea2dd498c5612abfa.sol",
+            "function": "WithdrawToHolder",
+            "message": "TokenBank.WithdrawToHolder: Potential arithmetic overflow/underflow in storage write `Holders` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

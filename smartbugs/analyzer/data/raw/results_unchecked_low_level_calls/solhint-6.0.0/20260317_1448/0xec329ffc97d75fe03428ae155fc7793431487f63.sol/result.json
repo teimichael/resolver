@@ -1,0 +1,692 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 7,
+            "message": "Found more than One contract per file. 3 contracts found!",
+            "name": "one-contract-per-file"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.11 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'Owned'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'Owned'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'Owned'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in function 'Owned'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in variable 'owner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Missing @notice tag in function 'changeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Missing @param tag in function 'changeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Mismatch in @param names for function 'changeOwner'. Expected: [_newOwner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Missing @notice tag in function 'execute'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Missing @param tag in function 'execute'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Mismatch in @param names for function 'execute'. Expected: [_dst, _value, _data], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 36,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 30,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 30,
+            "message": "Avoid to use \".call.value()()\"",
+            "name": "avoid-call-value"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Missing @title tag in contract 'Token'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Missing @author tag in contract 'Token'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Missing @notice tag in contract 'Token'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Missing @notice tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Missing @param tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Mismatch in @param count for function 'transfer'. Expected: 2, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Missing @return tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Mismatch in @return count for function 'transfer'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 32,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 36,
+            "message": "Missing @notice tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 36,
+            "message": "Missing @param tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 36,
+            "message": "Mismatch in @param count for function 'balanceOf'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 36,
+            "message": "Missing @return tag in function 'balanceOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 36,
+            "message": "Mismatch in @return count for function 'balanceOf'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 36,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 51,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 36,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Missing @title tag in contract 'TokenSender'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Missing @author tag in contract 'TokenSender'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Missing @notice tag in contract 'TokenSender'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Missing @notice tag in variable 'token'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "Missing @notice tag in variable 'totalToDistribute'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "Missing @notice tag in variable 'next'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 51,
+            "message": "Missing @notice tag in variable 'transfers'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Missing @notice tag in function 'TokenSender'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Missing @param tag in function 'TokenSender'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Mismatch in @param names for function 'TokenSender'. Expected: [_token], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 58,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 58,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Missing @notice tag in function 'fill'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Missing @param tag in function 'fill'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Mismatch in @param names for function 'fill'. Expected: [data], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 19,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 21,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 69,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 71,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 72,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 74,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 43,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 74,
+            "message": "GC: For [ i ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 76,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 87,
+            "message": "Missing @notice tag in function 'run'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 87,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 91,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 77,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 96,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 99,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 69,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 102,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 104,
+            "message": "GC: For [ mNext ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 108,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Missing @notice tag in function 'hasTerminated'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Missing @return tag in function 'hasTerminated'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Mismatch in @return count for function 'hasTerminated'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 122,
+            "message": "Missing @notice tag in function 'nTransfers'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 122,
+            "message": "Missing @return tag in function 'nTransfers'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 122,
+            "message": "Mismatch in @return count for function 'nTransfers'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 122,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 45,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 122,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 126,
+            "message": "Missing @notice tag in function 'gas'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 126,
+            "message": "Missing @return tag in function 'gas'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 126,
+            "message": "Mismatch in @return names for function 'gas'. Expected: [_gas], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 47,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 126,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/0xec329ffc97d75fe03428ae155fc7793431487f63.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Avoid to use inline assembly. It is acceptable only in rare cases",
+            "name": "no-inline-assembly"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

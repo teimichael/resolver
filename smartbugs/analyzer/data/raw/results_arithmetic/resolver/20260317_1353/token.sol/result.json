@@ -1,0 +1,35 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Token",
+            "filename": "dataset/arithmetic/token.sol",
+            "message": "Token: Assertion may not hold: (balances_0[msg.sender] - _value_0) >= 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Token",
+            "filename": "dataset/arithmetic/token.sol",
+            "function": "transfer",
+            "message": "Token.transfer: Potential arithmetic overflow/underflow in storage write `balances` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Token",
+            "filename": "dataset/arithmetic/token.sol",
+            "function": "transfer",
+            "message": "Token.transfer: Potential arithmetic overflow/underflow in storage write `balances` (operators: +, -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

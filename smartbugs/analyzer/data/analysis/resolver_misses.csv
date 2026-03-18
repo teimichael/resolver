@@ -1,0 +1,18 @@
+category,category_display,filename,basename,duration_seconds,exit_code,successful_run,findings,fails,miss_reason
+access_control,Access Control,dataset/access_control/simple_suicide.sol,simple_suicide.sol,1.0818324089050293,0,True,{},{},no_findings_successful_run
+access_control,Access Control,dataset/access_control/unprotected0.sol,unprotected0.sol,1.0713839530944824,0,True,{},{},no_findings_successful_run
+arithmetic,Arithmetic,dataset/arithmetic/integer_overflow_benign_1.sol,integer_overflow_benign_1.sol,0.9742755889892578,0,True,{},{},no_findings_successful_run
+bad_randomness,Bad Randomness,dataset/bad_randomness/blackjack.sol,blackjack.sol,1.1013009548187256,0,True,{},{},no_findings_successful_run
+bad_randomness,Bad Randomness,dataset/bad_randomness/lottery.sol,lottery.sol,0.9599611759185791,0,True,{},{},no_findings_successful_run
+bad_randomness,Bad Randomness,dataset/bad_randomness/random_number_generator.sol,random_number_generator.sol,0.9862053394317627,0,True,{},{},no_findings_successful_run
+denial_of_service,Denial of Service,dataset/denial_of_service/dos_address.sol,dos_address.sol,0.9526553153991699,0,True,{},{},no_findings_successful_run
+denial_of_service,Denial of Service,dataset/denial_of_service/dos_simple.sol,dos_simple.sol,1.0388190746307373,0,True,{},{},no_findings_successful_run
+time_manipulation,Time Manip.,dataset/time_manipulation/lottopollo.sol,lottopollo.sol,0.967700719833374,0,True,{},{},no_findings_successful_run
+time_manipulation,Time Manip.,dataset/time_manipulation/timed_crowdsale.sol,timed_crowdsale.sol,0.9314861297607422,0,True,{},{},no_findings_successful_run
+unchecked_low_level_calls,Unchecked Calls,dataset/unchecked_low_level_calls/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol,0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol,0.9058709144592285,0,True,{},{},no_findings_successful_run
+unchecked_low_level_calls,Unchecked Calls,dataset/unchecked_low_level_calls/0x524960d55174d912768678d8c606b4d50b79d7b1.sol,0x524960d55174d912768678d8c606b4d50b79d7b1.sol,1.0668818950653076,0,True,{},{},no_findings_successful_run
+unchecked_low_level_calls,Unchecked Calls,dataset/unchecked_low_level_calls/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol,0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol,1.0006599426269531,0,True,{},{},no_findings_successful_run
+unchecked_low_level_calls,Unchecked Calls,dataset/unchecked_low_level_calls/0xf2570186500a46986f3139f65afedc2afe4f445d.sol,0xf2570186500a46986f3139f65afedc2afe4f445d.sol,0.9622802734375,0,True,{},{},no_findings_successful_run
+unchecked_low_level_calls,Unchecked Calls,dataset/unchecked_low_level_calls/0xf29ebe930a539a60279ace72c707cba851a57707.sol,0xf29ebe930a539a60279ace72c707cba851a57707.sol,0.9187414646148682,0,True,{},{},no_findings_successful_run
+unchecked_low_level_calls,Unchecked Calls,dataset/unchecked_low_level_calls/etherpot_lotto.sol,etherpot_lotto.sol,1.0039751529693604,0,True,{},{},no_findings_successful_run
+unchecked_low_level_calls,Unchecked Calls,dataset/unchecked_low_level_calls/mishandled.sol,mishandled.sol,0.9252305030822754,0,True,{},{},no_findings_successful_run

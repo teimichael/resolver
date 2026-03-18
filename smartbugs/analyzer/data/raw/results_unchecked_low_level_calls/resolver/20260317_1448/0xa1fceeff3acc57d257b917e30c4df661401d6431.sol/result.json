@@ -1,0 +1,47 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "AirDropContract",
+            "filename": "dataset/unchecked_low_level_calls/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol",
+            "message": "AirDropContract: Assertion may not hold: addr != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "AirDropContract",
+            "filename": "dataset/unchecked_low_level_calls/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol",
+            "message": "AirDropContract: Assertion may not hold: addr != this",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "AirDropContract",
+            "filename": "dataset/unchecked_low_level_calls/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol",
+            "message": "AirDropContract: Assertion may not hold: tos_0.length > 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "AirDropContract",
+            "filename": "dataset/unchecked_low_level_calls/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol",
+            "message": "AirDropContract: Assertion may not hold: vs_0.length > 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "AirDropContract",
+            "filename": "dataset/unchecked_low_level_calls/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol",
+            "message": "AirDropContract: Assertion may not hold: tos_0.length == vs_0.length",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

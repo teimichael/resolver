@@ -1,0 +1,35 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "9",
+            "column_end": "40",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "line": "439",
+            "line_end": "439",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "3",
+            "column_end": "27",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "line": "465",
+            "line_end": "465",
+            "name": "Missing Check of Return Value from external Call"
+        }
+    ],
+    "infos": [
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.migrateFrom",
+        "Could not find the scope address needed to resolve the call address.send",
+        "Could not find the scope address needed to resolve the call address.transfer",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "OpenAddressLottery",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "message": "OpenAddressLottery: Assertion may not hold: winner_0[msg.sender] == false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "OpenAddressLottery",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "message": "OpenAddressLottery: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "OpenAddressLottery",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "message": "OpenAddressLottery: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

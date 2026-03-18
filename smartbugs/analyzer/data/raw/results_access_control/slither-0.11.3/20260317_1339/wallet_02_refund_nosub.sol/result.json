@@ -1,0 +1,46 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "filename": "dataset/access_control/wallet_02_refund_nosub.sol",
+            "impact": "Low",
+            "line": 41,
+            "message": "Wallet.migrateTo(address).to (../sb/wallet_02_refund_nosub.sol#41) lacks a zero-check on :\n\t\t- to.transfer(this.balance) (../sb/wallet_02_refund_nosub.sol#43)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/access_control/wallet_02_refund_nosub.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/access_control/wallet_02_refund_nosub.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.24 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData.\nIt is used by:\n\t- ^0.4.24 (../sb/wallet_02_refund_nosub.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "Wallet",
+            "filename": "dataset/access_control/wallet_02_refund_nosub.sol",
+            "function": "withdraw",
+            "impact": "Informational",
+            "line": 28,
+            "line_end": 32,
+            "message": "Reentrancy in Wallet.withdraw(uint256) (../sb/wallet_02_refund_nosub.sol#28-32):\n\tExternal calls:\n\t- msg.sender.transfer(amount) (../sb/wallet_02_refund_nosub.sol#30)\n\tState variables written after the call(s):\n\t- balances[msg.sender] -= amount (../sb/wallet_02_refund_nosub.sol#31)\n",
+            "name": "reentrancy-unlimited-gas"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

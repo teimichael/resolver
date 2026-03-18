@@ -1,0 +1,83 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "5",
+            "column_end": "37",
+            "filename": "dataset/time_manipulation/governmental_survey.sol",
+            "line": "35",
+            "line_end": "35",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "5",
+            "column_end": "31",
+            "filename": "dataset/time_manipulation/governmental_survey.sol",
+            "line": "34",
+            "line_end": "34",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "5",
+            "column_end": "37",
+            "filename": "dataset/time_manipulation/governmental_survey.sol",
+            "line": "35",
+            "line_end": "35",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "5",
+            "column_end": "31",
+            "filename": "dataset/time_manipulation/governmental_survey.sol",
+            "line": "34",
+            "line_end": "34",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "31",
+            "column_end": "46",
+            "filename": "dataset/time_manipulation/governmental_survey.sol",
+            "line": "27",
+            "line_end": "27",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "9",
+            "column_end": "24",
+            "filename": "dataset/time_manipulation/governmental_survey.sol",
+            "line": "31",
+            "line_end": "31",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "31",
+            "column_end": "46",
+            "filename": "dataset/time_manipulation/governmental_survey.sol",
+            "line": "27",
+            "line_end": "27",
+            "name": "A deterministic or predictable value may be used as bad random number."
+        },
+        {
+            "column": "9",
+            "column_end": "24",
+            "filename": "dataset/time_manipulation/governmental_survey.sol",
+            "line": "31",
+            "line_end": "31",
+            "name": "A deterministic or predictable value may be used as bad random number."
+        }
+    ],
+    "infos": [
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.gas",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.resetInvestment",
+        "Could not find the scope address needed to resolve the call address.send",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

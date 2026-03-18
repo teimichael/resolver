@@ -1,0 +1,2964 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Found more than One contract per file. 4 contracts found!",
+            "name": "one-contract-per-file"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "error",
+            "line": 18,
+            "message": "Compiler version 0.4.9 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @title tag in contract 'WalletEvents'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @author tag in contract 'WalletEvents'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @notice tag in contract 'WalletEvents'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Missing @notice tag in event 'Confirmation'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Missing @param tag in event 'Confirmation'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Mismatch in @param names for event 'Confirmation'. Expected: [owner, operation], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "GC: [owner] on Event [Confirmation] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Missing @notice tag in event 'Revoke'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Missing @param tag in event 'Revoke'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Mismatch in @param names for event 'Revoke'. Expected: [owner, operation], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "GC: [owner] on Event [Revoke] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 29,
+            "message": "Missing @notice tag in event 'OwnerChanged'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 29,
+            "message": "Missing @param tag in event 'OwnerChanged'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 29,
+            "message": "Mismatch in @param names for event 'OwnerChanged'. Expected: [oldOwner, newOwner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 29,
+            "message": "GC: [oldOwner] on Event [OwnerChanged] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 29,
+            "message": "GC: [newOwner] on Event [OwnerChanged] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 30,
+            "message": "Missing @notice tag in event 'OwnerAdded'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 30,
+            "message": "Missing @param tag in event 'OwnerAdded'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 30,
+            "message": "Mismatch in @param names for event 'OwnerAdded'. Expected: [newOwner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 30,
+            "message": "GC: [newOwner] on Event [OwnerAdded] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Missing @notice tag in event 'OwnerRemoved'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Missing @param tag in event 'OwnerRemoved'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Mismatch in @param names for event 'OwnerRemoved'. Expected: [oldOwner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "GC: [oldOwner] on Event [OwnerRemoved] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Missing @notice tag in event 'RequirementChanged'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Missing @param tag in event 'RequirementChanged'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Mismatch in @param names for event 'RequirementChanged'. Expected: [newRequirement], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "GC: [newRequirement] on Event [RequirementChanged] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 28,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 37,
+            "message": "Missing @notice tag in event 'Deposit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 37,
+            "message": "Missing @param tag in event 'Deposit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 37,
+            "message": "Mismatch in @param names for event 'Deposit'. Expected: [_from, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 37,
+            "message": "GC: [_from] on Event [Deposit] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 37,
+            "message": "GC: [value] on Event [Deposit] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 32,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 37,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Missing @notice tag in event 'SingleTransact'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Missing @param tag in event 'SingleTransact'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Mismatch in @param names for event 'SingleTransact'. Expected: [owner, value, to, data, created], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "GC: [owner] on Event [SingleTransact] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "GC: [value] on Event [SingleTransact] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "GC: [to] on Event [SingleTransact] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "GC: [created] on Event [SingleTransact] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 39,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "Missing @notice tag in event 'MultiTransact'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "Missing @param tag in event 'MultiTransact'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "Mismatch in @param names for event 'MultiTransact'. Expected: [owner, operation, value, to, data, created], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "GC: [owner] on Event [MultiTransact] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "GC: [value] on Event [MultiTransact] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "GC: [to] on Event [MultiTransact] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "GC: [created] on Event [MultiTransact] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 57,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "Missing @notice tag in event 'ConfirmationNeeded'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "Missing @param tag in event 'ConfirmationNeeded'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "Mismatch in @param names for event 'ConfirmationNeeded'. Expected: [operation, initiator, value, to, data], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "GC: [initiator] on Event [ConfirmationNeeded] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "GC: [value] on Event [ConfirmationNeeded] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "GC: [to] on Event [ConfirmationNeeded] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 66,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Missing @title tag in contract 'WalletAbi'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Missing @author tag in contract 'WalletAbi'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Missing @notice tag in contract 'WalletAbi'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Missing @notice tag in function 'revoke'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Missing @param tag in function 'revoke'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Mismatch in @param names for function 'revoke'. Expected: [_operation], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 51,
+            "message": "Missing @notice tag in function 'changeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 51,
+            "message": "Missing @param tag in function 'changeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 51,
+            "message": "Mismatch in @param names for function 'changeOwner'. Expected: [_from, _to], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Missing @notice tag in function 'addOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Missing @param tag in function 'addOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Mismatch in @param names for function 'addOwner'. Expected: [_owner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 55,
+            "message": "Missing @notice tag in function 'removeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 55,
+            "message": "Missing @param tag in function 'removeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 55,
+            "message": "Mismatch in @param names for function 'removeOwner'. Expected: [_owner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 57,
+            "message": "Missing @notice tag in function 'changeRequirement'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 57,
+            "message": "Missing @param tag in function 'changeRequirement'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 57,
+            "message": "Mismatch in @param names for function 'changeRequirement'. Expected: [_newRequired], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 30,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 57,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 59,
+            "message": "Missing @notice tag in function 'isOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 59,
+            "message": "Missing @param tag in function 'isOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 59,
+            "message": "Mismatch in @param names for function 'isOwner'. Expected: [_addr], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 59,
+            "message": "Missing @return tag in function 'isOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 59,
+            "message": "Mismatch in @return count for function 'isOwner'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 59,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 61,
+            "message": "Missing @notice tag in function 'hasConfirmed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 61,
+            "message": "Missing @param tag in function 'hasConfirmed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 61,
+            "message": "Mismatch in @param names for function 'hasConfirmed'. Expected: [_operation, _owner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 61,
+            "message": "Missing @return tag in function 'hasConfirmed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 61,
+            "message": "Mismatch in @return count for function 'hasConfirmed'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 64,
+            "message": "Missing @notice tag in function 'setDailyLimit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 64,
+            "message": "Missing @param tag in function 'setDailyLimit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 64,
+            "message": "Mismatch in @param names for function 'setDailyLimit'. Expected: [_newLimit], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 26,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 64,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Missing @notice tag in function 'execute'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Missing @param tag in function 'execute'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Mismatch in @param names for function 'execute'. Expected: [_to, _value, _data], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Missing @return tag in function 'execute'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Mismatch in @return names for function 'execute'. Expected: [o_hash], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 33,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 77,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Variable name must be in mixedCase o_hash",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 67,
+            "message": "Missing @notice tag in function 'confirm'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 67,
+            "message": "Missing @param tag in function 'confirm'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 67,
+            "message": "Mismatch in @param names for function 'confirm'. Expected: [_h], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 67,
+            "message": "Missing @return tag in function 'confirm'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 67,
+            "message": "Mismatch in @return names for function 'confirm'. Expected: [o_success], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 67,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 41,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 67,
+            "message": "Variable name must be in mixedCase o_success",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 70,
+            "message": "Missing @title tag in contract 'WalletLibrary'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 70,
+            "message": "Missing @author tag in contract 'WalletLibrary'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 70,
+            "message": "Missing @notice tag in contract 'WalletLibrary'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 75,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 76,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 77,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 83,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 105,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 105,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 113,
+            "message": "Missing @notice tag in function 'initMultiowned'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 113,
+            "message": "Missing @param tag in function 'initMultiowned'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 113,
+            "message": "Mismatch in @param names for function 'initMultiowned'. Expected: [_owners, _required], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 113,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 46,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 113,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 115,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 117,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 7,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 119,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 7,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 120,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 126,
+            "message": "Missing @notice tag in function 'revoke'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 126,
+            "message": "Missing @param tag in function 'revoke'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 126,
+            "message": "Mismatch in @param names for function 'revoke'. Expected: [_operation], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 23,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 130,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 7,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 133,
+            "message": "GC: For [ pending ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 140,
+            "message": "Missing @notice tag in function 'changeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 140,
+            "message": "Missing @param tag in function 'changeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 140,
+            "message": "Mismatch in @param names for function 'changeOwner'. Expected: [_from, _to], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 83,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 140,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 67,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 140,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        },
+        {
+            "column": 23,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 142,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 142,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 146,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 147,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 148,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 152,
+            "message": "Missing @notice tag in function 'addOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 152,
+            "message": "Missing @param tag in function 'addOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 152,
+            "message": "Mismatch in @param names for function 'addOwner'. Expected: [_owner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 68,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 152,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 52,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 152,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 156,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 158,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 160,
+            "message": "GC: For [ m_numOwners ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 161,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 162,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 166,
+            "message": "Missing @notice tag in function 'removeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 166,
+            "message": "Missing @param tag in function 'removeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 166,
+            "message": "Mismatch in @param names for function 'removeOwner'. Expected: [_owner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 71,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 166,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 55,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 166,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        },
+        {
+            "column": 23,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 167,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 167,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 172,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 178,
+            "message": "Missing @notice tag in function 'changeRequirement'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 178,
+            "message": "Missing @param tag in function 'changeRequirement'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 178,
+            "message": "Mismatch in @param names for function 'changeRequirement'. Expected: [_newRequired], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 80,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 178,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 30,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 178,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 64,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 178,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 186,
+            "message": "Missing @notice tag in function 'getOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 186,
+            "message": "Missing @param tag in function 'getOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 186,
+            "message": "Mismatch in @param names for function 'getOwner'. Expected: [ownerIndex], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 186,
+            "message": "Missing @return tag in function 'getOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 186,
+            "message": "Mismatch in @return count for function 'getOwner'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 21,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 186,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 190,
+            "message": "Missing @notice tag in function 'isOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 190,
+            "message": "Missing @param tag in function 'isOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 190,
+            "message": "Mismatch in @param names for function 'isOwner'. Expected: [_addr], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 190,
+            "message": "Missing @return tag in function 'isOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 190,
+            "message": "Mismatch in @return count for function 'isOwner'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 190,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 194,
+            "message": "Missing @notice tag in function 'hasConfirmed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 194,
+            "message": "Missing @param tag in function 'hasConfirmed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 194,
+            "message": "Mismatch in @param names for function 'hasConfirmed'. Expected: [_operation, _owner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 194,
+            "message": "Missing @return tag in function 'hasConfirmed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 194,
+            "message": "Mismatch in @return count for function 'hasConfirmed'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 23,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 196,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 196,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 202,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 207,
+            "message": "Missing @notice tag in function 'initDaylimit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 207,
+            "message": "Missing @param tag in function 'initDaylimit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 207,
+            "message": "Mismatch in @param names for function 'initDaylimit'. Expected: [_limit], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 207,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 25,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 207,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 212,
+            "message": "Missing @notice tag in function 'setDailyLimit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 212,
+            "message": "Missing @param tag in function 'setDailyLimit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 212,
+            "message": "Mismatch in @param names for function 'setDailyLimit'. Expected: [_newLimit], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 73,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 212,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 26,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 212,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 57,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 212,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 216,
+            "message": "Missing @notice tag in function 'resetSpentToday'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 61,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 216,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 45,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 216,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 223,
+            "message": "Missing @notice tag in function 'initWallet'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 223,
+            "message": "Missing @param tag in function 'initWallet'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 223,
+            "message": "Mismatch in @param names for function 'initWallet'. Expected: [_owners, _required, _daylimit], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 223,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 42,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 223,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 58,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 223,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 229,
+            "message": "Missing @notice tag in function 'kill'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 229,
+            "message": "Missing @param tag in function 'kill'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 229,
+            "message": "Mismatch in @param names for function 'kill'. Expected: [_to], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 61,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 229,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 45,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 229,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 230,
+            "message": "Use \"selfdestruct\" instead of deprecated \"suicide\"",
+            "name": "avoid-suicide"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 237,
+            "message": "Missing @notice tag in function 'execute'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 237,
+            "message": "Missing @param tag in function 'execute'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 237,
+            "message": "Mismatch in @param names for function 'execute'. Expected: [_to, _value, _data], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 237,
+            "message": "Missing @return tag in function 'execute'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 237,
+            "message": "Mismatch in @return names for function 'execute'. Expected: [o_hash], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 33,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 237,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 87,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 237,
+            "message": "Variable name must be in mixedCase o_hash",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 245,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 245,
+            "message": "Avoid to use \".call.value()()\"",
+            "name": "avoid-call-value"
+        },
+        {
+            "column": 11,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 246,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 16,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 251,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 264,
+            "message": "Missing @notice tag in function 'create'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 264,
+            "message": "Missing @param tag in function 'create'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 264,
+            "message": "Mismatch in @param names for function 'create'. Expected: [_value, _code], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 264,
+            "message": "Missing @return tag in function 'create'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 264,
+            "message": "Mismatch in @return names for function 'create'. Expected: [o_addr], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 19,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 264,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 63,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 264,
+            "message": "Variable name must be in mixedCase o_addr",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 265,
+            "message": "Avoid to use inline assembly. It is acceptable only in rare cases",
+            "name": "no-inline-assembly"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 273,
+            "message": "Missing @notice tag in function 'confirm'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 273,
+            "message": "Missing @param tag in function 'confirm'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 273,
+            "message": "Mismatch in @param names for function 'confirm'. Expected: [_h], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 273,
+            "message": "Missing @return tag in function 'confirm'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 273,
+            "message": "Mismatch in @return names for function 'confirm'. Expected: [o_success], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 273,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 60,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 273,
+            "message": "Variable name must be in mixedCase o_success",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 279,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 279,
+            "message": "Avoid to use \".call.value()()\"",
+            "name": "avoid-call-value"
+        },
+        {
+            "column": 11,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 280,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 291,
+            "message": "Missing @notice tag in function 'confirmAndCheck'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 291,
+            "message": "Missing @param tag in function 'confirmAndCheck'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 291,
+            "message": "Mismatch in @param names for function 'confirmAndCheck'. Expected: [_operation], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 291,
+            "message": "Missing @return tag in function 'confirmAndCheck'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 291,
+            "message": "Mismatch in @return count for function 'confirmAndCheck'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 23,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 293,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 293,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 23,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 304,
+            "message": "GC: For [ m_pendingIndex ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 308,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 11,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 313,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 322,
+            "message": "GC: For [ pending ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 328,
+            "message": "Missing @notice tag in function 'reorganizeOwners'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 329,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 57,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 332,
+            "message": "GC: For [ free ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 61,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 333,
+            "message": "GC: For [ m_numOwners ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 345,
+            "message": "Missing @notice tag in function 'underLimit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 345,
+            "message": "Missing @param tag in function 'underLimit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 345,
+            "message": "Mismatch in @param names for function 'underLimit'. Expected: [_value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 345,
+            "message": "Missing @return tag in function 'underLimit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 345,
+            "message": "Mismatch in @return count for function 'underLimit'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 23,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 345,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 353,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 50,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 353,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 361,
+            "message": "Missing @notice tag in function 'today'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 361,
+            "message": "Missing @return tag in function 'today'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 361,
+            "message": "Mismatch in @return count for function 'today'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 46,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 361,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 363,
+            "message": "Missing @notice tag in function 'clearPending'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 364,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 366,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 377,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 377,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 380,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 380,
+            "message": "Missing @notice tag in variable 'm_required'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 380,
+            "message": "Variable name must be in mixedCase m_required",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 382,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 382,
+            "message": "Missing @notice tag in variable 'm_numOwners'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 382,
+            "message": "Variable name must be in mixedCase m_numOwners",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 384,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 384,
+            "message": "Missing @notice tag in variable 'm_dailyLimit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 384,
+            "message": "Variable name must be in mixedCase m_dailyLimit",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 385,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 385,
+            "message": "Missing @notice tag in variable 'm_spentToday'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 385,
+            "message": "Variable name must be in mixedCase m_spentToday",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 386,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 386,
+            "message": "Missing @notice tag in variable 'm_lastDay'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 386,
+            "message": "Variable name must be in mixedCase m_lastDay",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 389,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 389,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 389,
+            "message": "Variable name must be in mixedCase m_owners",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 391,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 391,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 391,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 393,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 393,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 393,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 393,
+            "message": "Variable name must be in mixedCase m_ownerIndex",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 395,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 395,
+            "message": "Variable name must be in mixedCase m_pending",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 396,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 396,
+            "message": "Variable name must be in mixedCase m_pendingIndex",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 399,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 399,
+            "message": "Variable name must be in mixedCase m_txs",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 402,
+            "message": "Missing @title tag in contract 'Wallet'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 402,
+            "message": "Missing @author tag in contract 'Wallet'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 402,
+            "message": "Missing @notice tag in contract 'Wallet'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 406,
+            "message": "Missing @notice tag in function 'Wallet'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 406,
+            "message": "Missing @param tag in function 'Wallet'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 406,
+            "message": "Mismatch in @param names for function 'Wallet'. Expected: [_owners, _required, _daylimit], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 406,
+            "message": "Constructors should use the new constructor keyword.",
+            "name": "constructor-syntax"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 406,
+            "message": "Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)",
+            "name": "func-visibility"
+        },
+        {
+            "column": 38,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 406,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 54,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 406,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 38,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 406,
+            "message": "Variable \"_required\" is unused",
+            "name": "no-unused-vars"
+        },
+        {
+            "column": 54,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 406,
+            "message": "Variable \"_daylimit\" is unused",
+            "name": "no-unused-vars"
+        },
+        {
+            "column": 25,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 408,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 25,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 408,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 414,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 415,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 417,
+            "message": "Avoid to use inline assembly. It is acceptable only in rare cases",
+            "name": "no-inline-assembly"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 431,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 431,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 7,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 437,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 441,
+            "message": "Missing @notice tag in function 'getOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 441,
+            "message": "Missing @param tag in function 'getOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 441,
+            "message": "Mismatch in @param names for function 'getOwner'. Expected: [ownerIndex], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 441,
+            "message": "Missing @return tag in function 'getOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 441,
+            "message": "Mismatch in @return count for function 'getOwner'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 441,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 21,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 441,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 447,
+            "message": "Missing @notice tag in function 'hasConfirmed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 447,
+            "message": "Missing @param tag in function 'hasConfirmed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 447,
+            "message": "Mismatch in @param names for function 'hasConfirmed'. Expected: [_operation, _owner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 447,
+            "message": "Missing @return tag in function 'hasConfirmed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 447,
+            "message": "Mismatch in @return count for function 'hasConfirmed'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 25,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 447,
+            "message": "Variable \"_operation\" is unused",
+            "name": "no-unused-vars"
+        },
+        {
+            "column": 45,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 447,
+            "message": "Variable \"_owner\" is unused",
+            "name": "no-unused-vars"
+        },
+        {
+            "column": 12,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 448,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 451,
+            "message": "Missing @notice tag in function 'isOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 451,
+            "message": "Missing @param tag in function 'isOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 451,
+            "message": "Mismatch in @param names for function 'isOwner'. Expected: [_addr], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 451,
+            "message": "Missing @return tag in function 'isOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 451,
+            "message": "Mismatch in @return count for function 'isOwner'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 451,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 20,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 451,
+            "message": "Variable \"_addr\" is unused",
+            "name": "no-unused-vars"
+        },
+        {
+            "column": 12,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 452,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 456,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 456,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 459,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 459,
+            "message": "Missing @notice tag in variable 'm_required'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 459,
+            "message": "Variable name must be in mixedCase m_required",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 461,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 461,
+            "message": "Missing @notice tag in variable 'm_numOwners'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 461,
+            "message": "Variable name must be in mixedCase m_numOwners",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 463,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 463,
+            "message": "Missing @notice tag in variable 'm_dailyLimit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 463,
+            "message": "Variable name must be in mixedCase m_dailyLimit",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 464,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 464,
+            "message": "Missing @notice tag in variable 'm_spentToday'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 464,
+            "message": "Variable name must be in mixedCase m_spentToday",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 465,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 465,
+            "message": "Missing @notice tag in variable 'm_lastDay'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 465,
+            "message": "Variable name must be in mixedCase m_lastDay",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 468,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 468,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "level": "warning",
+            "line": 468,
+            "message": "Variable name must be in mixedCase m_owners",
+            "name": "var-name-mixedcase"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

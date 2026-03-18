@@ -1,0 +1,40 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "9",
+            "column_end": "23",
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "line": "18",
+            "line_end": "18",
+            "name": "Result of expression can be over- or under-flown by external entity"
+        },
+        {
+            "column": "9",
+            "column_end": "23",
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "line": "24",
+            "line_end": "24",
+            "name": "Result of expression can be over- or under-flown by external entity"
+        },
+        {
+            "column": "9",
+            "column_end": "23",
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "line": "30",
+            "line_end": "30",
+            "name": "Result of expression can be over- or under-flown by external entity"
+        }
+    ],
+    "infos": [
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

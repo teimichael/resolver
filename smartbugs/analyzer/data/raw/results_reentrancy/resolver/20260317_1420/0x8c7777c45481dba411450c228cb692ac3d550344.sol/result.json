@@ -1,0 +1,38 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "ETH_VAULT",
+            "filename": "dataset/reentrancy/0x8c7777c45481dba411450c228cb692ac3d550344.sol",
+            "function": "CashOut",
+            "message": "ETH_VAULT.CashOut: CEI violation: storage write to `balances` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "ETH_VAULT",
+            "filename": "dataset/reentrancy/0x8c7777c45481dba411450c228cb692ac3d550344.sol",
+            "function": "Deposit",
+            "message": "ETH_VAULT.Deposit: Potential arithmetic overflow/underflow in storage write `balances` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ETH_VAULT",
+            "filename": "dataset/reentrancy/0x8c7777c45481dba411450c228cb692ac3d550344.sol",
+            "function": "CashOut",
+            "message": "ETH_VAULT.CashOut: Potential arithmetic overflow/underflow in storage write `balances` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

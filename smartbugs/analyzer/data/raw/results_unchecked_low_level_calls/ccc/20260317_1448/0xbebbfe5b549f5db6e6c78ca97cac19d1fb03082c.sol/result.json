@@ -1,0 +1,34 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "9",
+            "column_end": "37",
+            "filename": "dataset/unchecked_low_level_calls/0xbebbfe5b549f5db6e6c78ca97cac19d1fb03082c.sol",
+            "line": "14",
+            "line_end": "14",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "9",
+            "column_end": "11",
+            "filename": "dataset/unchecked_low_level_calls/0xbebbfe5b549f5db6e6c78ca97cac19d1fb03082c.sol",
+            "line": "25",
+            "line_end": "28",
+            "name": "Access control enforcement through transactions origin is vulnerable to phishing attacks "
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.transfer",
+        "Could not find the scope address needed to resolve the call address.value",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Reentrance",
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "function": "withdrawBalance",
+            "message": "Reentrance.withdrawBalance: CEI violation: storage write to `userBalance` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Reentrance",
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "function": "addToBalance",
+            "message": "Reentrance.addToBalance: Potential arithmetic overflow/underflow in storage write `userBalance` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

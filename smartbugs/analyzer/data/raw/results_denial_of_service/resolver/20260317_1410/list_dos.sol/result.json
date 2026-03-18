@@ -1,0 +1,342 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `lastCreditorPayedOut` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `lastCreditorPayedOut` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `lastCreditorPayedOut` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `lastTimeOfNewCredit` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `lastTimeOfNewCredit` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `lastTimeOfNewCredit` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `profitFromCrash` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `profitFromCrash` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `profitFromCrash` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `creditorAddresses` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `creditorAddresses` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `creditorAddresses` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `creditorAmounts` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `creditorAmounts` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `creditorAmounts` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `round` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `round` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `round` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `profitFromCrash` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `profitFromCrash` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `profitFromCrash` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `buddies` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `buddies` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `buddies` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `buddies` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `buddies` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `buddies` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `buddies` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `buddies` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `buddies` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `lastCreditorPayedOut` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `lastCreditorPayedOut` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `lastCreditorPayedOut` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `lastCreditorPayedOut` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: CEI violation: storage write to `lastCreditorPayedOut` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: Potential arithmetic overflow/underflow in storage write `round` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: Potential arithmetic overflow/underflow in storage write `profitFromCrash` (operators: *, +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: Potential arithmetic overflow/underflow in storage write `buddies` (operators: *, +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: Potential arithmetic overflow/underflow in storage write `buddies` (operators: *, +, -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "lendGovernmentMoney",
+            "message": "Government.lendGovernmentMoney: Potential arithmetic overflow/underflow in storage write `lastCreditorPayedOut` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Government",
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "function": "investInTheSystem",
+            "message": "Government.investInTheSystem: Potential arithmetic overflow/underflow in storage write `profitFromCrash` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

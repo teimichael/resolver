@@ -1,0 +1,101 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "contract": "EtherGet",
+            "filename": "dataset/unchecked_low_level_calls/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol",
+            "function": "getTokens",
+            "impact": "High",
+            "line": 24,
+            "line_end": 29,
+            "message": "EtherGet.getTokens(uint256,address) (../sb/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol#24-29) sends eth to arbitrary user\n\tDangerous calls:\n\t- addr.call.value(0)() (../sb/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol#27)\n",
+            "name": "arbitrary-send-eth"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "EtherGet",
+            "filename": "dataset/unchecked_low_level_calls/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol",
+            "function": "withdrawEther",
+            "impact": "High",
+            "line": 21,
+            "line_end": 23,
+            "message": "EtherGet.withdrawEther() (../sb/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol#21-23) sends eth to arbitrary user\n\tDangerous calls:\n\t- owner.transfer(this.balance) (../sb/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol#22)\n",
+            "name": "arbitrary-send-eth"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "EtherGet",
+            "filename": "dataset/unchecked_low_level_calls/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol",
+            "function": "withdrawTokens",
+            "impact": "High",
+            "line": 17,
+            "line_end": 20,
+            "message": "EtherGet.withdrawTokens(address) (../sb/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol#17-20) ignores return value by tc.transfer(owner,tc.balanceOf(this)) (../sb/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol#19)\n",
+            "name": "unchecked-transfer"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "EtherGet",
+            "filename": "dataset/unchecked_low_level_calls/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol",
+            "function": "getTokens",
+            "impact": "Medium",
+            "line": 24,
+            "line_end": 29,
+            "message": "EtherGet.getTokens(uint256,address) (../sb/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol#24-29) ignores return value by addr.call.value(0)() (../sb/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol#27)\n",
+            "name": "unchecked-lowlevel"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol",
+            "impact": "Low",
+            "line": 24,
+            "message": "EtherGet.getTokens(uint256,address).addr (../sb/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol#24) lacks a zero-check on :\n\t\t- addr.call.value(0)() (../sb/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol#27)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "EtherGet",
+            "filename": "dataset/unchecked_low_level_calls/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol",
+            "function": "getTokens",
+            "impact": "Low",
+            "line": 24,
+            "line_end": 29,
+            "message": "EtherGet.getTokens(uint256,address) (../sb/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol#24-29) has external calls inside a loop: addr.call.value(0)() (../sb/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol#27)\n",
+            "name": "calls-loop"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData\n\t- NestedArrayFunctionCallDecoder.\nIt is used by:\n\t- ^0.4.19 (../sb/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "contract": "EtherGet",
+            "filename": "dataset/unchecked_low_level_calls/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol",
+            "function": "getTokens",
+            "impact": "Informational",
+            "line": 24,
+            "line_end": 29,
+            "message": "Low level call in EtherGet.getTokens(uint256,address) (../sb/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol#24-29):\n\t- addr.call.value(0)() (../sb/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol#27)\n",
+            "name": "low-level-calls"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

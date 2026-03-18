@@ -1,0 +1,273 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "sendFunds",
+            "impact": "High",
+            "line": 323,
+            "line_end": 331,
+            "message": "FiftyFlip.sendFunds(address,uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#323-331) sends eth to arbitrary user\n\tDangerous calls:\n\t- success = paidUser.send(amount) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#324)\n",
+            "name": "arbitrary-send-eth"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "play",
+            "impact": "High",
+            "line": 162,
+            "line_end": 207,
+            "message": "FiftyFlip.play(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#162-207) uses a weak PRNG: \"jackpotRes = random % JACKPOT_MODULO (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#175)\" \n",
+            "name": "weak-prng"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "play",
+            "impact": "High",
+            "line": 162,
+            "line_end": 207,
+            "message": "FiftyFlip.play(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#162-207) uses a weak PRNG: \"maskRes = (random % 2) != 0 (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#174)\" \n",
+            "name": "weak-prng"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "wager",
+            "impact": "High",
+            "line": 128,
+            "line_end": 159,
+            "message": "Reentrancy in FiftyFlip.wager(bool,uint256,uint256,uint8,bytes32,bytes32) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#128-159):\n\tExternal calls:\n\t- whale.call.value(donate_amount)(bytes4(keccak256()(donate()))) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#150)\n\tState variables written after the call(s):\n\t- bet.amount = amount (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#153)\n\tFiftyFlip.bets (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#66) can be used in cross function reentrancies:\n\t- FiftyFlip.clearProcessedBet(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#349-361)\n\t- FiftyFlip.getBetInfo(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#265-271)\n\t- FiftyFlip.play(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#162-207)\n\t- FiftyFlip.refund(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#228-236)\n\t- FiftyFlip.sendRefund(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#307-320)\n\t- FiftyFlip.wager(bool,uint256,uint256,uint8,bytes32,bytes32) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#128-159)\n\t- bet.blockNumber = block.number (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#154)\n\tFiftyFlip.bets (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#66) can be used in cross function reentrancies:\n\t- FiftyFlip.clearProcessedBet(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#349-361)\n\t- FiftyFlip.getBetInfo(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#265-271)\n\t- FiftyFlip.play(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#162-207)\n\t- FiftyFlip.refund(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#228-236)\n\t- FiftyFlip.sendRefund(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#307-320)\n\t- FiftyFlip.wager(bool,uint256,uint256,uint8,bytes32,bytes32) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#128-159)\n\t- bet.betMask = bMask (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#155)\n\tFiftyFlip.bets (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#66) can be used in cross function reentrancies:\n\t- FiftyFlip.clearProcessedBet(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#349-361)\n\t- FiftyFlip.getBetInfo(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#265-271)\n\t- FiftyFlip.play(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#162-207)\n\t- FiftyFlip.refund(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#228-236)\n\t- FiftyFlip.sendRefund(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#307-320)\n\t- FiftyFlip.wager(bool,uint256,uint256,uint8,bytes32,bytes32) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#128-159)\n\t- bet.player = player (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#156)\n\tFiftyFlip.bets (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#66) can be used in cross function reentrancies:\n\t- FiftyFlip.clearProcessedBet(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#349-361)\n\t- FiftyFlip.getBetInfo(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#265-271)\n\t- FiftyFlip.play(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#162-207)\n\t- FiftyFlip.refund(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#228-236)\n\t- FiftyFlip.sendRefund(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#307-320)\n\t- FiftyFlip.wager(bool,uint256,uint256,uint8,bytes32,bytes32) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#128-159)\n",
+            "name": "reentrancy-eth"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "wager",
+            "impact": "Medium",
+            "line": 128,
+            "line_end": 159,
+            "message": "FiftyFlip.wager(bool,uint256,uint256,uint8,bytes32,bytes32) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#128-159) ignores return value by whale.call.value(donate_amount)(bytes4(keccak256()(donate()))) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#150)\n",
+            "name": "unchecked-lowlevel"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "setBotAddress",
+            "impact": "Low",
+            "line": 113,
+            "line_end": 118,
+            "message": "FiftyFlip.setBotAddress(address) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#113-118) should emit an event for: \n\t- autoPlayBot = autoPlayBotAddress (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#117) \n",
+            "name": "events-access"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "withdrawDevFee",
+            "impact": "Low",
+            "line": 239,
+            "line_end": 249,
+            "message": "FiftyFlip.withdrawDevFee(address,uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#239-249) should emit an event for: \n\t- devFeeSize -= withdrawAmount (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#247) \n",
+            "name": "events-maths"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "withdrawBotFee",
+            "impact": "Low",
+            "line": 252,
+            "line_end": 262,
+            "message": "FiftyFlip.withdrawBotFee(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#252-262) should emit an event for: \n\t- devFeeSize -= withdrawAmount (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#260) \n",
+            "name": "events-maths"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "impact": "Low",
+            "line": 120,
+            "message": "FiftyFlip.setSecretSigner(address)._secretSigner (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#120) lacks a zero-check on :\n\t\t- secretSigner = _secretSigner (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#124)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "impact": "Low",
+            "line": 80,
+            "message": "FiftyFlip.constructor(address,address,address).autoPlayBotAddress (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#80) lacks a zero-check on :\n\t\t- autoPlayBot = autoPlayBotAddress (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#82)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "impact": "Low",
+            "line": 80,
+            "message": "FiftyFlip.constructor(address,address,address).whaleAddress (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#80) lacks a zero-check on :\n\t\t- whale = whaleAddress (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#83)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "impact": "Low",
+            "line": 80,
+            "message": "FiftyFlip.constructor(address,address,address).secretSignerAddress (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#80) lacks a zero-check on :\n\t\t- secretSigner = secretSignerAddress (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#84)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "impact": "Low",
+            "line": 113,
+            "message": "FiftyFlip.setBotAddress(address).autoPlayBotAddress (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#113) lacks a zero-check on :\n\t\t- autoPlayBot = autoPlayBotAddress (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#117)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "wager",
+            "impact": "Low",
+            "line": 128,
+            "line_end": 159,
+            "message": "Reentrancy in FiftyFlip.wager(bool,uint256,uint256,uint8,bytes32,bytes32) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#128-159):\n\tExternal calls:\n\t- whale.call.value(donate_amount)(bytes4(keccak256()(donate()))) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#150)\n\tState variables written after the call(s):\n\t- totalAmountToWhale += donate_amount (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#151)\n",
+            "name": "reentrancy-benign"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "wager",
+            "impact": "Low",
+            "line": 128,
+            "line_end": 159,
+            "message": "Reentrancy in FiftyFlip.wager(bool,uint256,uint256,uint8,bytes32,bytes32) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#128-159):\n\tExternal calls:\n\t- whale.call.value(donate_amount)(bytes4(keccak256()(donate()))) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#150)\n\tEvent emitted after the call(s):\n\t- Wager(ticketID,bet.amount,bet.blockNumber,bet.betMask,bet.player) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#158)\n",
+            "name": "reentrancy-events"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.24 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData.\nIt is used by:\n\t- ^0.4.24 (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "wager",
+            "impact": "Informational",
+            "line": 128,
+            "line_end": 159,
+            "message": "Low level call in FiftyFlip.wager(bool,uint256,uint256,uint8,bytes32,bytes32) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#128-159):\n\t- whale.call.value(donate_amount)(bytes4(keccak256()(donate()))) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#150)\n",
+            "name": "low-level-calls"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "impact": "Informational",
+            "line": 120,
+            "message": "Parameter FiftyFlip.setSecretSigner(address)._secretSigner (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#120) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "sendFunds",
+            "impact": "Informational",
+            "line": 323,
+            "line_end": 331,
+            "message": "Reentrancy in FiftyFlip.sendFunds(address,uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#323-331):\n\tExternal calls:\n\t- success = paidUser.send(amount) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#324)\n\tEvent emitted after the call(s):\n\t- FailedPayment(paidUser,amount) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#328)\n\t- Payment(paidUser,amount) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#326)\n",
+            "name": "reentrancy-unlimited-gas"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "sendRefund",
+            "impact": "Informational",
+            "line": 307,
+            "line_end": 320,
+            "message": "Reentrancy in FiftyFlip.sendRefund(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#307-320):\n\tExternal calls:\n\t- requester.transfer(ethToTransfer) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#313)\n\tState variables written after the call(s):\n\t- bet.amount = 0 (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#318)\n\t- lockedInBets -= tossWinAmount (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#316)\n\tEvent emitted after the call(s):\n\t- Refund(ticketID,ethToTransfer,requester) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#319)\n",
+            "name": "reentrancy-unlimited-gas"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "payout",
+            "impact": "Informational",
+            "line": 299,
+            "line_end": 304,
+            "message": "Reentrancy in FiftyFlip.payout(address,uint256,uint256,bool,uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#299-304):\n\tExternal calls:\n\t- winner.transfer(ethToTransfer) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#302)\n\tEvent emitted after the call(s):\n\t- Win(winner,ethToTransfer,ticketID,maskRes,jackpotRes) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#303)\n",
+            "name": "reentrancy-unlimited-gas"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "withdrawDonation",
+            "impact": "Informational",
+            "line": 217,
+            "line_end": 225,
+            "message": "Reentrancy in FiftyFlip.withdrawDonation(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#217-225):\n\tExternal calls:\n\t- sendFunds(msg.sender,amount) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#222)\n\t\t- success = paidUser.send(amount) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#324)\n\tState variables written after the call(s):\n\t- donateAmount[msg.sender] -= amount (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#223)\n",
+            "name": "reentrancy-unlimited-gas"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "withdrawDevFee",
+            "impact": "Informational",
+            "line": 239,
+            "line_end": 249,
+            "message": "Reentrancy in FiftyFlip.withdrawDevFee(address,uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#239-249):\n\tExternal calls:\n\t- sendFunds(withdrawAddress,withdrawAmount) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#246)\n\t\t- success = paidUser.send(amount) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#324)\n\tState variables written after the call(s):\n\t- devFeeSize -= withdrawAmount (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#247)\n",
+            "name": "reentrancy-unlimited-gas"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "withdrawBotFee",
+            "impact": "Informational",
+            "line": 252,
+            "line_end": 262,
+            "message": "Reentrancy in FiftyFlip.withdrawBotFee(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#252-262):\n\tExternal calls:\n\t- sendFunds(autoPlayBot,withdrawAmount) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#259)\n\t\t- success = paidUser.send(amount) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#324)\n\tState variables written after the call(s):\n\t- devFeeSize -= withdrawAmount (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#260)\n",
+            "name": "reentrancy-unlimited-gas"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FiftyFlip",
+            "filename": "dataset/unchecked_low_level_calls/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol",
+            "function": "play",
+            "impact": "Informational",
+            "line": 162,
+            "line_end": 207,
+            "message": "Reentrancy in FiftyFlip.play(uint256) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#162-207):\n\tExternal calls:\n\t- payout(bet.player,tossWin + jackpotWin,ticketID,maskRes,jackpotRes) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#194)\n\t\t- winner.transfer(ethToTransfer) (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#302)\n\tState variables written after the call(s):\n\t- bet.amount = 0 (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#201)\n\t- lockedInBets -= tossWinAmount (../sb/0xe09b1ab8111c2729a76f16de96bc86a7af837928.sol#200)\n",
+            "name": "reentrancy-unlimited-gas"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

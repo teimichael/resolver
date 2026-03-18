@@ -1,0 +1,55 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "contract": "ModifierEntrancy",
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "function": "airDrop",
+            "impact": "Medium",
+            "line": 15,
+            "line_end": 17,
+            "message": "Reentrancy in ModifierEntrancy.airDrop() (../sb/modifier_reentrancy.sol#15-17):\n\tExternal calls:\n\t- supportsToken() (../sb/modifier_reentrancy.sol#15)\n\t\t- require(bool)(keccak256()(abi.encodePacked(Nu Token)) == Bank(msg.sender).supportsToken()) (../sb/modifier_reentrancy.sol#21)\n\tState variables written after the call(s):\n\t- tokenBalance[msg.sender] += 20 (../sb/modifier_reentrancy.sol#16)\n\tModifierEntrancy.tokenBalance (../sb/modifier_reentrancy.sol#10) can be used in cross function reentrancies:\n\t- ModifierEntrancy.airDrop() (../sb/modifier_reentrancy.sol#15-17)\n\t- ModifierEntrancy.hasNoBalance() (../sb/modifier_reentrancy.sol#25-28)\n\t- ModifierEntrancy.tokenBalance (../sb/modifier_reentrancy.sol#10)\n",
+            "name": "reentrancy-no-eth"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.24 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData.\nIt is used by:\n\t- ^0.4.24 (../sb/modifier_reentrancy.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "impact": "Informational",
+            "line": 37,
+            "line_end": 49,
+            "message": "Contract attack (../sb/modifier_reentrancy.sol#37-49) is not in CapWords\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "impact": "Informational",
+            "line": 11,
+            "message": "ModifierEntrancy.name (../sb/modifier_reentrancy.sol#11) is never used in ModifierEntrancy (../sb/modifier_reentrancy.sol#9-29)\n",
+            "name": "unused-state"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

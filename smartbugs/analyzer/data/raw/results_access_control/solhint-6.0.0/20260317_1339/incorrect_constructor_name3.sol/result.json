@@ -1,0 +1,92 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/access_control/incorrect_constructor_name3.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.24 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/incorrect_constructor_name3.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'Missing'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/incorrect_constructor_name3.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'Missing'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/incorrect_constructor_name3.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'Missing'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/access_control/incorrect_constructor_name3.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/incorrect_constructor_name3.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Missing @notice tag in function 'Constructor'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/incorrect_constructor_name3.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Function name must be in mixedCase",
+            "name": "func-name-mixedcase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/incorrect_constructor_name3.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/incorrect_constructor_name3.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/incorrect_constructor_name3.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Missing @notice tag in function 'withdraw'",
+            "name": "use-natspec"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

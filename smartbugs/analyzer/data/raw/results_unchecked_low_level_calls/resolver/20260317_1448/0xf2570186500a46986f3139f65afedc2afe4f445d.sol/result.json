@@ -1,0 +1,11 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "13",
+            "column_end": "50",
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "line": "52",
+            "line_end": "52",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "13",
+            "column_end": "38",
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "line": "49",
+            "line_end": "49",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "32",
+            "column_end": "47",
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "line": "43",
+            "line_end": "43",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "32",
+            "column_end": "47",
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "line": "43",
+            "line_end": "43",
+            "name": "A deterministic or predictable value may be used as bad random number."
+        },
+        {
+            "column": "13",
+            "column_end": "50",
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "line": "52",
+            "line_end": "52",
+            "name": "Operation may lead to a denial of essential contract function."
+        },
+        {
+            "column": "13",
+            "column_end": "38",
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "line": "49",
+            "line_end": "49",
+            "name": "Operation may lead to a denial of essential contract function."
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.transfer",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

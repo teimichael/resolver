@@ -1,0 +1,44 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "ModifierEntrancy",
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "function": "airDrop",
+            "message": "ModifierEntrancy.airDrop: CEI violation: storage write to `tokenBalance` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "ModifierEntrancy",
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "message": "ModifierEntrancy: Assertion may not hold: tokenBalance_0[msg.sender] == 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ModifierEntrancy",
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "message": "ModifierEntrancy: Assertion may not hold: __call_keccak256 == __call_supportsToken_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ModifierEntrancy",
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "function": "airDrop",
+            "message": "ModifierEntrancy.airDrop: Potential arithmetic overflow/underflow in storage write `tokenBalance` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

@@ -1,0 +1,75 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "13",
+            "column_end": "46",
+            "filename": "dataset/other/crypto_roulette.sol",
+            "line": "47",
+            "line_end": "47",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "35",
+            "column_end": "38",
+            "filename": "dataset/other/crypto_roulette.sol",
+            "line": "34",
+            "line_end": "34",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "40",
+            "column_end": "43",
+            "filename": "dataset/other/crypto_roulette.sol",
+            "line": "55",
+            "line_end": "55",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "22",
+            "column_end": "25",
+            "filename": "dataset/other/crypto_roulette.sol",
+            "line": "51",
+            "line_end": "51",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "9",
+            "column_end": "18",
+            "filename": "dataset/other/crypto_roulette.sol",
+            "line": "40",
+            "line_end": "40",
+            "name": "Write to uninitialized variable might unintentionally write to storage."
+        },
+        {
+            "column": "40",
+            "column_end": "71",
+            "filename": "dataset/other/crypto_roulette.sol",
+            "line": "34",
+            "line_end": "34",
+            "name": "A deterministic or predictable value may be used as bad random number."
+        },
+        {
+            "column": "13",
+            "column_end": "46",
+            "filename": "dataset/other/crypto_roulette.sol",
+            "line": "47",
+            "line_end": "47",
+            "name": "Operation may lead to a denial of essential contract function."
+        }
+    ],
+    "infos": [
+        "Could not find the scope Game needed to resolve the call Game.push",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.blockhash",
+        "Could not find the scope address needed to resolve the call address.transfer",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

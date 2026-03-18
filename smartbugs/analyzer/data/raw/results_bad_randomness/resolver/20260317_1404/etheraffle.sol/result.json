@@ -1,0 +1,28 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Ethraffle_v4b",
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "function": "chooseWinner",
+            "message": "Ethraffle_v4b.chooseWinner: Potential arithmetic overflow/underflow in storage write `raffleId` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Ethraffle_v4b",
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "function": "endRaffle",
+            "message": "Ethraffle_v4b.endRaffle: Potential arithmetic overflow/underflow in storage write `raffleId` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

@@ -1,0 +1,148 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 2,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.24 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @title tag in contract 'Map'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @author tag in contract 'Map'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @notice tag in contract 'Map'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in variable 'owner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @notice tag in function 'set'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @param tag in function 'set'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Mismatch in @param names for function 'set'. Expected: [key, value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Missing @notice tag in function 'get'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Missing @param tag in function 'get'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Mismatch in @param names for function 'get'. Expected: [key], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Missing @return tag in function 'get'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Mismatch in @return count for function 'get'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Missing @notice tag in function 'withdraw'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 8,
+            "filename": "dataset/access_control/mapping_write.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

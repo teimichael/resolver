@@ -1,0 +1,42 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "DosNumber",
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "message": "DosNumber: Assertion may not hold: numElements_0 > 1500",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DosNumber",
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "message": "DosNumber: Assertion may not hold: numElements_0 > 1500",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DosNumber",
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "function": "insertNnumbers",
+            "message": "DosNumber.insertNnumbers: Potential arithmetic overflow/underflow in storage write `array.length` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DosNumber",
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "function": "insertNnumbers",
+            "message": "DosNumber.insertNnumbers: Potential arithmetic overflow/underflow in storage write `array` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

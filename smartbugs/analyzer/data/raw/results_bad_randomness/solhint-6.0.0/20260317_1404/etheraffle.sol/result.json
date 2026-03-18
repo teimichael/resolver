@@ -1,0 +1,724 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "error",
+            "line": 8,
+            "message": "Compiler version ^0.4.16 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @title tag in contract 'Ethraffle_v4b'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @author tag in contract 'Ethraffle_v4b'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in contract 'Ethraffle_v4b'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Contract, Structs and Enums should be in CapWords",
+            "name": "contract-name-capwords"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Missing @notice tag in event 'RaffleResult'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Missing @param tag in event 'RaffleResult'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Mismatch in @param names for event 'RaffleResult'. Expected: [raffleId, winningNumber, winningAddress, seed1, seed2, seed3, randHash], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "GC: [raffleId] on Event [RaffleResult] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "GC: [winningNumber] on Event [RaffleResult] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "GC: [winningAddress] on Event [RaffleResult] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "GC: [seed1] on Event [RaffleResult] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "GC: [seed2] on Event [RaffleResult] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "GC: [seed3] on Event [RaffleResult] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Missing @notice tag in event 'TicketPurchase'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Missing @param tag in event 'TicketPurchase'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Mismatch in @param names for event 'TicketPurchase'. Expected: [raffleId, contestant, number], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "GC: [raffleId] on Event [TicketPurchase] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "GC: [contestant] on Event [TicketPurchase] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "GC: [number] on Event [TicketPurchase] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 29,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Missing @notice tag in event 'TicketRefund'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Missing @param tag in event 'TicketRefund'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Mismatch in @param names for event 'TicketRefund'. Expected: [raffleId, contestant, number], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "GC: [raffleId] on Event [TicketRefund] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "GC: [contestant] on Event [TicketRefund] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "GC: [number] on Event [TicketRefund] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 33,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Missing @notice tag in variable 'prize'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Missing @notice tag in variable 'fee'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "Missing @notice tag in variable 'totalTickets'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 42,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 42,
+            "message": "Missing @notice tag in variable 'pricePerTicket'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 42,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Missing @notice tag in variable 'paused'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Missing @notice tag in variable 'raffleId'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 49,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 49,
+            "message": "Missing @notice tag in variable 'blockNumber'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 50,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 50,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 51,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 51,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 52,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 52,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 55,
+            "message": "Missing @notice tag in function 'Ethraffle_v4b'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 60,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 25,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 60,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 64,
+            "message": "Missing @notice tag in function 'buyTickets'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 35,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 64,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 70,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 16,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 72,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 73,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 76,
+            "message": "GC: For [ gaps ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 30,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 78,
+            "message": "GC: For [ nextTicket ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 81,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 97,
+            "message": "Missing @notice tag in function 'chooseWinner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 25,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 99,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 25,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 101,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 103,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 30,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 106,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 106,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 111,
+            "message": "GC: For [ raffleId ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 126,
+            "message": "Missing @notice tag in function 'getRefund'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 128,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 44,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 128,
+            "message": "GC: For [ i ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 143,
+            "message": "Missing @notice tag in function 'endRaffle'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 147,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 48,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 147,
+            "message": "GC: For [ i ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 155,
+            "message": "GC: For [ raffleId ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 156,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 158,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 159,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 163,
+            "message": "Missing @notice tag in function 'togglePause'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/etheraffle.sol",
+            "level": "warning",
+            "line": 169,
+            "message": "Missing @notice tag in function 'kill'",
+            "name": "use-natspec"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

@@ -1,0 +1,126 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Rubixi",
+            "filename": "dataset/access_control/rubixi.sol",
+            "function": "addPayout",
+            "message": "Rubixi.addPayout: CEI violation: storage write to `pyramidMultiplier` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Rubixi",
+            "filename": "dataset/access_control/rubixi.sol",
+            "function": "addPayout",
+            "message": "Rubixi.addPayout: CEI violation: storage write to `pyramidMultiplier` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Rubixi",
+            "filename": "dataset/access_control/rubixi.sol",
+            "function": "addPayout",
+            "message": "Rubixi.addPayout: CEI violation: storage write to `balance` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Rubixi",
+            "filename": "dataset/access_control/rubixi.sol",
+            "function": "addPayout",
+            "message": "Rubixi.addPayout: CEI violation: storage write to `collectedFees` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Rubixi",
+            "filename": "dataset/access_control/rubixi.sol",
+            "function": "collectAllFees",
+            "message": "Rubixi.collectAllFees: CEI violation: storage write to `collectedFees` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Rubixi",
+            "filename": "dataset/access_control/rubixi.sol",
+            "function": "collectFeesInEther",
+            "message": "Rubixi.collectFeesInEther: CEI violation: storage write to `collectedFees` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Rubixi",
+            "filename": "dataset/access_control/rubixi.sol",
+            "function": "collectPercentOfFees",
+            "message": "Rubixi.collectPercentOfFees: CEI violation: storage write to `collectedFees` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Rubixi",
+            "filename": "dataset/access_control/rubixi.sol",
+            "function": "init",
+            "message": "Rubixi.init: Potential arithmetic overflow/underflow in storage write `collectedFees` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Rubixi",
+            "filename": "dataset/access_control/rubixi.sol",
+            "function": "addPayout",
+            "message": "Rubixi.addPayout: Potential arithmetic overflow/underflow in storage write `balance` (operators: *, +, -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Rubixi",
+            "filename": "dataset/access_control/rubixi.sol",
+            "function": "addPayout",
+            "message": "Rubixi.addPayout: Potential arithmetic overflow/underflow in storage write `collectedFees` (operators: *, +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Rubixi",
+            "filename": "dataset/access_control/rubixi.sol",
+            "function": "addPayout",
+            "message": "Rubixi.addPayout: Potential arithmetic overflow/underflow in storage write `balance` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Rubixi",
+            "filename": "dataset/access_control/rubixi.sol",
+            "function": "addPayout",
+            "message": "Rubixi.addPayout: Potential arithmetic overflow/underflow in storage write `payoutOrder` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Rubixi",
+            "filename": "dataset/access_control/rubixi.sol",
+            "function": "collectFeesInEther",
+            "message": "Rubixi.collectFeesInEther: Potential arithmetic overflow/underflow in storage write `collectedFees` (operators: *, -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Rubixi",
+            "filename": "dataset/access_control/rubixi.sol",
+            "function": "collectPercentOfFees",
+            "message": "Rubixi.collectPercentOfFees: Potential arithmetic overflow/underflow in storage write `collectedFees` (operators: *, -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Wallet",
+            "filename": "dataset/access_control/arbitrary_location_write_simple.sol",
+            "message": "Wallet: Assertion may not hold: 0 <= bonusCodes_0.length",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Wallet",
+            "filename": "dataset/access_control/arbitrary_location_write_simple.sol",
+            "message": "Wallet: Assertion may not hold: idx_0 < bonusCodes_0.length",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Wallet",
+            "filename": "dataset/access_control/arbitrary_location_write_simple.sol",
+            "message": "Wallet: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

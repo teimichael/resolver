@@ -1,0 +1,20 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "IntegerOverflowMappingSym1",
+            "filename": "dataset/arithmetic/integer_overflow_mapping_sym_1.sol",
+            "function": "init",
+            "message": "IntegerOverflowMappingSym1.init: Potential arithmetic overflow/underflow in storage write `map` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

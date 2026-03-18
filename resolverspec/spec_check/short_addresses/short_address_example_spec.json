@@ -1,0 +1,68 @@
+{
+  "name": "Short-Address Heuristic for MyToken.sendCoin (JSON)",
+  "description": "Heuristic spec: direct positive transfer updates to recipient balance are treated as risky for short-address style payload truncation.",
+  "intent": [
+    "assume amount_0 > 0",
+    "flag direct recipient balance mutation from call inputs as suspicious",
+    "heuristic only: Resol abstracts ABI calldata length"
+  ],
+  "targets": [
+    {
+      "contract": "MyToken",
+      "method": "sendCoin",
+      "inject": {
+        "pre_reads": [
+          {
+            "field": "balances",
+            "as": "balances_before_spec",
+            "trace": "in"
+          }
+        ],
+        "post_reads": [
+          {
+            "field": "balances",
+            "as": "balances_after_spec",
+            "trace": "out"
+          }
+        ],
+        "assumes": [
+          {
+            "op": ">",
+            "left": {
+              "var": "amount_0"
+            },
+            "right": {
+              "int": 0
+            }
+          }
+        ],
+        "asserts": [
+          {
+            "op": "==",
+            "left": {
+              "index": {
+                "base": {
+                  "var": "balances_after_spec"
+                },
+                "index": {
+                  "var": "to_0"
+                }
+              }
+            },
+            "right": {
+              "index": {
+                "base": {
+                  "var": "balances_before_spec"
+                },
+                "index": {
+                  "var": "to_0"
+                }
+              }
+            }
+          }
+        ],
+        "effect_mode": "preserve"
+      }
+    }
+  ]
+}

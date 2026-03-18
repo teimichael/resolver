@@ -1,0 +1,108 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.25 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'Roulette'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'Roulette'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'Roulette'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in variable 'pastBlockTime'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 34,
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Code contains empty blocks",
+            "name": "no-empty-blocks"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Fallback function must be simple",
+            "name": "no-complex-fallback"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

@@ -1,0 +1,46 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "ETH_FUND",
+            "filename": "dataset/reentrancy/0x941d225236464a25eb18076df7da6a91d0f95e9e.sol",
+            "function": "Deposit",
+            "message": "ETH_FUND.Deposit: CEI violation: storage write to `lastBlock` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "ETH_FUND",
+            "filename": "dataset/reentrancy/0x941d225236464a25eb18076df7da6a91d0f95e9e.sol",
+            "function": "CashOut",
+            "message": "ETH_FUND.CashOut: CEI violation: storage write to `balances` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "ETH_FUND",
+            "filename": "dataset/reentrancy/0x941d225236464a25eb18076df7da6a91d0f95e9e.sol",
+            "function": "Deposit",
+            "message": "ETH_FUND.Deposit: Potential arithmetic overflow/underflow in storage write `balances` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ETH_FUND",
+            "filename": "dataset/reentrancy/0x941d225236464a25eb18076df7da6a91d0f95e9e.sol",
+            "function": "CashOut",
+            "message": "ETH_FUND.CashOut: Potential arithmetic overflow/underflow in storage write `balances` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

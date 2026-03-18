@@ -1,0 +1,42 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "93",
+            "column_end": "108",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "line": "64",
+            "line_end": "64",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "89",
+            "column_end": "104",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "line": "43",
+            "line_end": "43",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "9",
+            "column_end": "25",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "line": "91",
+            "line_end": "91",
+            "name": "Write to uninitialized variable might unintentionally write to storage."
+        }
+    ],
+    "infos": [
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.blockhash",
+        "Could not find the scope address needed to resolve the call address.transfer",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

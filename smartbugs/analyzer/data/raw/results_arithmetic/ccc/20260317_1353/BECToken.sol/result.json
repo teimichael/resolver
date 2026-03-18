@@ -1,0 +1,20 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [],
+    "infos": [
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.add",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.approve",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.sub",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.transfer",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.transferFrom",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

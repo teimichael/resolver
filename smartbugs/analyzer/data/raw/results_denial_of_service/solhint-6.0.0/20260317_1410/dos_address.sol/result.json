@@ -1,0 +1,164 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.25 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'DosGas'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'DosGas'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'DosGas'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in function 'emptyCreditors'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Missing @notice tag in function 'addCreditors'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Missing @return tag in function 'addCreditors'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Mismatch in @return count for function 'addCreditors'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 28,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "GC: For [ i ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 29,
+            "message": "Missing @notice tag in function 'iWin'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 29,
+            "message": "Missing @return tag in function 'iWin'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 29,
+            "message": "Mismatch in @return count for function 'iWin'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 33,
+            "message": "Missing @notice tag in function 'numberCreditors'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 33,
+            "message": "Missing @return tag in function 'numberCreditors'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 33,
+            "message": "Mismatch in @return count for function 'numberCreditors'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 53,
+            "filename": "dataset/denial_of_service/dos_address.sol",
+            "level": "warning",
+            "line": 33,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

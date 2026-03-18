@@ -1,0 +1,148 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 2,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "error",
+            "line": 8,
+            "message": "Compiler version ^0.4.10 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @title tag in contract 'TimeLock'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @author tag in contract 'TimeLock'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in contract 'TimeLock'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in variable 'balances'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Missing @notice tag in variable 'lockTime'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @notice tag in function 'deposit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @notice tag in function 'increaseLockTime'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @param tag in function 'increaseLockTime'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Mismatch in @param names for function 'increaseLockTime'. Expected: [_secondsToIncrease], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 32,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Missing @notice tag in function 'withdraw'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/arithmetic/timelock.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

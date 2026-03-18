@@ -1,0 +1,26 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "WhaleGiveaway2",
+            "filename": "dataset/unchecked_low_level_calls/0xf70d589d76eebdd7c12cc5eec99f8f6fa4233b9e.sol",
+            "message": "WhaleGiveaway2: Assertion may not hold: msg.sender == Owner_2",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "WhaleGiveaway2",
+            "filename": "dataset/unchecked_low_level_calls/0xf70d589d76eebdd7c12cc5eec99f8f6fa4233b9e.sol",
+            "message": "WhaleGiveaway2: Assertion may not hold: msg.sender == Owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

@@ -1,0 +1,828 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "error",
+            "line": 9,
+            "message": "Compiler version ^0.4.0 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @title tag in contract 'LuckyDoubler'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @author tag in contract 'LuckyDoubler'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @notice tag in contract 'LuckyDoubler'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 30,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 33,
+            "message": "Missing @notice tag in function 'LuckyDoubler'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 33,
+            "message": "Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)",
+            "name": "func-visibility"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 41,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 42,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 57,
+            "message": "Missing @notice tag in function 'init'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 60,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 67,
+            "message": "Function body contains 54 lines but allowed no more than 50 lines",
+            "name": "function-max-lines"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 67,
+            "message": "Missing @notice tag in function 'join'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 70,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 74,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 81,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 82,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 83,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 88,
+            "message": "GC: For [ users ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 92,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 94,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 100,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 102,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 102,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 104,
+            "message": "GC: For [ users ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 106,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 109,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 111,
+            "message": "GC: For [ unpaidEntries ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 119,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 119,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Missing @notice tag in function 'rand'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Missing @param tag in function 'rand'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Mismatch in @param names for function 'rand'. Expected: [max], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Missing @return tag in function 'rand'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Mismatch in @return names for function 'rand'. Expected: [result], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 38,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Visibility modifier must be first in list of modifiers",
+            "name": "visibility-modifier-order"
+        },
+        {
+            "column": 19,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 127,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 35,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 130,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 137,
+            "message": "Missing @notice tag in function 'changeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 137,
+            "message": "Missing @param tag in function 'changeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 137,
+            "message": "Mismatch in @param names for function 'changeOwner'. Expected: [newOwner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 137,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 141,
+            "message": "Missing @notice tag in function 'changeMultiplier'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 141,
+            "message": "Missing @param tag in function 'changeMultiplier'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 141,
+            "message": "Mismatch in @param names for function 'changeMultiplier'. Expected: [multi], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 141,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 31,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 141,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 41,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 142,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 147,
+            "message": "Missing @notice tag in function 'changeFee'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 147,
+            "message": "Missing @param tag in function 'changeFee'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 147,
+            "message": "Mismatch in @param names for function 'changeFee'. Expected: [newFee], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 147,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 147,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 149,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 155,
+            "message": "Missing @notice tag in function 'multiplierFactor'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 155,
+            "message": "Missing @return tag in function 'multiplierFactor'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 155,
+            "message": "Mismatch in @return names for function 'multiplierFactor'. Expected: [factor, info], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 155,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 51,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 155,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 157,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 16,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "error",
+            "line": 157,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 160,
+            "message": "Missing @notice tag in function 'currentFee'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 160,
+            "message": "Missing @return tag in function 'currentFee'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 160,
+            "message": "Mismatch in @return names for function 'currentFee'. Expected: [feePercentage, info], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 160,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 45,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 160,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 162,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 16,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "error",
+            "line": 162,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 165,
+            "message": "Missing @notice tag in function 'totalEntries'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 165,
+            "message": "Missing @return tag in function 'totalEntries'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 165,
+            "message": "Mismatch in @return names for function 'totalEntries'. Expected: [count, info], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 165,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 47,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 165,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 16,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "error",
+            "line": 167,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 170,
+            "message": "Missing @notice tag in function 'userStats'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 170,
+            "message": "Missing @param tag in function 'userStats'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 170,
+            "message": "Mismatch in @param names for function 'userStats'. Expected: [user], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 170,
+            "message": "Missing @return tag in function 'userStats'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 170,
+            "message": "Mismatch in @return names for function 'userStats'. Expected: [deposits, payouts, info], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 170,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 56,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 170,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 71,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 170,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 176,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 20,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "error",
+            "line": 176,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 180,
+            "message": "Missing @notice tag in function 'entryDetails'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 180,
+            "message": "Missing @param tag in function 'entryDetails'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 180,
+            "message": "Mismatch in @param names for function 'entryDetails'. Expected: [index], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 180,
+            "message": "Missing @return tag in function 'entryDetails'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 180,
+            "message": "Mismatch in @return names for function 'entryDetails'. Expected: [user, payout, paid, info], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 180,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 27,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 180,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 71,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 180,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "warning",
+            "line": 186,
+            "message": "GC: String exceeds 32 bytes",
+            "name": "gas-small-strings"
+        },
+        {
+            "column": 20,
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "level": "error",
+            "line": 186,
+            "message": "Use double quotes for string literals",
+            "name": "quotes"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

@@ -1,0 +1,404 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 8,
+            "message": "Found more than One contract per file. 2 contracts found!",
+            "name": "one-contract-per-file"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "error",
+            "line": 8,
+            "message": "Compiler version ^0.4.22 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @title tag in contract 'FibonacciBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @author tag in contract 'FibonacciBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in contract 'FibonacciBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in variable 'fibonacciLibrary'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in variable 'calculatedFibNumber'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Missing @notice tag in variable 'start'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Missing @notice tag in variable 'withdrawalCounter'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 37,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        },
+        {
+            "column": 37,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Missing @param tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Mismatch in @param names for function '<anonymous>'. Expected: [_fibonacciLibrary], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Missing @notice tag in function 'withdraw'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "GC: For [ withdrawalCounter ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 36,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 38,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 38,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "Missing @title tag in contract 'FibonacciLib'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "Missing @author tag in contract 'FibonacciLib'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "Missing @notice tag in contract 'FibonacciLib'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 45,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 45,
+            "message": "Missing @notice tag in variable 'start'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Missing @notice tag in variable 'calculatedFibNumber'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 49,
+            "message": "Missing @notice tag in function 'setStart'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 49,
+            "message": "Missing @param tag in function 'setStart'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 49,
+            "message": "Mismatch in @param names for function 'setStart'. Expected: [_start], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 23,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 49,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Missing @notice tag in function 'setFibonacci'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Missing @param tag in function 'setFibonacci'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Mismatch in @param names for function 'setFibonacci'. Expected: [n], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 27,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 57,
+            "message": "Missing @notice tag in function 'fibonacci'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 57,
+            "message": "Missing @param tag in function 'fibonacci'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 57,
+            "message": "Mismatch in @param names for function 'fibonacci'. Expected: [n], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 57,
+            "message": "Missing @return tag in function 'fibonacci'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 57,
+            "message": "Mismatch in @return count for function 'fibonacci'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 57,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 50,
+            "filename": "dataset/access_control/FibonacciBalance.sol",
+            "level": "warning",
+            "line": 57,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

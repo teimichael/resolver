@@ -1,0 +1,782 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "PandaBase",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "function": "_createPanda",
+            "message": "PandaBase._createPanda: CEI violation: storage write to `wizzPandaCount` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "PandaBase",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "function": "_createPanda",
+            "message": "PandaBase._createPanda: CEI violation: storage write to `gen0CreatedCount` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "function": "_bidERC20",
+            "message": "SaleClockAuctionERC20._bidERC20: CEI violation: storage write to `balances` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "function": "_bidERC20",
+            "message": "SaleClockAuctionERC20._bidERC20: CEI violation: storage write to `balances` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Ownable",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "Ownable: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAccessControl",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAccessControl: Assertion may not hold: msg.sender == ceoAddress_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAccessControl",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAccessControl: Assertion may not hold: _newCEO_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAccessControl",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAccessControl: Assertion may not hold: msg.sender == ceoAddress_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAccessControl",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAccessControl: Assertion may not hold: _newCFO_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAccessControl",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAccessControl: Assertion may not hold: msg.sender == ceoAddress_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAccessControl",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAccessControl: Assertion may not hold: _newCOO_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAccessControl",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAccessControl: Assertion may not hold: ((msg.sender == cooAddress_0 \u2228 msg.sender == ceoAddress_0) \u2228 msg.sender == cfoAddress_0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAccessControl",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAccessControl: Assertion may not hold: \u00acpaused_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAccessControl",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAccessControl: Assertion may not hold: msg.sender == ceoAddress_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAccessControl",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAccessControl: Assertion may not hold: paused_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBase",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaBase: Assertion may not hold: wizzPandaQuota_0[_tp_0] == 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBase",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaBase: Assertion may not hold: gen0CreatedCount_0 < GEN0_TOTAL_COUNT_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBase",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaBase: Assertion may not hold: secs_0 < cooldowns_0[0]",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaOwnership",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaOwnership: Assertion may not hold: _to_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaOwnership",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaOwnership: Assertion may not hold: _to_0 != this",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaOwnership",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaOwnership: Assertion may not hold: _to_0 != saleAuction",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaOwnership",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaOwnership: Assertion may not hold: _to_0 != siringAuction",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaOwnership",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaOwnership: Assertion may not hold: __call__owns != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaOwnership",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaOwnership: Assertion may not hold: __call__owns != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaOwnership",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaOwnership: Assertion may not hold: _to_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaOwnership",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaOwnership: Assertion may not hold: _to_0 != this",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaOwnership",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaOwnership: Assertion may not hold: __call__approvedFor != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaOwnership",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaOwnership: Assertion may not hold: __call__owns != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaOwnership",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaOwnership: Assertion may not hold: owner_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBreeding",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaBreeding: Assertion may not hold: __ghost_isGeneScience_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBreeding",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaBreeding: Assertion may not hold: __call__owns != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBreeding",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaBreeding: Assertion may not hold: _pandaId_0 > 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBreeding",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaBreeding: Assertion may not hold: _pandaId_0 > 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBreeding",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaBreeding: Assertion may not hold: _matronId_0 > 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBreeding",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaBreeding: Assertion may not hold: _sireId_0 > 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBreeding",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaBreeding: Assertion may not hold: msg.value >= autoBirthFee_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBreeding",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaBreeding: Assertion may not hold: __call__owns != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBreeding",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaBreeding: Assertion may not hold: __call__isSiringPermitted != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBreeding",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaBreeding: Assertion may not hold: __call__isReadyToBreed != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBreeding",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaBreeding: Assertion may not hold: __call__isValidMatingPair != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBreeding",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaBreeding: Assertion may not hold: matron_0.birthTime != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBreeding",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaBreeding: Assertion may not hold: __call__isReadyToGiveBirth != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ClockAuctionBase",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "ClockAuctionBase: Assertion may not hold: _auction_0.duration >= 60",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ClockAuctionBase",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "ClockAuctionBase: Assertion may not hold: __call__isOnAuction != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ClockAuctionBase",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "ClockAuctionBase: Assertion may not hold: _bidAmount_0 >= price_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Pausable",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "Pausable: Assertion may not hold: \u00acpaused_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Pausable",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "Pausable: Assertion may not hold: paused_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "ClockAuction: Assertion may not hold: _cut_0 <= 10000",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "ClockAuction: Assertion may not hold: __ghost_supportsInterface_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "ClockAuction: Assertion may not hold: (msg.sender == owner \u2228 msg.sender == nftAddress_0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "ClockAuction: Assertion may not hold: __call__owns != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "ClockAuction: Assertion may not hold: __call__isOnAuction != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "ClockAuction: Assertion may not hold: msg.sender == seller_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "ClockAuction: Assertion may not hold: __call__isOnAuction != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "ClockAuction: Assertion may not hold: __call__isOnAuction != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "ClockAuction: Assertion may not hold: __call__isOnAuction != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SiringClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SiringClockAuction: Assertion may not hold: msg.sender == nonFungibleContract",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SiringClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SiringClockAuction: Assertion may not hold: msg.sender == nonFungibleContract",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuction: Assertion may not hold: msg.sender == nonFungibleContract",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuction: Assertion may not hold: msg.sender == nonFungibleContract",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuction: Assertion may not hold: msg.sender == nonFungibleContract",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuction: Assertion may not hold: RarePanda_0.length >= RarePandaIndex_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuction: Assertion may not hold: CommonPanda_0.length >= CommonPandaIndex_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuctionERC20: Assertion may not hold: msg.sender == nonFungibleContract",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuctionERC20: Assertion may not hold: _erc20address_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuctionERC20: Assertion may not hold: msg.sender == nonFungibleContract",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuctionERC20: Assertion may not hold: erc20ContractsSwitcher_0[_erc20Address_0] > 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuctionERC20: Assertion may not hold: _auction_0.duration >= 60",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuctionERC20: Assertion may not hold: _erc20address_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuctionERC20: Assertion may not hold: __call__isOnAuction != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuctionERC20: Assertion may not hold: msg.sender == seller_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuctionERC20: Assertion may not hold: balances_0[_erc20Address_0] > 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuctionERC20: Assertion may not hold: msg.sender == nonFungibleContract",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuctionERC20: Assertion may not hold: __call__isOnAuction != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuctionERC20: Assertion may not hold: (_erc20Address_0 != 0 \u2227 _erc20Address_0 == tokenIdToErc20Address_0[_tokenId_0])",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuctionERC20: Assertion may not hold: _bidAmount_0 >= price_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuctionERC20: Assertion may not hold: __call_transferFrom_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "SaleClockAuctionERC20: Assertion may not hold: __call_transferFrom_1 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAuction: Assertion may not hold: __ghost_isSaleClockAuction_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAuction: Assertion may not hold: __ghost_isSaleClockAuctionERC20_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAuction: Assertion may not hold: __ghost_isSiringClockAuction_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAuction: Assertion may not hold: __call__owns != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAuction: Assertion may not hold: \u00ac__call_isPregnant != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAuction: Assertion may not hold: __call__owns != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAuction: Assertion may not hold: \u00ac__call_isPregnant != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAuction: Assertion may not hold: __call__owns != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAuction: Assertion may not hold: __call_isReadyToBreed != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAuction: Assertion may not hold: __call__owns != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAuction: Assertion may not hold: __call_isReadyToBreed != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAuction: Assertion may not hold: __call__canBreedWithViaAuction != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAuction: Assertion may not hold: msg.value >= (currentPrice_0 + autoBirthFee)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaAuction: Assertion may not hold: saleAuctionERC20 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaMinting",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaMinting: Assertion may not hold: msg.value >= OPEN_PACKAGE_PRICE_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaMinting",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaMinting: Assertion may not hold: __call__owns != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaCore",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaCore: Assertion may not hold: pandas.length == 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaCore",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaCore: Assertion may not hold: (msg.sender == saleAuction \u2228 msg.sender == siringAuction)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaCore",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaCore: Assertion may not hold: saleAuction != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaCore",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaCore: Assertion may not hold: siringAuction != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaCore",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaCore: Assertion may not hold: geneScience != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaCore",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "message": "PandaCore: Assertion may not hold: newContractAddress_0 == 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBase",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "function": "_createPanda",
+            "message": "PandaBase._createPanda: Potential arithmetic overflow/underflow in storage write `wizzPandaCount` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBase",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "function": "_createPanda",
+            "message": "PandaBase._createPanda: Potential arithmetic overflow/underflow in storage write `gen0CreatedCount` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBreeding",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "function": "_breedWith",
+            "message": "PandaBreeding._breedWith: Potential arithmetic overflow/underflow in storage write `pregnantPandas` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PandaBreeding",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "function": "giveBirth",
+            "message": "PandaBreeding.giveBirth: Potential arithmetic overflow/underflow in storage write `pregnantPandas` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "function": "bid",
+            "message": "SaleClockAuction.bid: Potential arithmetic overflow/underflow in storage write `gen0SaleCount` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "function": "surprisePanda",
+            "message": "SaleClockAuction.surprisePanda: Potential arithmetic overflow/underflow in storage write `RarePandaIndex` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuction",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "function": "surprisePanda",
+            "message": "SaleClockAuction.surprisePanda: Potential arithmetic overflow/underflow in storage write `CommonPandaIndex` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SaleClockAuctionERC20",
+            "filename": "dataset/unchecked_low_level_calls/0x663e4229142a27f00bafb5d087e1e730648314c3.sol",
+            "function": "_bidERC20",
+            "message": "SaleClockAuctionERC20._bidERC20: Potential arithmetic overflow/underflow in storage write `balances` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

@@ -1,0 +1,103 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "SafeMath",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "message": "SafeMath: Assertion may not hold: b_0 <= a_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "BasicToken",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "message": "BasicToken: Assertion may not hold: _to_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "BasicToken",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "message": "BasicToken: Assertion may not hold: (_value_0 > 0 \u2227 _value_0 <= balances_0[msg.sender])",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "StandardToken",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "message": "StandardToken: Assertion may not hold: _to_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "StandardToken",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "message": "StandardToken: Assertion may not hold: (_value_0 > 0 \u2227 _value_0 <= balances[_from_0])",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "StandardToken",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "message": "StandardToken: Assertion may not hold: _value_0 <= allowed_0[_from_0][msg.sender]",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Ownable",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "message": "Ownable: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Ownable",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "message": "Ownable: Assertion may not hold: newOwner_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Pausable",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "message": "Pausable: Assertion may not hold: \u00acpaused_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Pausable",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "message": "Pausable: Assertion may not hold: paused_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PausableToken",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "message": "PausableToken: Assertion may not hold: (cnt_0 > 0 \u2227 cnt_0 <= 20)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PausableToken",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "message": "PausableToken: Assertion may not hold: (_value_0 > 0 \u2227 balances[msg.sender] >= amount_0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "BecToken",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "message": "BecToken: Assertion may not hold: true == false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

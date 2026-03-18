@@ -1,0 +1,57 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "9",
+            "column_end": "36",
+            "filename": "dataset/time_manipulation/lottopollo.sol",
+            "line": "17",
+            "line_end": "17",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "7",
+            "column_end": "35",
+            "filename": "dataset/time_manipulation/lottopollo.sol",
+            "line": "14",
+            "line_end": "14",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "14",
+            "column_end": "29",
+            "filename": "dataset/time_manipulation/lottopollo.sol",
+            "line": "27",
+            "line_end": "27",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "21",
+            "column_end": "24",
+            "filename": "dataset/time_manipulation/lottopollo.sol",
+            "line": "13",
+            "line_end": "13",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "14",
+            "column_end": "29",
+            "filename": "dataset/time_manipulation/lottopollo.sol",
+            "line": "27",
+            "line_end": "27",
+            "name": "A deterministic or predictable value may be used as bad random number."
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.send",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

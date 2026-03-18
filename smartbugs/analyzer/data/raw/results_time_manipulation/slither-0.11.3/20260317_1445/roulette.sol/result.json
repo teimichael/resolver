@@ -1,0 +1,71 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "contract": "Roulette",
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "function": "fallback",
+            "impact": "High",
+            "line": 15,
+            "line_end": 24,
+            "message": "Roulette.fallback() (../sb/roulette.sol#15-24) sends eth to arbitrary user\n\tDangerous calls:\n\t- msg.sender.transfer(this.balance) (../sb/roulette.sol#22)\n",
+            "name": "arbitrary-send-eth"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "Roulette",
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "function": "fallback",
+            "impact": "High",
+            "line": 15,
+            "line_end": 24,
+            "message": "Roulette.fallback() (../sb/roulette.sol#15-24) uses a weak PRNG: \"now % 15 == 0 (../sb/roulette.sol#21)\" \n",
+            "name": "weak-prng"
+        },
+        {
+            "confidence": "High",
+            "contract": "Roulette",
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "function": "fallback",
+            "impact": "Medium",
+            "line": 15,
+            "line_end": 24,
+            "message": "Roulette.fallback() (../sb/roulette.sol#15-24) uses a dangerous strict equality:\n\t- now % 15 == 0 (../sb/roulette.sol#21)\n",
+            "name": "incorrect-equality"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "Roulette",
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "function": "fallback",
+            "impact": "Low",
+            "line": 15,
+            "line_end": 24,
+            "message": "Roulette.fallback() (../sb/roulette.sol#15-24) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- require(bool)(now != pastBlockTime) (../sb/roulette.sol#18)\n\t- now % 15 == 0 (../sb/roulette.sol#21)\n",
+            "name": "timestamp"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.25 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x.\nIt is used by:\n\t- ^0.4.25 (../sb/roulette.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

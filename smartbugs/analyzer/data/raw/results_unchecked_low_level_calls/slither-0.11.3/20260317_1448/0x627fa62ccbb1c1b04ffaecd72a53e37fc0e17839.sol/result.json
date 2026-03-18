@@ -1,0 +1,222 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "contract": "TokenBank",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "function": "WithdrawToHolder",
+            "impact": "High",
+            "line": 87,
+            "line_end": 99,
+            "message": "Reentrancy in TokenBank.WithdrawToHolder(address,uint256) (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#87-99):\n\tExternal calls:\n\t- _addr.call.value(_wei)() (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#94)\n\tState variables written after the call(s):\n\t- Holders[_addr] -= _wei (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#96)\n\tTokenBank.Holders (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#51) can be used in cross function reentrancies:\n\t- TokenBank.Deposit() (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#67-74)\n\t- TokenBank.Holders (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#51)\n\t- TokenBank.WitdrawTokenToHolder(address,address,uint256) (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#76-85)\n\t- TokenBank.WithdrawToHolder(address,uint256) (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#87-99)\n",
+            "name": "reentrancy-eth"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "impact": "High",
+            "line": 38,
+            "message": "Token.owner (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#38) shadows:\n\t- Ownable.owner (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#12)\n",
+            "name": "shadowing-state"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "Token",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "function": "WithdrawToken",
+            "impact": "Medium",
+            "line": 39,
+            "line_end": 45,
+            "message": "Token.WithdrawToken(address,uint256,address) (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#39-45) ignores return value by token.call(bytes4(sha3()(transfer(address,uint256))),to,amount) (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#44)\n",
+            "name": "unchecked-lowlevel"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "impact": "Low",
+            "line": 39,
+            "message": "Token.WithdrawToken(address,uint256,address).token (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#39) lacks a zero-check on :\n\t\t- token.call(bytes4(sha3()(transfer(address,uint256))),to,amount) (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#44)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "impact": "Low",
+            "line": 39,
+            "message": "Token.WithdrawToken(address,uint256,address).to (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#39) lacks a zero-check on :\n\t\t- token.call(bytes4(sha3()(transfer(address,uint256))),to,amount) (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#44)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "impact": "Low",
+            "line": 14,
+            "message": "Ownable.changeOwner(address).addr (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#14) lacks a zero-check on :\n\t\t- newOwner = addr (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#18)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "High",
+            "contract": "Ownable",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "function": "onlyOwner",
+            "impact": "Low",
+            "line": 30,
+            "line_end": 33,
+            "message": "Modifier Ownable.onlyOwner() (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#30-33) does not always execute _; or revert\n",
+            "name": "incorrect-modifier"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "impact": "Informational",
+            "line": 44,
+            "message": "Deprecated standard detected token.call(bytes4(sha3()(transfer(address,uint256))),to,amount) (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#44):\n\t- Usage of \"sha3()\" should be replaced with \"keccak256()\"\n",
+            "name": "deprecated-standards"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData\n\t- NestedArrayFunctionCallDecoder.\nIt is used by:\n\t- ^0.4.19 (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "contract": "Token",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "function": "WithdrawToken",
+            "impact": "Informational",
+            "line": 39,
+            "line_end": 45,
+            "message": "Low level call in Token.WithdrawToken(address,uint256,address) (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#39-45):\n\t- token.call(bytes4(sha3()(transfer(address,uint256))),to,amount) (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#44)\n",
+            "name": "low-level-calls"
+        },
+        {
+            "confidence": "High",
+            "contract": "TokenBank",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "function": "WithdrawToHolder",
+            "impact": "Informational",
+            "line": 87,
+            "line_end": 99,
+            "message": "Low level call in TokenBank.WithdrawToHolder(address,uint256) (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#87-99):\n\t- _addr.call.value(_wei)() (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#94)\n",
+            "name": "low-level-calls"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "impact": "Informational",
+            "line": 87,
+            "message": "Parameter TokenBank.WithdrawToHolder(address,uint256)._wei (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#87) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "impact": "Informational",
+            "line": 87,
+            "message": "Parameter TokenBank.WithdrawToHolder(address,uint256)._addr (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#87) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "impact": "Informational",
+            "line": 51,
+            "message": "Variable TokenBank.Holders (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#51) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "TokenBank",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "function": "WitdrawTokenToHolder",
+            "impact": "Informational",
+            "line": 76,
+            "line_end": 85,
+            "message": "Function TokenBank.WitdrawTokenToHolder(address,address,uint256) (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#76-85) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "TokenBank",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "function": "Deposit",
+            "impact": "Informational",
+            "line": 67,
+            "line_end": 74,
+            "message": "Function TokenBank.Deposit() (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#67-74) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "impact": "Informational",
+            "line": 76,
+            "message": "Parameter TokenBank.WitdrawTokenToHolder(address,address,uint256)._to (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#76) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "impact": "Informational",
+            "line": 76,
+            "message": "Parameter TokenBank.WitdrawTokenToHolder(address,address,uint256)._token (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#76) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "TokenBank",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "function": "WithdrawToHolder",
+            "impact": "Informational",
+            "line": 87,
+            "line_end": 99,
+            "message": "Function TokenBank.WithdrawToHolder(address,uint256) (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#87-99) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "Token",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "function": "WithdrawToken",
+            "impact": "Informational",
+            "line": 39,
+            "line_end": 45,
+            "message": "Function Token.WithdrawToken(address,uint256,address) (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#39-45) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "impact": "Informational",
+            "line": 50,
+            "message": "Variable TokenBank.MinDeposit (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#50) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "impact": "Informational",
+            "line": 76,
+            "message": "Parameter TokenBank.WitdrawTokenToHolder(address,address,uint256)._amount (../sb/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol#76) is not in mixedCase\n",
+            "name": "naming-convention"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "10",
+            "column_end": "35",
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "line": "170",
+            "line_end": "170",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "11",
+            "column_end": "36",
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "line": "236",
+            "line_end": "236",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "12",
+            "column_end": "41",
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "line": "223",
+            "line_end": "223",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "11",
+            "column_end": "40",
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "line": "240",
+            "line_end": "240",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "11",
+            "column_end": "46",
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "line": "183",
+            "line_end": "183",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "11",
+            "column_end": "40",
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "line": "186",
+            "line_end": "186",
+            "name": "Reentrancy Vulnerability"
+        }
+    ],
+    "infos": [
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.blockhash",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.deal",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.isAce",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.isTen",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.push",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.valueOf",
+        "Could not find the scope address needed to resolve the call address.send",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

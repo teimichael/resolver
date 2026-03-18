@@ -1,0 +1,158 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: CEI violation: storage write to `balance` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: CEI violation: storage write to `balance` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: CEI violation: storage write to `balance` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: CEI violation: storage write to `entries` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: CEI violation: storage write to `entries` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: CEI violation: storage write to `entries` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: CEI violation: storage write to `entries` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: CEI violation: storage write to `balance` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: CEI violation: storage write to `balance` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: CEI violation: storage write to `balance` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: CEI violation: storage write to `balance` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: CEI violation: storage write to `unpaidEntries` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: CEI violation: storage write to `unpaidEntries` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: CEI violation: storage write to `unpaidEntries` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: CEI violation: storage write to `unpaidEntries` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: Potential arithmetic overflow/underflow in storage write `balance` (operators: *, +, -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: Potential arithmetic overflow/underflow in storage write `balance` (operators: *, +, -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LuckyDoubler",
+            "filename": "dataset/bad_randomness/lucky_doubler.sol",
+            "function": "join",
+            "message": "LuckyDoubler.join: Potential arithmetic overflow/underflow in storage write `unpaidEntries` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Delta",
+            "filename": "dataset/unchecked_low_level_calls/0x9d06cbafa865037a01d322d3f4222fa3e04e5488.sol",
+            "message": "Delta: Assertion may not hold: active_0 > 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Delta",
+            "filename": "dataset/unchecked_low_level_calls/0x9d06cbafa865037a01d322d3f4222fa3e04e5488.sol",
+            "message": "Delta: Assertion may not hold: msg.value >= token_price_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Delta",
+            "filename": "dataset/unchecked_low_level_calls/0x9d06cbafa865037a01d322d3f4222fa3e04e5488.sol",
+            "message": "Delta: Assertion may not hold: tokens_buy_0 > 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

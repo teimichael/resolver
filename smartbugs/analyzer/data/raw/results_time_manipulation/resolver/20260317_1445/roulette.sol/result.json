@@ -1,0 +1,26 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Roulette",
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "message": "Roulette: Assertion may not hold: msg.value == 10000000000000000000",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Roulette",
+            "filename": "dataset/time_manipulation/roulette.sol",
+            "message": "Roulette: Assertion may not hold: now != pastBlockTime_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

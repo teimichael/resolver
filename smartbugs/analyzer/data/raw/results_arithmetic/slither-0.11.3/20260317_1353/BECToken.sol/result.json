@@ -1,0 +1,233 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.16 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ExpExponentCleanup\n\t- NestedArrayFunctionCallDecoder\n\t- ZeroFunctionSelector.\nIt is used by:\n\t- ^0.4.16 (../sb/BECToken.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 261,
+            "message": "Parameter PausableToken.batchTransfer(address[],uint256)._receivers (../sb/BECToken.sol#261) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 253,
+            "message": "Parameter PausableToken.transferFrom(address,address,uint256)._from (../sb/BECToken.sol#253) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 150,
+            "message": "Parameter StandardToken.allowance(address,address)._spender (../sb/BECToken.sol#150) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 138,
+            "message": "Parameter StandardToken.approve(address,uint256)._value (../sb/BECToken.sol#138) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 253,
+            "message": "Parameter PausableToken.transferFrom(address,address,uint256)._to (../sb/BECToken.sol#253) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 65,
+            "message": "Parameter BasicToken.transfer(address,uint256)._value (../sb/BECToken.sol#65) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 150,
+            "message": "Parameter StandardToken.allowance(address,address)._owner (../sb/BECToken.sol#150) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 261,
+            "message": "Parameter PausableToken.batchTransfer(address[],uint256)._value (../sb/BECToken.sol#261) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 116,
+            "message": "Parameter StandardToken.transferFrom(address,address,uint256)._from (../sb/BECToken.sol#116) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 257,
+            "message": "Parameter PausableToken.approve(address,uint256)._spender (../sb/BECToken.sol#257) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 116,
+            "message": "Parameter StandardToken.transferFrom(address,address,uint256)._to (../sb/BECToken.sol#116) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 138,
+            "message": "Parameter StandardToken.approve(address,uint256)._spender (../sb/BECToken.sol#138) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 65,
+            "message": "Parameter BasicToken.transfer(address,uint256)._to (../sb/BECToken.sol#65) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 81,
+            "message": "Parameter BasicToken.balanceOf(address)._owner (../sb/BECToken.sol#81) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 249,
+            "message": "Parameter PausableToken.transfer(address,uint256)._value (../sb/BECToken.sol#249) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 249,
+            "message": "Parameter PausableToken.transfer(address,uint256)._to (../sb/BECToken.sol#249) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 257,
+            "message": "Parameter PausableToken.approve(address,uint256)._value (../sb/BECToken.sol#257) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 253,
+            "message": "Parameter PausableToken.transferFrom(address,address,uint256)._value (../sb/BECToken.sol#253) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Informational",
+            "line": 116,
+            "message": "Parameter StandardToken.transferFrom(address,address,uint256)._value (../sb/BECToken.sol#116) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "BecToken",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "function": "BecToken",
+            "impact": "Informational",
+            "line": 297,
+            "line_end": 300,
+            "message": "BecToken.BecToken() (../sb/BECToken.sol#297-300) uses literals with too many digits:\n\t- totalSupply = 7000000000 * (10 ** (uint256(decimals))) (../sb/BECToken.sol#298)\n",
+            "name": "too-many-digits"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Optimization",
+            "line": 292,
+            "message": "BecToken.decimals (../sb/BECToken.sol#292) should be constant \n",
+            "name": "constable-states"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Optimization",
+            "line": 291,
+            "message": "BecToken.version (../sb/BECToken.sol#291) should be constant \n",
+            "name": "constable-states"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Optimization",
+            "line": 289,
+            "message": "BecToken.name (../sb/BECToken.sol#289) should be constant \n",
+            "name": "constable-states"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "impact": "Optimization",
+            "line": 290,
+            "message": "BecToken.symbol (../sb/BECToken.sol#290) should be constant \n",
+            "name": "constable-states"
+        },
+        {
+            "confidence": "High",
+            "contract": "PausableToken",
+            "filename": "dataset/arithmetic/BECToken.sol",
+            "function": "batchTransfer",
+            "impact": "Optimization",
+            "line": 261,
+            "line_end": 274,
+            "message": "batchTransfer(address[],uint256) should be declared external:\n\t- PausableToken.batchTransfer(address[],uint256) (../sb/BECToken.sol#261-274)\n",
+            "name": "external-function"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

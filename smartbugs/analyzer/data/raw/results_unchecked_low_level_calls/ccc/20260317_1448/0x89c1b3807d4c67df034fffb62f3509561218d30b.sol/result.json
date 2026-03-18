@@ -1,0 +1,84 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "13",
+            "column_end": "34",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "line": "175",
+            "line_end": "175",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "13",
+            "column_end": "57",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "line": "180",
+            "line_end": "180",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "13",
+            "column_end": "68",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "line": "180",
+            "line_end": "180",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "9",
+            "column_end": "63",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "line": "192",
+            "line_end": "192",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "13",
+            "column_end": "47",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "line": "162",
+            "line_end": "162",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "18",
+            "column_end": "50",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "line": "118",
+            "line_end": "118",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "18",
+            "column_end": "50",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "line": "107",
+            "line_end": "107",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "18",
+            "column_end": "63",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "line": "211",
+            "line_end": "211",
+            "name": "Reentrancy Vulnerability"
+        }
+    ],
+    "infos": [
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.gas",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.value",
+        "Could not find the scope address needed to resolve the call address.send",
+        "Could not find the scope address needed to resolve the call address.value",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

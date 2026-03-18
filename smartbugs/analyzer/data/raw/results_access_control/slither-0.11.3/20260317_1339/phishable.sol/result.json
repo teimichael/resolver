@@ -1,0 +1,73 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "contract": "Phishable",
+            "filename": "dataset/access_control/phishable.sol",
+            "function": "withdrawAll",
+            "impact": "High",
+            "line": 18,
+            "line_end": 22,
+            "message": "Phishable.withdrawAll(address) (../sb/phishable.sol#18-22) sends eth to arbitrary user\n\tDangerous calls:\n\t- _recipient.transfer(this.balance) (../sb/phishable.sol#21)\n",
+            "name": "arbitrary-send-eth"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "Phishable",
+            "filename": "dataset/access_control/phishable.sol",
+            "function": "withdrawAll",
+            "impact": "Medium",
+            "line": 18,
+            "line_end": 22,
+            "message": "Phishable.withdrawAll(address) (../sb/phishable.sol#18-22) uses tx.origin for authorization: require(bool)(tx.origin == owner) (../sb/phishable.sol#20)\n",
+            "name": "tx-origin"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/access_control/phishable.sol",
+            "impact": "Low",
+            "line": 18,
+            "message": "Phishable.withdrawAll(address)._recipient (../sb/phishable.sol#18) lacks a zero-check on :\n\t\t- _recipient.transfer(this.balance) (../sb/phishable.sol#21)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/access_control/phishable.sol",
+            "impact": "Low",
+            "line": 12,
+            "message": "Phishable.constructor(address)._owner (../sb/phishable.sol#12) lacks a zero-check on :\n\t\t- owner = _owner (../sb/phishable.sol#13)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/access_control/phishable.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/access_control/phishable.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.22 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData\n\t- OneOfTwoConstructorsSkipped.\nIt is used by:\n\t- ^0.4.22 (../sb/phishable.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/access_control/phishable.sol",
+            "impact": "Informational",
+            "line": 18,
+            "message": "Parameter Phishable.withdrawAll(address)._recipient (../sb/phishable.sol#18) is not in mixedCase\n",
+            "name": "naming-convention"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

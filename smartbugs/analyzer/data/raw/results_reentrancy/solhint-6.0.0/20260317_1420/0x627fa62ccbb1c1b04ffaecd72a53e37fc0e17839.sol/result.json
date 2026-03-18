@@ -1,0 +1,396 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 7,
+            "message": "Found more than One contract per file. 3 contracts found!",
+            "name": "one-contract-per-file"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.19 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'Ownable'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'Ownable'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'Ownable'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in function 'changeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @param tag in function 'changeOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Mismatch in @param names for function 'changeOwner'. Expected: [addr], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Missing @notice tag in function 'confirmOwner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 36,
+            "message": "Missing @title tag in contract 'Token'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 36,
+            "message": "Missing @author tag in contract 'Token'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 36,
+            "message": "Missing @notice tag in contract 'Token'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 38,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Missing @notice tag in function 'WithdrawToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Missing @param tag in function 'WithdrawToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Mismatch in @param names for function 'WithdrawToken'. Expected: [token, amount, to], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Function name must be in mixedCase",
+            "name": "func-name-mixedcase"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 27,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Missing @title tag in contract 'TokenBank'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Missing @author tag in contract 'TokenBank'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 47,
+            "message": "Missing @notice tag in contract 'TokenBank'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 49,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 49,
+            "message": "Missing @notice tag in variable 'MinDeposit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 49,
+            "message": "Variable name must be in mixedCase MinDeposit",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 50,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 50,
+            "message": "Missing @notice tag in variable 'Holders'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 50,
+            "message": "Variable name must be in mixedCase Holders",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Missing @notice tag in function 'initTokenBank'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 60,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 60,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Missing @notice tag in function 'Deposit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Function name must be in mixedCase",
+            "name": "func-name-mixedcase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 75,
+            "message": "Missing @notice tag in function 'WitdrawTokenToHolder'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 75,
+            "message": "Missing @param tag in function 'WitdrawTokenToHolder'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 75,
+            "message": "Mismatch in @param names for function 'WitdrawTokenToHolder'. Expected: [_to, _token, _amount], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 75,
+            "message": "Function name must be in mixedCase",
+            "name": "func-name-mixedcase"
+        },
+        {
+            "column": 62,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 75,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 86,
+            "message": "Missing @notice tag in function 'WithdrawToHolder'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 86,
+            "message": "Missing @param tag in function 'WithdrawToHolder'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 86,
+            "message": "Mismatch in @param names for function 'WithdrawToHolder'. Expected: [_addr, _wei], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 86,
+            "message": "Function name must be in mixedCase",
+            "name": "func-name-mixedcase"
+        },
+        {
+            "column": 46,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 86,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 16,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 94,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 16,
+            "filename": "dataset/reentrancy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol",
+            "level": "warning",
+            "line": 94,
+            "message": "Avoid to use \".call.value()()\"",
+            "name": "avoid-call-value"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

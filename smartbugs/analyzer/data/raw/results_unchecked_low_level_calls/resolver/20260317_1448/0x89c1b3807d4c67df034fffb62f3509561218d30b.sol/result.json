@@ -1,0 +1,214 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "request",
+            "message": "TownCrier.request: CEI violation: storage write to `externalCallFlag` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "request",
+            "message": "TownCrier.request: CEI violation: storage write to `externalCallFlag` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "request",
+            "message": "TownCrier.request: CEI violation: storage write to `externalCallFlag` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "request",
+            "message": "TownCrier.request: CEI violation: storage write to `externalCallFlag` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "request",
+            "message": "TownCrier.request: CEI violation: storage write to `requestCnt` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "request",
+            "message": "TownCrier.request: CEI violation: storage write to `unrespondedCnt` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "deliver",
+            "message": "TownCrier.deliver: CEI violation: storage write to `unrespondedCnt` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "deliver",
+            "message": "TownCrier.deliver: CEI violation: storage write to `unrespondedCnt` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "deliver",
+            "message": "TownCrier.deliver: CEI violation: storage write to `externalCallFlag` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "deliver",
+            "message": "TownCrier.deliver: CEI violation: storage write to `externalCallFlag` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "deliver",
+            "message": "TownCrier.deliver: CEI violation: storage write to `externalCallFlag` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "deliver",
+            "message": "TownCrier.deliver: CEI violation: storage write to `externalCallFlag` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "deliver",
+            "message": "TownCrier.deliver: CEI violation: storage write to `externalCallFlag` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "deliver",
+            "message": "TownCrier.deliver: CEI violation: storage write to `externalCallFlag` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "deliver",
+            "message": "TownCrier.deliver: CEI violation: storage write to `externalCallFlag` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "deliver",
+            "message": "TownCrier.deliver: CEI violation: storage write to `externalCallFlag` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "deliver",
+            "message": "TownCrier.deliver: CEI violation: storage write to `externalCallFlag` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "deliver",
+            "message": "TownCrier.deliver: CEI violation: storage write to `externalCallFlag` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "cancel",
+            "message": "TownCrier.cancel: CEI violation: storage write to `externalCallFlag` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "reset",
+            "message": "TownCrier.reset: Potential arithmetic overflow/underflow in storage write `MIN_FEE` (operators: *)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "reset",
+            "message": "TownCrier.reset: Potential arithmetic overflow/underflow in storage write `CANCELLATION_FEE` (operators: *)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "request",
+            "message": "TownCrier.request: Potential arithmetic overflow/underflow in storage write `requestCnt` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "request",
+            "message": "TownCrier.request: Potential arithmetic overflow/underflow in storage write `unrespondedCnt` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "deliver",
+            "message": "TownCrier.deliver: Potential arithmetic overflow/underflow in storage write `unrespondedCnt` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "TownCrier",
+            "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+            "function": "deliver",
+            "message": "TownCrier.deliver: Potential arithmetic overflow/underflow in storage write `unrespondedCnt` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

@@ -1,0 +1,217 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "sendTokenAw",
+            "message": "daoPOLSKAtokens.sendTokenAw: CEI violation: storage write to `numTransfers` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "SafeMath",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "message": "SafeMath: Assertion may not hold: b_0 > 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "SafeMath",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "message": "SafeMath: Assertion may not hold: b_0 <= a_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "message": "daoPOLSKAtokens: Assertion may not hold: balances_0[msg.sender] >= _value_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "message": "daoPOLSKAtokens: Assertion may not hold: balances_0[_from_0] >= _value_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "message": "daoPOLSKAtokens: Assertion may not hold: _value_0 <= allowed_0[_from_0][msg.sender]",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "setSupply",
+            "message": "daoPOLSKAtokens.setSupply: Potential arithmetic overflow/underflow in storage write `supplylimit` (operators: **)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "setotherchainstotalsupply",
+            "message": "daoPOLSKAtokens.setotherchainstotalsupply: Potential arithmetic overflow/underflow in storage write `otherchainstotalsupply` (operators: **)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "burn",
+            "message": "daoPOLSKAtokens.burn: Potential arithmetic overflow/underflow in storage write `totalSupply` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "burnFrom",
+            "message": "daoPOLSKAtokens.burnFrom: Potential arithmetic overflow/underflow in storage write `totalSupply` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "transfer",
+            "message": "daoPOLSKAtokens.transfer: Potential arithmetic overflow/underflow in storage write `balances` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "transfer",
+            "message": "daoPOLSKAtokens.transfer: Potential arithmetic overflow/underflow in storage write `balances` (operators: +, -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "transferFrom",
+            "message": "daoPOLSKAtokens.transferFrom: Potential arithmetic overflow/underflow in storage write `balances` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "transferFrom",
+            "message": "daoPOLSKAtokens.transferFrom: Potential arithmetic overflow/underflow in storage write `balances` (operators: +, -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "fallback",
+            "message": "daoPOLSKAtokens.fallback: Potential arithmetic overflow/underflow in storage write `balances` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "sendTokenAw",
+            "message": "daoPOLSKAtokens.sendTokenAw: Potential arithmetic overflow/underflow in storage write `numTransfers` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "createDaoPOLSKAtokens",
+            "message": "daoPOLSKAtokens.createDaoPOLSKAtokens: Potential arithmetic overflow/underflow in storage write `totalSupply` (operators: *, +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "createDaoPOLSKAtokens",
+            "message": "daoPOLSKAtokens.createDaoPOLSKAtokens: Potential arithmetic overflow/underflow in storage write `balances` (operators: *, +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "createDaoPOLSKAtokens",
+            "message": "daoPOLSKAtokens.createDaoPOLSKAtokens: Potential arithmetic overflow/underflow in storage write `balancesRAW` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "createDaoPOLSKAtokens",
+            "message": "daoPOLSKAtokens.createDaoPOLSKAtokens: Potential arithmetic overflow/underflow in storage write `totalSupply` (operators: *, +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "createDaoPOLSKAtokens",
+            "message": "daoPOLSKAtokens.createDaoPOLSKAtokens: Potential arithmetic overflow/underflow in storage write `balances` (operators: *, +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "setBonusCreationRate",
+            "message": "daoPOLSKAtokens.setBonusCreationRate: Potential arithmetic overflow/underflow in storage write `CreationRate` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "migrate",
+            "message": "daoPOLSKAtokens.migrate: Potential arithmetic overflow/underflow in storage write `balances` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "migrate",
+            "message": "daoPOLSKAtokens.migrate: Potential arithmetic overflow/underflow in storage write `totalSupply` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "migrate",
+            "message": "daoPOLSKAtokens.migrate: Potential arithmetic overflow/underflow in storage write `totalMigrated` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "daoPOLSKAtokens",
+            "filename": "dataset/unchecked_low_level_calls/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol",
+            "function": "refundTRA",
+            "message": "daoPOLSKAtokens.refundTRA: Potential arithmetic overflow/underflow in storage write `totalSupply` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

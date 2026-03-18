@@ -1,0 +1,49 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Wallet",
+            "filename": "dataset/access_control/wallet_04_confused_sign.sol",
+            "message": "Wallet: Assertion may not hold: (balances_0[msg.sender] + msg.value) > balances_0[msg.sender]",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Wallet",
+            "filename": "dataset/access_control/wallet_04_confused_sign.sol",
+            "message": "Wallet: Assertion may not hold: amount_0 >= balances_0[msg.sender]",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Wallet",
+            "filename": "dataset/access_control/wallet_04_confused_sign.sol",
+            "message": "Wallet: Assertion may not hold: creator_0 == msg.sender",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Wallet",
+            "filename": "dataset/access_control/wallet_04_confused_sign.sol",
+            "function": "deposit",
+            "message": "Wallet.deposit: Potential arithmetic overflow/underflow in storage write `balances` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Wallet",
+            "filename": "dataset/access_control/wallet_04_confused_sign.sol",
+            "function": "withdraw",
+            "message": "Wallet.withdraw: Potential arithmetic overflow/underflow in storage write `balances` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

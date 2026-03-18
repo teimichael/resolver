@@ -1,0 +1,95 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "contract": "MultiplicatorX4",
+            "filename": "dataset/unchecked_low_level_calls/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol",
+            "function": "Command",
+            "impact": "Medium",
+            "line": 23,
+            "line_end": 30,
+            "message": "MultiplicatorX4.Command(address,bytes) (../sb/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol#23-30) ignores return value by adr.call.value(msg.value)(data) (../sb/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol#29)\n",
+            "name": "unchecked-lowlevel"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol",
+            "impact": "Low",
+            "line": 32,
+            "message": "MultiplicatorX4.multiplicate(address).adr (../sb/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol#32) lacks a zero-check on :\n\t\t- adr.transfer(this.balance + msg.value) (../sb/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol#38)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol",
+            "impact": "Low",
+            "line": 23,
+            "message": "MultiplicatorX4.Command(address,bytes).adr (../sb/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol#23) lacks a zero-check on :\n\t\t- adr.call.value(msg.value)(data) (../sb/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol#29)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.18 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData\n\t- NestedArrayFunctionCallDecoder.\nIt is used by:\n\t- ^0.4.18 (../sb/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "contract": "MultiplicatorX4",
+            "filename": "dataset/unchecked_low_level_calls/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol",
+            "function": "Command",
+            "impact": "Informational",
+            "line": 23,
+            "line_end": 30,
+            "message": "Low level call in MultiplicatorX4.Command(address,bytes) (../sb/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol#23-30):\n\t- adr.call.value(msg.value)(data) (../sb/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol#29)\n",
+            "name": "low-level-calls"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol",
+            "impact": "Informational",
+            "line": 11,
+            "message": "Variable MultiplicatorX4.Owner (../sb/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol#11) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "MultiplicatorX4",
+            "filename": "dataset/unchecked_low_level_calls/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol",
+            "function": "Command",
+            "impact": "Informational",
+            "line": 23,
+            "line_end": 30,
+            "message": "Function MultiplicatorX4.Command(address,bytes) (../sb/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol#23-30) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "MultiplicatorX4",
+            "filename": "dataset/unchecked_low_level_calls/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol",
+            "function": "Command",
+            "impact": "Optimization",
+            "line": 23,
+            "line_end": 30,
+            "message": "Command(address,bytes) should be declared external:\n\t- MultiplicatorX4.Command(address,bytes) (../sb/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol#23-30)\n",
+            "name": "external-function"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

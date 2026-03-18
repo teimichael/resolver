@@ -1,0 +1,92 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/overflow_simple_add.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version 0.4.25 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/overflow_simple_add.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'Overflow_Add'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/overflow_simple_add.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'Overflow_Add'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/overflow_simple_add.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'Overflow_Add'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/arithmetic/overflow_simple_add.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Contract, Structs and Enums should be in CapWords",
+            "name": "contract-name-capwords"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_simple_add.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_simple_add.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in variable 'balance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_simple_add.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in function 'add'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_simple_add.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @param tag in function 'add'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/arithmetic/overflow_simple_add.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Mismatch in @param names for function 'add'. Expected: [deposit], Found: []",
+            "name": "use-natspec"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

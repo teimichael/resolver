@@ -1,0 +1,70 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Governmental",
+            "filename": "dataset/time_manipulation/governmental_survey.sol",
+            "function": "resetInvestment",
+            "message": "Governmental.resetInvestment: CEI violation: storage write to `lastInvestor` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Governmental",
+            "filename": "dataset/time_manipulation/governmental_survey.sol",
+            "function": "resetInvestment",
+            "message": "Governmental.resetInvestment: CEI violation: storage write to `lastInvestor` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Governmental",
+            "filename": "dataset/time_manipulation/governmental_survey.sol",
+            "function": "resetInvestment",
+            "message": "Governmental.resetInvestment: CEI violation: storage write to `jackpot` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Governmental",
+            "filename": "dataset/time_manipulation/governmental_survey.sol",
+            "function": "resetInvestment",
+            "message": "Governmental.resetInvestment: CEI violation: storage write to `jackpot` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Governmental",
+            "filename": "dataset/time_manipulation/governmental_survey.sol",
+            "function": "resetInvestment",
+            "message": "Governmental.resetInvestment: CEI violation: storage write to `lastInvestmentTimestamp` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Governmental",
+            "filename": "dataset/time_manipulation/governmental_survey.sol",
+            "function": "resetInvestment",
+            "message": "Governmental.resetInvestment: CEI violation: storage write to `lastInvestmentTimestamp` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Governmental",
+            "filename": "dataset/time_manipulation/governmental_survey.sol",
+            "function": "invest",
+            "message": "Governmental.invest: Potential arithmetic overflow/underflow in storage write `jackpot` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

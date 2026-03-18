@@ -1,0 +1,26 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "21",
+            "column_end": "73",
+            "filename": "dataset/denial_of_service/send_loop.sol",
+            "line": "24",
+            "line_end": "24",
+            "name": "Operation may lead to a denial of essential contract function."
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.push",
+        "Could not find the scope address needed to resolve the call address.send",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

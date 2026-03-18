@@ -1,0 +1,26 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "EBU",
+            "filename": "dataset/unchecked_low_level_calls/0x4a66ad0bca2d700f11e1f2fc2c106f7d3264504c.sol",
+            "message": "EBU: Assertion may not hold: msg.sender == 865425485585769974049089044510914178452745414345",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "EBU",
+            "filename": "dataset/unchecked_low_level_calls/0x4a66ad0bca2d700f11e1f2fc2c106f7d3264504c.sol",
+            "message": "EBU: Assertion may not hold: _tos_0.length > 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

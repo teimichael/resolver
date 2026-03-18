@@ -1,0 +1,9 @@
+name: Resolver
+version: 0.1.0
+origin: local
+info: ResolType is a refinement type system designed to verify smart contract properties, with a particular focus on cross-contract modularity, delegated execution, and relational postconditions.
+image: smartbugs/resolver:latest
+bin: scripts
+solidity:
+    entrypoint: "'$BIN/do_solidity.sh' '$FILENAME' '$TIMEOUT' '$BIN' '$MAIN'"
+    solc: yes

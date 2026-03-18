@@ -1,0 +1,36 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "IntegerOverflowSingleTransaction",
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "function": "overflowaddtostate",
+            "message": "IntegerOverflowSingleTransaction.overflowaddtostate: Potential arithmetic overflow/underflow in storage write `count` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "IntegerOverflowSingleTransaction",
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "function": "overflowmultostate",
+            "message": "IntegerOverflowSingleTransaction.overflowmultostate: Potential arithmetic overflow/underflow in storage write `count` (operators: *)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "IntegerOverflowSingleTransaction",
+            "filename": "dataset/arithmetic/overflow_single_tx.sol",
+            "function": "underflowtostate",
+            "message": "IntegerOverflowSingleTransaction.underflowtostate: Potential arithmetic overflow/underflow in storage write `count` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

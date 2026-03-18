@@ -1,0 +1,107 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "contract": "Lotto",
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "function": "withdrawLeftOver",
+            "impact": "High",
+            "line": 24,
+            "line_end": 28,
+            "message": "Lotto.withdrawLeftOver() (../sb/lotto.sol#24-28) sends eth to arbitrary user\n\tDangerous calls:\n\t- msg.sender.send(this.balance) (../sb/lotto.sol#27)\n",
+            "name": "arbitrary-send-eth"
+        },
+        {
+            "confidence": "High",
+            "contract": "Lotto",
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "function": "sendToWinner",
+            "impact": "High",
+            "line": 12,
+            "message": "Lotto.winner (../sb/lotto.sol#12) is never initialized. It is used in:\n\t- Lotto.sendToWinner() (../sb/lotto.sol#17-22)\n",
+            "name": "uninitialized-state"
+        },
+        {
+            "confidence": "High",
+            "contract": "Lotto",
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "function": "sendToWinner",
+            "impact": "High",
+            "line": 13,
+            "message": "Lotto.winAmount (../sb/lotto.sol#13) is never initialized. It is used in:\n\t- Lotto.sendToWinner() (../sb/lotto.sol#17-22)\n",
+            "name": "uninitialized-state"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "Lotto",
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "function": "sendToWinner",
+            "impact": "Medium",
+            "line": 17,
+            "line_end": 22,
+            "message": "Lotto.sendToWinner() (../sb/lotto.sol#17-22) ignores return value by winner.send(winAmount) (../sb/lotto.sol#20)\n",
+            "name": "unchecked-send"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "Lotto",
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "function": "withdrawLeftOver",
+            "impact": "Medium",
+            "line": 24,
+            "line_end": 28,
+            "message": "Lotto.withdrawLeftOver() (../sb/lotto.sol#24-28) ignores return value by msg.sender.send(this.balance) (../sb/lotto.sol#27)\n",
+            "name": "unchecked-send"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.18 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData\n\t- NestedArrayFunctionCallDecoder.\nIt is used by:\n\t- ^0.4.18 (../sb/lotto.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "Lotto",
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "function": "sendToWinner",
+            "impact": "Informational",
+            "line": 17,
+            "line_end": 22,
+            "message": "Reentrancy in Lotto.sendToWinner() (../sb/lotto.sol#17-22):\n\tExternal calls:\n\t- winner.send(winAmount) (../sb/lotto.sol#20)\n\tState variables written after the call(s):\n\t- payedOut = true (../sb/lotto.sol#21)\n",
+            "name": "reentrancy-unlimited-gas"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "impact": "Optimization",
+            "line": 13,
+            "message": "Lotto.winAmount (../sb/lotto.sol#13) should be constant \n",
+            "name": "constable-states"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "impact": "Optimization",
+            "line": 12,
+            "message": "Lotto.winner (../sb/lotto.sol#12) should be constant \n",
+            "name": "constable-states"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

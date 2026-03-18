@@ -1,0 +1,172 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.16 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'EthTxOrderDependenceMinimal'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'EthTxOrderDependenceMinimal'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'EthTxOrderDependenceMinimal'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in variable 'owner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @notice tag in variable 'claimed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in variable 'reward'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in function 'EthTxOrderDependenceMinimal'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Missing @notice tag in function 'setReward'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Missing @notice tag in function 'claimReward'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Missing @param tag in function 'claimReward'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Mismatch in @param names for function 'claimReward'. Expected: [submission], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 29,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

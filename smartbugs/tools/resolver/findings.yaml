@@ -1,0 +1,20 @@
+cei_violation:
+    classification: SWC-107
+    method: Detects when a low-level call or delegatecall (interaction) occurs before a state write (effect). Check-Effects-Interactions pattern violation.
+    descr_short: Check-Effects-Interactions (CEI) violation detected.
+    descr_long: A storage write occurs after an external call. This indicates a potential reentrancy vulnerability, as the external call might jump back into the contract before the state changes are applied. To fix this, move the state write before the external call, obeying the Checks-Effects-Interactions pattern.
+    severity: high
+
+assertion_warning:
+    classification: SWC-110
+    method: Verifies whether an assert or require statement can be proven safe using the Z3 SMT solver.
+    descr_short: Z3 found a counterexample to an assertion or postcondition.
+    descr_long: An assertion or method postcondition might not hold for all possible execution paths. Z3 has generated a counterexample that causes the validation to fail. This could be due to unexpected input values or insufficient preconditions.
+    severity: medium
+
+arithmetic_warning:
+    classification: SWC-101
+    method: Detects potentially unchecked arithmetic operations flowing into storage writes.
+    descr_short: Potential arithmetic overflow or underflow in state update.
+    descr_long: Resolver observed arithmetic operators such as add, sub, mul, or exp reaching a storage write without a recognized safety guard. In legacy Solidity versions, arithmetic is unchecked by default and may overflow or underflow.
+    severity: medium

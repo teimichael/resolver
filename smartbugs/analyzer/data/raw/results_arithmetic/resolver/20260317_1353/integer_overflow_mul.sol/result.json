@@ -1,0 +1,20 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "IntegerOverflowMul",
+            "filename": "dataset/arithmetic/integer_overflow_mul.sol",
+            "function": "run",
+            "message": "IntegerOverflowMul.run: Potential arithmetic overflow/underflow in storage write `count` (operators: *)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

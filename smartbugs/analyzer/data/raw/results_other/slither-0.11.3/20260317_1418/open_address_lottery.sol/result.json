@@ -1,0 +1,114 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "contract": "OpenAddressLottery",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "function": "luckyNumberOfAddress",
+            "impact": "High",
+            "line": 67,
+            "line_end": 70,
+            "message": "OpenAddressLottery.luckyNumberOfAddress(address) (../sb/open_address_lottery.sol#67-70) uses a weak PRNG: \"n = uint256(keccak256()(uint256(addr),secretSeed)[0]) % 8 (../sb/open_address_lottery.sol#69)\" \n",
+            "name": "weak-prng"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "impact": "High",
+            "line": 91,
+            "message": "OpenAddressLottery.forceReseed().s (../sb/open_address_lottery.sol#91) is a storage variable never initialized\n",
+            "name": "uninitialized-storage"
+        },
+        {
+            "confidence": "High",
+            "contract": "OpenAddressLottery",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "function": "participate",
+            "impact": "Medium",
+            "line": 46,
+            "line_end": 65,
+            "message": "OpenAddressLottery.participate() (../sb/open_address_lottery.sol#46-65) uses a dangerous strict equality:\n\t- luckyNumberOfAddress(msg.sender) == LuckyNumber (../sb/open_address_lottery.sol#53)\n",
+            "name": "incorrect-equality"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "OpenAddressLottery",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "function": "participate",
+            "impact": "Low",
+            "line": 46,
+            "line_end": 65,
+            "message": "OpenAddressLottery.participate() (../sb/open_address_lottery.sol#46-65) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- luckyNumberOfAddress(msg.sender) == LuckyNumber (../sb/open_address_lottery.sol#53)\n",
+            "name": "timestamp"
+        },
+        {
+            "confidence": "High",
+            "contract": "OpenAddressLottery",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "function": "participate",
+            "impact": "Informational",
+            "line": 46,
+            "line_end": 65,
+            "message": "OpenAddressLottery.participate() (../sb/open_address_lottery.sol#46-65) compares to a boolean constant:\n\t-require(bool)(winner[msg.sender] == false) (../sb/open_address_lottery.sol#51)\n",
+            "name": "boolean-equal"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "impact": "Informational",
+            "line": 93,
+            "message": "Deprecated standard detected s.component2 = uint256(block.blockhash(block.number - 1)) (../sb/open_address_lottery.sol#93):\n\t- Usage of \"block.blockhash()\" should be replaced with \"blockhash()\"\n",
+            "name": "deprecated-standards"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "impact": "Informational",
+            "line": 6,
+            "message": "Version constraint ^0.4.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData\n\t- NestedArrayFunctionCallDecoder.\nIt is used by:\n\t- ^0.4.19 (../sb/open_address_lottery.sol#6)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "impact": "Informational",
+            "line": 37,
+            "message": "Variable OpenAddressLottery.LuckyNumber (../sb/open_address_lottery.sol#37) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "OpenAddressLottery",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "function": "participate",
+            "impact": "Informational",
+            "line": 46,
+            "line_end": 65,
+            "message": "Reentrancy in OpenAddressLottery.participate() (../sb/open_address_lottery.sol#46-65):\n\tExternal calls:\n\t- msg.sender.transfer(win) (../sb/open_address_lottery.sol#60)\n\tState variables written after the call(s):\n\t- reseed(SeedComponents(uint256(block.coinbase),block.difficulty,block.gaslimit,block.timestamp)) (../sb/open_address_lottery.sol#64)\n\t\t- lastReseed = block.number (../sb/open_address_lottery.sol#79)\n\t- reseed(SeedComponents(uint256(block.coinbase),block.difficulty,block.gaslimit,block.timestamp)) (../sb/open_address_lottery.sol#64)\n\t\t- secretSeed = uint256(keccak256()(components.component1,components.component2,components.component3,components.component4)) (../sb/open_address_lottery.sol#73-78)\n",
+            "name": "reentrancy-unlimited-gas"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/other/open_address_lottery.sol",
+            "impact": "Optimization",
+            "line": 37,
+            "message": "OpenAddressLottery.LuckyNumber (../sb/open_address_lottery.sol#37) should be constant \n",
+            "name": "constable-states"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

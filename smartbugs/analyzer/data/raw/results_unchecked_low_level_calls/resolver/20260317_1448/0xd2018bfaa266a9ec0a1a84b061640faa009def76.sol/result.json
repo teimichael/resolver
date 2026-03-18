@@ -1,0 +1,26 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Pie",
+            "filename": "dataset/unchecked_low_level_calls/0xd2018bfaa266a9ec0a1a84b061640faa009def76.sol",
+            "message": "Pie: Assertion may not hold: msg.sender == Owner_2",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Pie",
+            "filename": "dataset/unchecked_low_level_calls/0xd2018bfaa266a9ec0a1a84b061640faa009def76.sol",
+            "message": "Pie: Assertion may not hold: msg.sender == Owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

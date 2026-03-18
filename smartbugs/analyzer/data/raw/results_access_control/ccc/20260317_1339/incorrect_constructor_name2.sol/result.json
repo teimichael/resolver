@@ -1,0 +1,33 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "5",
+            "column_end": "8",
+            "filename": "dataset/access_control/incorrect_constructor_name2.sol",
+            "line": "18",
+            "line_end": "22",
+            "name": "Non constructor function insufficiently restricts writes to to access control variables"
+        },
+        {
+            "column": "9",
+            "column_end": "27",
+            "filename": "dataset/access_control/incorrect_constructor_name2.sol",
+            "line": "21",
+            "line_end": "21",
+            "name": "A miner can use others input to gain a benefit himself."
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.transfer",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

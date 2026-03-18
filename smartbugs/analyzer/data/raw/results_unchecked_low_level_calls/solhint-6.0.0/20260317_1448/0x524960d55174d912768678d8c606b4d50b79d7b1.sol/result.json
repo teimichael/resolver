@@ -1,0 +1,108 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x524960d55174d912768678d8c606b4d50b79d7b1.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.13 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x524960d55174d912768678d8c606b4d50b79d7b1.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'Centra4'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x524960d55174d912768678d8c606b4d50b79d7b1.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'Centra4'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/0x524960d55174d912768678d8c606b4d50b79d7b1.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'Centra4'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/unchecked_low_level_calls/0x524960d55174d912768678d8c606b4d50b79d7b1.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @notice tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/unchecked_low_level_calls/0x524960d55174d912768678d8c606b4d50b79d7b1.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @return tag in function 'transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/unchecked_low_level_calls/0x524960d55174d912768678d8c606b4d50b79d7b1.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Mismatch in @return count for function 'transfer'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/unchecked_low_level_calls/0x524960d55174d912768678d8c606b4d50b79d7b1.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x524960d55174d912768678d8c606b4d50b79d7b1.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Variable name must be in mixedCase contract_address",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x524960d55174d912768678d8c606b4d50b79d7b1.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Variable \"c1\" is unused",
+            "name": "no-unused-vars"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/0x524960d55174d912768678d8c606b4d50b79d7b1.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 7,
+            "filename": "dataset/unchecked_low_level_calls/0x524960d55174d912768678d8c606b4d50b79d7b1.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

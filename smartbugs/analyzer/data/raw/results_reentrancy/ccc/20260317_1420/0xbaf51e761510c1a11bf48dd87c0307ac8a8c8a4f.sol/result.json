@@ -1,0 +1,42 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "16",
+            "column_end": "42",
+            "filename": "dataset/reentrancy/0xbaf51e761510c1a11bf48dd87c0307ac8a8c8a4f.sol",
+            "line": "41",
+            "line_end": "41",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "24",
+            "column_end": "27",
+            "filename": "dataset/reentrancy/0xbaf51e761510c1a11bf48dd87c0307ac8a8c8a4f.sol",
+            "line": "72",
+            "line_end": "72",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "13",
+            "column_end": "44",
+            "filename": "dataset/reentrancy/0xbaf51e761510c1a11bf48dd87c0307ac8a8c8a4f.sol",
+            "line": "29",
+            "line_end": "29",
+            "name": "Result of expression can be over- or under-flown by external entity"
+        }
+    ],
+    "infos": [
+        "Could not find the scope Message needed to resolve the call Message.push",
+        "Could not find the scope address needed to resolve the call address.value",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "PRIVATE_ETH_CELL",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "function": "Collect",
+            "message": "PRIVATE_ETH_CELL.Collect: CEI violation: storage write to `balances` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "PRIVATE_ETH_CELL",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "message": "PRIVATE_ETH_CELL: Assertion may not hold: \u00acintitalized_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PRIVATE_ETH_CELL",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "message": "PRIVATE_ETH_CELL: Assertion may not hold: \u00acintitalized_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PRIVATE_ETH_CELL",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "function": "Deposit",
+            "message": "PRIVATE_ETH_CELL.Deposit: Potential arithmetic overflow/underflow in storage write `balances` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PRIVATE_ETH_CELL",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "function": "Collect",
+            "message": "PRIVATE_ETH_CELL.Collect: Potential arithmetic overflow/underflow in storage write `balances` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

@@ -1,0 +1,156 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.24 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'Reentrancy_bonus'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'Reentrancy_bonus'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'Reentrancy_bonus'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Contract, Structs and Enums should be in CapWords",
+            "name": "contract-name-capwords"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Missing @notice tag in function 'withdrawReward'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Missing @param tag in function 'withdrawReward'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Mismatch in @param names for function 'withdrawReward'. Expected: [recipient], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 28,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 28,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "Avoid to use \".call.value()()\"",
+            "name": "avoid-call-value"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Missing @notice tag in function 'getFirstWithdrawalBonus'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Missing @param tag in function 'getFirstWithdrawalBonus'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Mismatch in @param names for function 'getFirstWithdrawalBonus'. Expected: [recipient], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

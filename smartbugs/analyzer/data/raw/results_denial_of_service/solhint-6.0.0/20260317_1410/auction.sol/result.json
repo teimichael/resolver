@@ -1,0 +1,116 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/auction.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.15 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/auction.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @title tag in contract 'DosAuction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/auction.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @author tag in contract 'DosAuction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/auction.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in contract 'DosAuction'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/denial_of_service/auction.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/denial_of_service/auction.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/denial_of_service/auction.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/denial_of_service/auction.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @notice tag in function 'bid'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/denial_of_service/auction.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/auction.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 7,
+            "filename": "dataset/denial_of_service/auction.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/auction.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/auction.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

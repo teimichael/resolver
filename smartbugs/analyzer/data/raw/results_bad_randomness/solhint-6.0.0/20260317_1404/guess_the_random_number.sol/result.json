@@ -1,0 +1,132 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.21 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'GuessTheRandomNumberChallenge'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'GuessTheRandomNumberChallenge'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'GuessTheRandomNumberChallenge'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in function 'GuessTheRandomNumberChallenge'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 34,
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Missing @notice tag in function 'isComplete'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Missing @return tag in function 'isComplete'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Mismatch in @return count for function 'isComplete'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Missing @notice tag in function 'guess'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Missing @param tag in function 'guess'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Mismatch in @param names for function 'guess'. Expected: [n], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

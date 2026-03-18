@@ -1,0 +1,130 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+            "function": "donateToWhale",
+            "message": "PoCGame.donateToWhale: CEI violation: storage write to `totalDonated` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+            "function": "loseWager",
+            "message": "PoCGame.loseWager: CEI violation: storage write to `totalDonated` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+            "message": "PoCGame: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+            "message": "PoCGame: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+            "message": "PoCGame: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+            "message": "PoCGame: Assertion may not hold: openToPublic_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+            "message": "PoCGame: Assertion may not hold: msg.sender == tx.origin",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+            "message": "PoCGame: Assertion may not hold: msg.value == betLimit_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+            "message": "PoCGame: Assertion may not hold: openToPublic_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+            "message": "PoCGame: Assertion may not hold: msg.sender == tx.origin",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+            "message": "PoCGame: Assertion may not hold: wagers_0[msg.sender] > 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+            "message": "PoCGame: Assertion may not hold: true == false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+            "message": "PoCGame: Assertion may not hold: openToPublic_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+            "message": "PoCGame: Assertion may not hold: msg.sender == owner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+            "function": "donateToWhale",
+            "message": "PoCGame.donateToWhale: Potential arithmetic overflow/underflow in storage write `totalDonated` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PoCGame",
+            "filename": "dataset/unchecked_low_level_calls/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol",
+            "function": "loseWager",
+            "message": "PoCGame.loseWager: Potential arithmetic overflow/underflow in storage write `totalDonated` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

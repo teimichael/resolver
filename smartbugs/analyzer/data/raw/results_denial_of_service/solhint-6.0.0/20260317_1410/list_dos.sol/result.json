@@ -1,0 +1,724 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "error",
+            "line": 8,
+            "message": "Compiler version ^0.4.0 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @title tag in contract 'Government'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @author tag in contract 'Government'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in contract 'Government'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Missing @notice tag in variable 'lastCreditorPayedOut'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in variable 'lastTimeOfNewCredit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @notice tag in variable 'profitFromCrash'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Missing @notice tag in variable 'creditorAddresses'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Missing @notice tag in variable 'creditorAmounts'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Missing @notice tag in variable 'corruptElite'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Missing @notice tag in variable 'round'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Missing @notice tag in function 'Government'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)",
+            "name": "func-visibility"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Function body contains 54 lines but allowed no more than 50 lines",
+            "name": "function-max-lines"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Missing @notice tag in function 'lendGovernmentMoney'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Missing @param tag in function 'lendGovernmentMoney'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Mismatch in @param names for function 'lendGovernmentMoney'. Expected: [buddy], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Missing @return tag in function 'lendGovernmentMoney'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Mismatch in @return count for function 'lendGovernmentMoney'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 31,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 37,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 42,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 44,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 46,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 49,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 49,
+            "message": "GC: For [ round ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 54,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 56,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 62,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 62,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 65,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 21,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 69,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 70,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 70,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 72,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 74,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 75,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 75,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 76,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 77,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 77,
+            "message": "GC: For [ lastCreditorPayedOut ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 82,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 82,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 89,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 89,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 93,
+            "message": "Missing @notice tag in function 'totalDebt'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 93,
+            "message": "Missing @return tag in function 'totalDebt'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 93,
+            "message": "Mismatch in @return names for function 'totalDebt'. Expected: [debt], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 93,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 36,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 93,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 94,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 69,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 94,
+            "message": "GC: For [ i ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 99,
+            "message": "Missing @notice tag in function 'totalPayedOut'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 99,
+            "message": "Missing @return tag in function 'totalPayedOut'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 99,
+            "message": "Mismatch in @return names for function 'totalPayedOut'. Expected: [payout], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 99,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 40,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 99,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 100,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 48,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 100,
+            "message": "GC: For [ i ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 106,
+            "message": "Missing @notice tag in function 'investInTheSystem'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 106,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 111,
+            "message": "Missing @notice tag in function 'inheritToNextGeneration'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 111,
+            "message": "Missing @param tag in function 'inheritToNextGeneration'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 111,
+            "message": "Mismatch in @param names for function 'inheritToNextGeneration'. Expected: [nextGeneration], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 111,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 117,
+            "message": "Missing @notice tag in function 'getCreditorAddresses'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 117,
+            "message": "Missing @return tag in function 'getCreditorAddresses'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 117,
+            "message": "Mismatch in @return count for function 'getCreditorAddresses'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 117,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 121,
+            "message": "Missing @notice tag in function 'getCreditorAmounts'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 121,
+            "message": "Missing @return tag in function 'getCreditorAmounts'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 121,
+            "message": "Mismatch in @return count for function 'getCreditorAmounts'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 121,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 45,
+            "filename": "dataset/denial_of_service/list_dos.sol",
+            "level": "warning",
+            "line": 121,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

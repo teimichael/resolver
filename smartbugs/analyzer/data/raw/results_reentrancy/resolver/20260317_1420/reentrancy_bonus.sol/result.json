@@ -1,0 +1,34 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Reentrancy_bonus",
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "message": "Reentrancy_bonus: Assertion may not hold: success_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Reentrancy_bonus",
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "message": "Reentrancy_bonus: Assertion may not hold: \u00acclaimedBonus_0[recipient_0] != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "Reentrancy_bonus",
+            "filename": "dataset/reentrancy/reentrancy_bonus.sol",
+            "function": "getFirstWithdrawalBonus",
+            "message": "Reentrancy_bonus.getFirstWithdrawalBonus: Potential arithmetic overflow/underflow in storage write `rewardsForA` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

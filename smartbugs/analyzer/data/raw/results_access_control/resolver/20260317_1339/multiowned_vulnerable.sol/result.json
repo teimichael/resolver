@@ -1,0 +1,33 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "MultiOwnable",
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "message": "MultiOwnable: Assertion may not hold: _owner_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "MultiOwnable",
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "message": "MultiOwnable: Assertion may not hold: owners_0[msg.sender] != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "MultiOwnable",
+            "filename": "dataset/access_control/multiowned_vulnerable.sol",
+            "message": "MultiOwnable: Assertion may not hold: (owners_0[_owner_0] == msg.sender \u2228 ((owners_0[_owner_0] != 0) && (msg.sender == root_0)) != 0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

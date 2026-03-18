@@ -1,0 +1,28 @@
+{
+  "name": "Weak Entropy Check for RandomNumberGenerator.random (JSON)",
+  "description": "Generated number should not rely on predictable block-dependent seed values.",
+  "intent": [
+    "seed construction must avoid block.number/blockhash predictability",
+    "flags unresolved pseudo-randomness obligations"
+  ],
+  "targets": [
+    {
+      "contract": "RandomNumberGenerator",
+      "method": "random",
+      "inject": {
+        "asserts": [
+          {
+            "op": "==",
+            "left": {
+              "var": "seed_0"
+            },
+            "right": {
+              "int": 0
+            }
+          }
+        ],
+        "effect_mode": "preserve"
+      }
+    }
+  ]
+}

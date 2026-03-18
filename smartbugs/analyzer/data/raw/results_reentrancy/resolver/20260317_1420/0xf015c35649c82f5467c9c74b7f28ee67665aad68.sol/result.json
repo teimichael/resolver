@@ -1,0 +1,22 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "MY_BANK",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "function": "Collect",
+            "message": "MY_BANK.Collect: CEI violation: storage write to `Acc` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

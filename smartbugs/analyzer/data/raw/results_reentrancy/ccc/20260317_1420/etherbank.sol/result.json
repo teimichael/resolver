@@ -1,0 +1,25 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "9",
+            "column_end": "48",
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "line": "21",
+            "line_end": "21",
+            "name": "Reentrancy Vulnerability"
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.value",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

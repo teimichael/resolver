@@ -1,0 +1,24 @@
+\begin{table*}[t]
+  \centering
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{lrrrrrrrrrrr}
+    \toprule
+    \textbf{Tool} & \rotatebox{55}{\small Reentrancy} & \rotatebox{55}{\small Access Control} & \rotatebox{55}{\small Arithmetic} & \rotatebox{55}{\small Unchecked Calls} & \rotatebox{55}{\small Bad Randomness} & \rotatebox{55}{\small Front Running} & \rotatebox{55}{\small Denial of Service} & \rotatebox{55}{\small Short Address} & \rotatebox{55}{\small Time Manip.} & \rotatebox{55}{\small Other} & \textbf{Overall} \\
+    \midrule
+    \textbf{Resolver} & \textbf{100\%{\tiny /100\%}} & \textbf{89\%{\tiny /100\%}} & \textbf{93\%{\tiny /100\%}} & \textbf{87\%{\tiny /100\%}} & \textbf{62\%{\tiny /100\%}} & \textbf{100\%{\tiny /100\%}} & \textbf{67\%{\tiny /100\%}} & \textbf{100\%{\tiny /100\%}} & \textbf{60\%{\tiny /100\%}} & \textbf{100\%{\tiny /100\%}} & \textbf{88\%{\tiny /100\%}} \\
+    Slither & 94\%{\tiny /94\%} & 72\%{\tiny /94\%} & 13\%{\tiny /100\%} & 98\%{\tiny /98\%} & 88\%{\tiny /100\%} & 75\%{\tiny /100\%} & 83\%{\tiny /100\%} & 0\%{\tiny /100\%} & 100\%{\tiny /100\%} & 100\%{\tiny /100\%} & 83\%{\tiny /97\%} \\
+    Solhint & 97\%{\tiny /100\%} & 56\%{\tiny /100\%} & 0\%{\tiny /100\%} & 100\%{\tiny /100\%} & 75\%{\tiny /100\%} & 75\%{\tiny /100\%} & 50\%{\tiny /100\%} & 100\%{\tiny /100\%} & 80\%{\tiny /100\%} & 67\%{\tiny /100\%} & 78\%{\tiny /100\%} \\
+    Securify2 & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} \\
+    CCC & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} & 0\%{\tiny /0\%} \\
+    \bottomrule
+  \end{tabular}
+  \caption{%
+    Detection rates on the SmartBugs benchmark.
+    Each cell shows \emph{detection rate}\,/\,\emph{successful-run rate}.
+    Detection is counted when the tool reports at least one
+    security-relevant finding on a known-vulnerable contract.
+    For Slither and Solhint, only findings from a curated
+    security-finding vocabulary are counted (style/gas warnings excluded).
+    Resolver rows are \textbf{bold}.}
+  \label{tab:detection}
+\end{table*}

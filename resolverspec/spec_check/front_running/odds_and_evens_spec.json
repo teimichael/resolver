@@ -1,0 +1,42 @@
+{
+  "name": "Front-Running Safety for OddsAndEvens.play (JSON)",
+  "description": "play should not mutate shared game slot state in a way that enables order-dependent winner selection.",
+  "intent": [
+    "post: tot_out == tot_in",
+    "front-running-prone behavior increments shared state before resolution"
+  ],
+  "targets": [
+    {
+      "contract": "OddsAndEvens",
+      "method": "play",
+      "inject": {
+        "pre_reads": [
+          {
+            "field": "tot",
+            "as": "tot_before_spec",
+            "trace": "in"
+          }
+        ],
+        "post_reads": [
+          {
+            "field": "tot",
+            "as": "tot_after_spec",
+            "trace": "out"
+          }
+        ],
+        "asserts": [
+          {
+            "op": "==",
+            "left": {
+              "var": "tot_after_spec"
+            },
+            "right": {
+              "var": "tot_before_spec"
+            }
+          }
+        ],
+        "effect_mode": "preserve"
+      }
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 2,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "error",
+            "line": 8,
+            "message": "Compiler version ^0.4.15 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @author tag in contract 'EtherLotto'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in contract 'EtherLotto'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Missing @notice tag in variable 'bank'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Missing @notice tag in variable 'pot'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Missing @notice tag in function 'EtherLotto'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "warning",
+            "line": 33,
+            "message": "Missing @notice tag in function 'play'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "warning",
+            "line": 33,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 27,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "warning",
+            "line": 43,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "level": "warning",
+            "line": 55,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

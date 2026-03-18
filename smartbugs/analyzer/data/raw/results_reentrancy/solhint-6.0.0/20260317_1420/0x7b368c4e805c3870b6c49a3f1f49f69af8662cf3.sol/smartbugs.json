@@ -1,0 +1,50 @@
+{
+    "docker": {
+        "command": null,
+        "detach": true,
+        "entrypoint": "'/sb/bin/do_solidity.sh' '/sb/0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3.sol' '/sb/bin'",
+        "image": "smartbugs/solhint:6.0.0",
+        "user": 0,
+        "volumes": {
+            "/tmp/tmp4uczsdtn": {
+                "bind": "/sb",
+                "mode": "rw"
+            }
+        }
+    },
+    "filename": "dataset/reentrancy/0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3.sol",
+    "platform": {
+        "cpu": "AMD EPYC 7B12",
+        "python": "3.12.3.final.0 (64 bit)",
+        "release": "6.14.0-1014-gcp",
+        "smartbugs": "2.0.16",
+        "system": "Linux",
+        "version": "#15~24.04.1-Ubuntu SMP Fri Jul 25 23:26:08 UTC 2025"
+    },
+    "result": {
+        "duration": 1.6169698238372803,
+        "exit_code": 1,
+        "logs": "result.log",
+        "output": null,
+        "start": 1773757692.3792238
+    },
+    "runid": "20260317_1420",
+    "solc": null,
+    "tool": {
+        "bin": "scripts",
+        "command": null,
+        "cpu_quota": null,
+        "entrypoint": "'$BIN/do_solidity.sh' '$FILENAME' '$BIN'",
+        "id": "solhint-6.0.0",
+        "image": "smartbugs/solhint:6.0.0",
+        "info": "Open source project for linting solidity code. This project provide both security and style guide validations.",
+        "mem_limit": null,
+        "mode": "solidity",
+        "name": "Solhint",
+        "origin": "https://github.com/protofire/solhint",
+        "output": null,
+        "parser": "parser.py",
+        "solc": false,
+        "version": "6.0.0"
+    }
+}

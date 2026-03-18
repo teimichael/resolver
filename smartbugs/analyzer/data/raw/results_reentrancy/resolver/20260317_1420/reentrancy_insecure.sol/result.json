@@ -1,0 +1,29 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Reentrancy_insecure",
+            "filename": "dataset/reentrancy/reentrancy_insecure.sol",
+            "function": "withdrawBalance",
+            "message": "Reentrancy_insecure.withdrawBalance: CEI violation: storage write to `userBalances` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "Reentrancy_insecure",
+            "filename": "dataset/reentrancy/reentrancy_insecure.sol",
+            "message": "Reentrancy_insecure: Assertion may not hold: success_0 != false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

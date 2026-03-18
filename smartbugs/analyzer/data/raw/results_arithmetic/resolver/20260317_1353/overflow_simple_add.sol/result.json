@@ -1,0 +1,20 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "Overflow_Add",
+            "filename": "dataset/arithmetic/overflow_simple_add.sol",
+            "function": "add",
+            "message": "Overflow_Add.add: Potential arithmetic overflow/underflow in storage write `balance` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

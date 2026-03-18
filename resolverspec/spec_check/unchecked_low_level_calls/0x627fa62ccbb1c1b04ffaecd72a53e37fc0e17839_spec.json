@@ -1,0 +1,18 @@
+{
+  "name": "Unchecked Low-Level Call Policy for 0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol (JSON)",
+  "description": "Critical methods should not contain unchecked low-level call/send effects under this policy.",
+  "intent": [
+    "policy: disallow low-level external interaction effects (invk/send) in targeted methods",
+    "effect_mode=replace with empty declared effects to surface undeclared invk/send as findings"
+  ],
+  "targets": [
+    {
+      "contract": "Token",
+      "method": "WithdrawToken",
+      "inject": {
+        "declared_effects": [],
+        "effect_mode": "replace"
+      }
+    }
+  ]
+}

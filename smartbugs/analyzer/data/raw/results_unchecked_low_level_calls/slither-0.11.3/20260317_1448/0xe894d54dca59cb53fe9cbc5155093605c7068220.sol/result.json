@@ -1,0 +1,112 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "contract": "airDrop",
+            "filename": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+            "function": "transfer",
+            "impact": "Medium",
+            "line": 11,
+            "line_end": 20,
+            "message": "airDrop.transfer(address,address,address[],uint256,uint256) (../sb/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol#11-20) ignores return value by caddress.call(id,from,_tos[i],_value) (../sb/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol#17)\n",
+            "name": "unchecked-lowlevel"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+            "impact": "Low",
+            "line": 11,
+            "message": "airDrop.transfer(address,address,address[],uint256,uint256).caddress (../sb/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol#11) lacks a zero-check on :\n\t\t- caddress.call(id,from,_tos[i],_value) (../sb/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol#17)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+            "impact": "Low",
+            "line": 11,
+            "message": "airDrop.transfer(address,address,address[],uint256,uint256).from (../sb/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol#11) lacks a zero-check on :\n\t\t- caddress.call(id,from,_tos[i],_value) (../sb/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol#17)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "airDrop",
+            "filename": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+            "function": "transfer",
+            "impact": "Low",
+            "line": 11,
+            "line_end": 20,
+            "message": "airDrop.transfer(address,address,address[],uint256,uint256) (../sb/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol#11-20) has external calls inside a loop: caddress.call(id,from,_tos[i],_value) (../sb/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol#17)\n",
+            "name": "calls-loop"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.24 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData.\nIt is used by:\n\t- ^0.4.24 (../sb/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "contract": "airDrop",
+            "filename": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+            "function": "transfer",
+            "impact": "Informational",
+            "line": 11,
+            "line_end": 20,
+            "message": "Low level call in airDrop.transfer(address,address,address[],uint256,uint256) (../sb/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol#11-20):\n\t- caddress.call(id,from,_tos[i],_value) (../sb/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol#17)\n",
+            "name": "low-level-calls"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+            "impact": "Informational",
+            "line": 11,
+            "message": "Parameter airDrop.transfer(address,address,address[],uint256,uint256)._decimals (../sb/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol#11) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+            "impact": "Informational",
+            "line": 11,
+            "message": "Parameter airDrop.transfer(address,address,address[],uint256,uint256)._tos (../sb/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol#11) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+            "impact": "Informational",
+            "line": 9,
+            "line_end": 22,
+            "message": "Contract airDrop (../sb/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol#9-22) is not in CapWords\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "airDrop",
+            "filename": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+            "function": "transfer",
+            "impact": "Optimization",
+            "line": 11,
+            "line_end": 20,
+            "message": "transfer(address,address,address[],uint256,uint256) should be declared external:\n\t- airDrop.transfer(address,address,address[],uint256,uint256) (../sb/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol#11-20)\n",
+            "name": "external-function"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

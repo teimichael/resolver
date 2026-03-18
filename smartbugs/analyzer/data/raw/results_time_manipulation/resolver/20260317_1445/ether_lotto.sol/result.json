@@ -1,0 +1,27 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "EtherLotto",
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "message": "EtherLotto: Assertion may not hold: msg.value == TICKET_AMOUNT_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "EtherLotto",
+            "filename": "dataset/time_manipulation/ether_lotto.sol",
+            "function": "play",
+            "message": "EtherLotto.play: Potential arithmetic overflow/underflow in storage write `pot` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

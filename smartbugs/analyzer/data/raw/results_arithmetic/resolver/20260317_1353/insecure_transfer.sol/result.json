@@ -1,0 +1,27 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "IntegerOverflowAdd",
+            "filename": "dataset/arithmetic/insecure_transfer.sol",
+            "message": "IntegerOverflowAdd: Assertion may not hold: balanceOf_0[msg.sender] >= _value_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "IntegerOverflowAdd",
+            "filename": "dataset/arithmetic/insecure_transfer.sol",
+            "function": "transfer",
+            "message": "IntegerOverflowAdd.transfer: Potential arithmetic overflow/underflow in storage write `balanceOf` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

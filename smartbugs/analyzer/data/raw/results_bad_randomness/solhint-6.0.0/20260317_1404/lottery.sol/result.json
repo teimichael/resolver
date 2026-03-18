@@ -1,0 +1,260 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "error",
+            "line": 9,
+            "message": "Compiler version ^0.4.0 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @title tag in contract 'Lottery'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @author tag in contract 'Lottery'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @notice tag in contract 'Lottery'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in event 'GetBet'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @param tag in event 'GetBet'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Mismatch in @param names for event 'GetBet'. Expected: [betAmount, blockNumber, won], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "GC: [betAmount] on Event [GetBet] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "GC: [blockNumber] on Event [GetBet] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "GC: [won] on Event [GetBet] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 19,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 35,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Missing @notice tag in function 'Lottery'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)",
+            "name": "func-visibility"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 29,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 29,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 30,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Missing @notice tag in function 'makeBet'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 18,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 54,
+            "message": "Missing @notice tag in function 'getBets'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 54,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 40,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 55,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 15,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 57,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 44,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 57,
+            "message": "GC: For [ i ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 63,
+            "message": "Missing @notice tag in function 'destroy'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 63,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 40,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 64,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/bad_randomness/lottery.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Use \"selfdestruct\" instead of deprecated \"suicide\"",
+            "name": "avoid-suicide"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

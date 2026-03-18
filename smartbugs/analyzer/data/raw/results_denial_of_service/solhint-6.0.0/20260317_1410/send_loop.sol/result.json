@@ -1,0 +1,116 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/send_loop.sol",
+            "level": "error",
+            "line": 8,
+            "message": "Compiler version 0.4.24 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/send_loop.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @title tag in contract 'Refunder'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/send_loop.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @author tag in contract 'Refunder'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/send_loop.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in contract 'Refunder'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/send_loop.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/send_loop.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Missing @notice tag in variable 'refunds'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/send_loop.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/send_loop.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/send_loop.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Missing @notice tag in function 'refundAll'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/denial_of_service/send_loop.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 49,
+            "filename": "dataset/denial_of_service/send_loop.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "GC: For [ x ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/denial_of_service/send_loop.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 21,
+            "filename": "dataset/denial_of_service/send_loop.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

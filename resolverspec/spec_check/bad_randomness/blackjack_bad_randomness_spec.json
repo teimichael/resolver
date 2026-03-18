@@ -1,0 +1,28 @@
+{
+  "name": "Weak Entropy Check for Deck.deal (JSON)",
+  "description": "Deck.deal should not rely on predictable block-derived entropy for random cards.",
+  "intent": [
+    "random seed must not be directly predictable from block context",
+    "flags unresolved pseudo-randomness obligations"
+  ],
+  "targets": [
+    {
+      "contract": "Deck",
+      "method": "deal",
+      "inject": {
+        "asserts": [
+          {
+            "op": "==",
+            "left": {
+              "var": "b_0"
+            },
+            "right": {
+              "int": 0
+            }
+          }
+        ],
+        "effect_mode": "preserve"
+      }
+    }
+  ]
+}

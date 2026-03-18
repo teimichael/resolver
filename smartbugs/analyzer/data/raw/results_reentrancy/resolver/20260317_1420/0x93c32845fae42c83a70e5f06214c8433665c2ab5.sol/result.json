@@ -1,0 +1,22 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "X_WALLET",
+            "filename": "dataset/reentrancy/0x93c32845fae42c83a70e5f06214c8433665c2ab5.sol",
+            "function": "Collect",
+            "message": "X_WALLET.Collect: CEI violation: storage write to `Acc` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

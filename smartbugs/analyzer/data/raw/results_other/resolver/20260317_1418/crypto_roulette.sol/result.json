@@ -1,0 +1,37 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "CryptoRoulette",
+            "filename": "dataset/other/crypto_roulette.sol",
+            "function": "play",
+            "message": "CryptoRoulette.play: CEI violation: storage write to `lastPlayed` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "CryptoRoulette",
+            "filename": "dataset/other/crypto_roulette.sol",
+            "message": "CryptoRoulette: Assertion may not hold: (msg.value >= betPrice_0 \u2227 number_0 <= 10)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "CryptoRoulette",
+            "filename": "dataset/other/crypto_roulette.sol",
+            "function": "shuffle",
+            "message": "CryptoRoulette.shuffle: Potential arithmetic overflow/underflow in storage write `secretNumber` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

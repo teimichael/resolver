@@ -1,0 +1,28 @@
+{
+  "name": "Weak Entropy Check for Lottery.makeBet (JSON)",
+  "description": "Bet outcome should not be decided from predictable block parity.",
+  "intent": [
+    "winner decision must avoid block-number parity randomness",
+    "flags unresolved pseudo-randomness obligations"
+  ],
+  "targets": [
+    {
+      "contract": "Lottery",
+      "method": "makeBet",
+      "inject": {
+        "asserts": [
+          {
+            "op": "==",
+            "left": {
+              "var": "won_0"
+            },
+            "right": {
+              "bool": false
+            }
+          }
+        ],
+        "effect_mode": "preserve"
+      }
+    }
+  ]
+}

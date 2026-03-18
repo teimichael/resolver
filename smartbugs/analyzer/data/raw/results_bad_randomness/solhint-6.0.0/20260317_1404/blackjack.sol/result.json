@@ -1,0 +1,988 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 8,
+            "message": "Found more than One contract per file. 2 contracts found!",
+            "name": "one-contract-per-file"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "error",
+            "line": 8,
+            "message": "Compiler version ^0.4.9 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @title tag in contract 'Deck'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @author tag in contract 'Deck'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in contract 'Deck'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @notice tag in function 'deal'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @param tag in function 'deal'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Mismatch in @param names for function 'deal'. Expected: [player, cardNumber], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @return tag in function 'deal'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Mismatch in @return count for function 'deal'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 34,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Do not rely on \"block.blockhash\". Miners can influence its value.",
+            "name": "not-rely-on-block-hash"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Missing @notice tag in function 'valueOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Missing @param tag in function 'valueOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Mismatch in @param names for function 'valueOf'. Expected: [card, isBigAce], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Missing @return tag in function 'valueOf'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Mismatch in @return count for function 'valueOf'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Missing @notice tag in function 'isAce'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Missing @param tag in function 'isAce'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Mismatch in @param names for function 'isAce'. Expected: [card], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Missing @return tag in function 'isAce'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Mismatch in @return count for function 'isAce'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Missing @notice tag in function 'isTen'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Missing @param tag in function 'isTen'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Mismatch in @param names for function 'isTen'. Expected: [card], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Missing @return tag in function 'isTen'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 39,
+            "message": "Mismatch in @return count for function 'isTen'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 45,
+            "message": "Missing @title tag in contract 'BlackJack'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 45,
+            "message": "Missing @author tag in contract 'BlackJack'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 45,
+            "message": "Missing @notice tag in contract 'BlackJack'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Missing @notice tag in variable 'minBet'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 49,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 49,
+            "message": "Missing @notice tag in variable 'maxBet'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 51,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 51,
+            "message": "Variable name must be in mixedCase BLACKJACK",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 57,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Missing @notice tag in variable 'games'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 4,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 70,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 75,
+            "message": "Missing @notice tag in event 'Deal'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 75,
+            "message": "Missing @param tag in event 'Deal'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 75,
+            "message": "Mismatch in @param names for event 'Deal'. Expected: [isUser, _card], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 75,
+            "message": "GC: [isUser] on Event [Deal] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 75,
+            "message": "GC: [_card] on Event [Deal] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 80,
+            "message": "Missing @notice tag in event 'GameStatus'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 80,
+            "message": "Missing @param tag in event 'GameStatus'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 80,
+            "message": "Mismatch in @param names for event 'GameStatus'. Expected: [houseScore, houseScoreBig, playerScore, playerScoreBig], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 80,
+            "message": "GC: [houseScore] on Event [GameStatus] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 80,
+            "message": "GC: [houseScoreBig] on Event [GameStatus] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 80,
+            "message": "GC: [playerScore] on Event [GameStatus] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 80,
+            "message": "GC: [playerScoreBig] on Event [GameStatus] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 87,
+            "message": "Missing @notice tag in event 'Log'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 87,
+            "message": "Missing @param tag in event 'Log'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 87,
+            "message": "Mismatch in @param names for event 'Log'. Expected: [value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 87,
+            "message": "GC: [value] on Event [Log] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 91,
+            "message": "Missing @notice tag in function 'BlackJack'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 91,
+            "message": "Constructors should use the new constructor keyword.",
+            "name": "constructor-syntax"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 91,
+            "message": "Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)",
+            "name": "func-visibility"
+        },
+        {
+            "column": 23,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 91,
+            "message": "Code contains empty blocks",
+            "name": "no-empty-blocks"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 95,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 95,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 100,
+            "message": "Missing @notice tag in function 'deal'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 4,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 102,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 4,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 106,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 133,
+            "message": "Missing @notice tag in function 'hit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 142,
+            "message": "Missing @notice tag in function 'stand'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 8,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 144,
+            "message": "Variable \"houseScore\" is unused",
+            "name": "no-unused-vars"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 159,
+            "message": "Function body contains 87 lines but allowed no more than 50 lines",
+            "name": "function-max-lines"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 159,
+            "message": "Missing @notice tag in function 'checkGameResult'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 159,
+            "message": "Missing @param tag in function 'checkGameResult'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 159,
+            "message": "Mismatch in @param names for function 'checkGameResult'. Expected: [game, finishGame], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 37,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 170,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 171,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 175,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 11,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 183,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        },
+        {
+            "column": 48,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 183,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 11,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 186,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        },
+        {
+            "column": 42,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 186,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 188,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 195,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 7,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 211,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 12,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 223,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        },
+        {
+            "column": 43,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 223,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 7,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 224,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 11,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 236,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        },
+        {
+            "column": 38,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 236,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 237,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 11,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 240,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        },
+        {
+            "column": 42,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 240,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 241,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 243,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 249,
+            "message": "Missing @notice tag in function 'calculateScore'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 249,
+            "message": "Missing @param tag in function 'calculateScore'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 249,
+            "message": "Mismatch in @param names for function 'calculateScore'. Expected: [cards], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 249,
+            "message": "Missing @return tag in function 'calculateScore'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 249,
+            "message": "Mismatch in @return count for function 'calculateScore'. Expected: 2, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 8,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 253,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 266,
+            "message": "Missing @notice tag in function 'getPlayerCard'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 266,
+            "message": "Missing @param tag in function 'getPlayerCard'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 266,
+            "message": "Mismatch in @param names for function 'getPlayerCard'. Expected: [id], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 266,
+            "message": "Missing @return tag in function 'getPlayerCard'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 266,
+            "message": "Mismatch in @return count for function 'getPlayerCard'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 4,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 268,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 273,
+            "message": "Missing @notice tag in function 'getHouseCard'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 273,
+            "message": "Missing @param tag in function 'getHouseCard'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 273,
+            "message": "Mismatch in @param names for function 'getHouseCard'. Expected: [id], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 273,
+            "message": "Missing @return tag in function 'getHouseCard'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 273,
+            "message": "Mismatch in @return count for function 'getHouseCard'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 4,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 275,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 280,
+            "message": "Missing @notice tag in function 'getPlayerCardsNumber'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 280,
+            "message": "Missing @return tag in function 'getPlayerCardsNumber'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 280,
+            "message": "Mismatch in @return count for function 'getPlayerCardsNumber'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 72,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 280,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 284,
+            "message": "Missing @notice tag in function 'getHouseCardsNumber'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 284,
+            "message": "Missing @return tag in function 'getHouseCardsNumber'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 284,
+            "message": "Mismatch in @return count for function 'getHouseCardsNumber'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 71,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 284,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 288,
+            "message": "Missing @notice tag in function 'getGameState'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 288,
+            "message": "Missing @return tag in function 'getGameState'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 288,
+            "message": "Mismatch in @return count for function 'getGameState'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 4,
+            "filename": "dataset/bad_randomness/blackjack.sol",
+            "level": "warning",
+            "line": 290,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

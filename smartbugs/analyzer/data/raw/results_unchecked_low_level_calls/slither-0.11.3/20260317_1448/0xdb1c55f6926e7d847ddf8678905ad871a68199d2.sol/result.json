@@ -1,0 +1,109 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "contract": "FreeEth",
+            "filename": "dataset/unchecked_low_level_calls/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol",
+            "function": "GetFreebie",
+            "impact": "High",
+            "line": 15,
+            "line_end": 23,
+            "message": "FreeEth.GetFreebie() (../sb/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol#15-23) sends eth to arbitrary user\n\tDangerous calls:\n\t- msg.sender.transfer(this.balance) (../sb/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol#21)\n",
+            "name": "arbitrary-send-eth"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "FreeEth",
+            "filename": "dataset/unchecked_low_level_calls/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol",
+            "function": "Command",
+            "impact": "Medium",
+            "line": 33,
+            "line_end": 40,
+            "message": "FreeEth.Command(address,bytes) (../sb/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol#33-40) ignores return value by adr.call.value(msg.value)(data) (../sb/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol#39)\n",
+            "name": "unchecked-lowlevel"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol",
+            "impact": "Low",
+            "line": 33,
+            "message": "FreeEth.Command(address,bytes).adr (../sb/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol#33) lacks a zero-check on :\n\t\t- adr.call.value(msg.value)(data) (../sb/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol#39)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData\n\t- NestedArrayFunctionCallDecoder.\nIt is used by:\n\t- ^0.4.19 (../sb/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "contract": "FreeEth",
+            "filename": "dataset/unchecked_low_level_calls/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol",
+            "function": "Command",
+            "impact": "Informational",
+            "line": 33,
+            "line_end": 40,
+            "message": "Low level call in FreeEth.Command(address,bytes) (../sb/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol#33-40):\n\t- adr.call.value(msg.value)(data) (../sb/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol#39)\n",
+            "name": "low-level-calls"
+        },
+        {
+            "confidence": "High",
+            "contract": "FreeEth",
+            "filename": "dataset/unchecked_low_level_calls/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol",
+            "function": "GetFreebie",
+            "impact": "Informational",
+            "line": 15,
+            "line_end": 23,
+            "message": "Function FreeEth.GetFreebie() (../sb/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol#15-23) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "FreeEth",
+            "filename": "dataset/unchecked_low_level_calls/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol",
+            "function": "Command",
+            "impact": "Informational",
+            "line": 33,
+            "line_end": 40,
+            "message": "Function FreeEth.Command(address,bytes) (../sb/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol#33-40) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol",
+            "impact": "Informational",
+            "line": 11,
+            "message": "Variable FreeEth.Owner (../sb/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol#11) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "FreeEth",
+            "filename": "dataset/unchecked_low_level_calls/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol",
+            "function": "Command",
+            "impact": "Optimization",
+            "line": 33,
+            "line_end": 40,
+            "message": "Command(address,bytes) should be declared external:\n\t- FreeEth.Command(address,bytes) (../sb/0xdb1c55f6926e7d847ddf8678905ad871a68199d2.sol#33-40)\n",
+            "name": "external-function"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

@@ -1,0 +1,628 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "error",
+            "line": 24,
+            "message": "Compiler version ^0.4.0 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Missing @title tag in contract 'KingOfTheEtherThrone'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Missing @author tag in contract 'KingOfTheEtherThrone'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Missing @notice tag in contract 'KingOfTheEtherThrone'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 28,
+            "message": "GC: For [ Monarch ] struct, packing seems inefficient. Try rearranging to achieve 32bytes slots",
+            "name": "gas-struct-packing"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 37,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 42,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 53,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 54,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 54,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 54,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 59,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 59,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 59,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 60,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 60,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 60,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 63,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 63,
+            "message": "Missing @notice tag in variable 'currentClaimPrice'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 66,
+            "message": "Missing @notice tag in variable 'currentMonarch'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 69,
+            "message": "Missing @notice tag in variable 'pastMonarchs'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 73,
+            "message": "Missing @notice tag in function 'KingOfTheEtherThrone'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 73,
+            "message": "Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 84,
+            "message": "Missing @notice tag in function 'numberOfMonarchs'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 84,
+            "message": "Missing @return tag in function 'numberOfMonarchs'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 84,
+            "message": "Mismatch in @return names for function 'numberOfMonarchs'. Expected: [n], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 84,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 51,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 84,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 90,
+            "message": "Missing @notice tag in event 'ThroneClaimed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 90,
+            "message": "Missing @param tag in event 'ThroneClaimed'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 90,
+            "message": "Mismatch in @param names for event 'ThroneClaimed'. Expected: [usurperEtherAddress, usurperName, newClaimPrice], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 90,
+            "message": "GC: [usurperEtherAddress] on Event [ThroneClaimed] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 90,
+            "message": "GC: [newClaimPrice] on Event [ThroneClaimed] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 93,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 98,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 98,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 103,
+            "message": "Function body contains 65 lines but allowed no more than 50 lines",
+            "name": "function-max-lines"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 103,
+            "message": "Missing @notice tag in function 'claimThrone'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 103,
+            "message": "Missing @param tag in function 'claimThrone'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 103,
+            "message": "Mismatch in @param names for function 'claimThrone'. Expected: [name], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 103,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 105,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 110,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 116,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 118,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 118,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 126,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 128,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 132,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 132,
+            "message": "Avoid multiple calls of \"send\" method in single transaction",
+            "name": "multiple-sends"
+        },
+        {
+            "column": 16,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 133,
+            "message": "Code contains empty blocks",
+            "name": "no-empty-blocks"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 139,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 148,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 150,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 152,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 154,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 156,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 158,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 160,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 162,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 164,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 172,
+            "message": "Missing @notice tag in function 'sweepCommission'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 172,
+            "message": "Missing @param tag in function 'sweepCommission'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 172,
+            "message": "Mismatch in @param names for function 'sweepCommission'. Expected: [amount], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 172,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 30,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 172,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 174,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 178,
+            "message": "Missing @notice tag in function 'transferOwnership'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 178,
+            "message": "Missing @param tag in function 'transferOwnership'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 178,
+            "message": "Mismatch in @param names for function 'transferOwnership'. Expected: [newOwner], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/king_of_the_ether_throne.sol",
+            "level": "warning",
+            "line": 178,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

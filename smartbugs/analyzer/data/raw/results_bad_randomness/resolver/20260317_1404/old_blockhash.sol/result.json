@@ -1,0 +1,40 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "PredictTheBlockHashChallenge",
+            "filename": "dataset/bad_randomness/old_blockhash.sol",
+            "message": "PredictTheBlockHashChallenge: Assertion may not hold: msg.value == 1000000000000000000",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PredictTheBlockHashChallenge",
+            "filename": "dataset/bad_randomness/old_blockhash.sol",
+            "message": "PredictTheBlockHashChallenge: Assertion may not hold: guesses_0[msg.sender].block == 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PredictTheBlockHashChallenge",
+            "filename": "dataset/bad_randomness/old_blockhash.sol",
+            "message": "PredictTheBlockHashChallenge: Assertion may not hold: msg.value == 1000000000000000000",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "PredictTheBlockHashChallenge",
+            "filename": "dataset/bad_randomness/old_blockhash.sol",
+            "message": "PredictTheBlockHashChallenge: Assertion may not hold: block.number > guesses_0[msg.sender].block",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

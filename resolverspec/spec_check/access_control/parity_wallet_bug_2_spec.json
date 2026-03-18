@@ -1,0 +1,74 @@
+{
+  "name": "Authorization Checks for WalletLibrary.initWallet/kill (JSON)",
+  "description": "Critical wallet initialization and kill paths should be owner-authorized.",
+  "intent": [
+    "precondition: ownerIndex[msg.sender] > 0 on critical entry points",
+    "detect missing or ineffective owner gating"
+  ],
+  "targets": [
+    {
+      "contract": "WalletLibrary",
+      "method": "initWallet",
+      "inject": {
+        "pre_reads": [
+          {
+            "field": "m_ownerIndex",
+            "as": "owner_index_before_spec",
+            "trace": "in"
+          }
+        ],
+        "asserts": [
+          {
+            "op": ">",
+            "left": {
+              "index": {
+                "base": {
+                  "var": "owner_index_before_spec"
+                },
+                "index": {
+                  "special": "msg.sender"
+                }
+              }
+            },
+            "right": {
+              "int": 0
+            }
+          }
+        ],
+        "effect_mode": "preserve"
+      }
+    },
+    {
+      "contract": "WalletLibrary",
+      "method": "kill",
+      "inject": {
+        "pre_reads": [
+          {
+            "field": "m_ownerIndex",
+            "as": "owner_index_before_kill_spec",
+            "trace": "in"
+          }
+        ],
+        "asserts": [
+          {
+            "op": ">",
+            "left": {
+              "index": {
+                "base": {
+                  "var": "owner_index_before_kill_spec"
+                },
+                "index": {
+                  "special": "msg.sender"
+                }
+              }
+            },
+            "right": {
+              "int": 0
+            }
+          }
+        ],
+        "effect_mode": "preserve"
+      }
+    }
+  ]
+}

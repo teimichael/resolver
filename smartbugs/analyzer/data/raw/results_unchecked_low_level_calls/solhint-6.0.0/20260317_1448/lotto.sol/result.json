@@ -1,0 +1,132 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 2,
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.18 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'Lotto'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'Lotto'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'Lotto'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @notice tag in variable 'payedOut'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in variable 'winner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "level": "warning",
+            "line": 13,
+            "message": "Missing @notice tag in variable 'winAmount'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Missing @notice tag in function 'sendToWinner'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Possible reentrancy vulnerabilities. Avoid state changes after transfer.",
+            "name": "reentrancy"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Missing @notice tag in function 'withdrawLeftOver'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 10,
+            "filename": "dataset/unchecked_low_level_calls/lotto.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Check result of \"send\" call",
+            "name": "check-send-result"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

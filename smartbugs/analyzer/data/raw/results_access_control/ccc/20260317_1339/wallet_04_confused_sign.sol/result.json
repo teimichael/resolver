@@ -1,0 +1,33 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "10",
+            "column_end": "37",
+            "filename": "dataset/access_control/wallet_04_confused_sign.sol",
+            "line": "31",
+            "line_end": "31",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "10",
+            "column_end": "37",
+            "filename": "dataset/access_control/wallet_04_confused_sign.sol",
+            "line": "31",
+            "line_end": "31",
+            "name": "Operation may lead to a denial of essential contract function."
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.transfer",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

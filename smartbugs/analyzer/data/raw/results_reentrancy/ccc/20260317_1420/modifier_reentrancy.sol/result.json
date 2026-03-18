@@ -1,0 +1,35 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "56",
+            "column_end": "88",
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "line": "21",
+            "line_end": "21",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "56",
+            "column_end": "88",
+            "filename": "dataset/reentrancy/modifier_reentrancy.sol",
+            "line": "21",
+            "line_end": "21",
+            "name": "Reentrancy Vulnerability"
+        }
+    ],
+    "infos": [
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.airDrop",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.encodePacked",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.supportsToken",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

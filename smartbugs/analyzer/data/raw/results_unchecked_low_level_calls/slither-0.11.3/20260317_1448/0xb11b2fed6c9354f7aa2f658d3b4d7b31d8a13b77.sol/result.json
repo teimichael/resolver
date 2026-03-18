@@ -1,0 +1,147 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+            "impact": "High",
+            "line": 19,
+            "message": "DepositProxy.Owner (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#19) shadows:\n\t- Proxy.Owner (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#10)\n",
+            "name": "shadowing-state"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "Proxy",
+            "filename": "dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+            "function": "proxy",
+            "impact": "Medium",
+            "line": 12,
+            "line_end": 15,
+            "message": "Proxy.proxy(address,bytes) (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#12-15) ignores return value by target.call.value(msg.value)(data) (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#14)\n",
+            "name": "unchecked-lowlevel"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "Proxy",
+            "filename": "dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+            "function": "transferOwner",
+            "impact": "Low",
+            "line": 11,
+            "message": "Proxy.transferOwner(address) (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#11) should emit an event for: \n\t- Owner = _owner (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#11) \n",
+            "name": "events-access"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+            "impact": "Low",
+            "line": 11,
+            "message": "Proxy.transferOwner(address)._owner (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#11) lacks a zero-check on :\n\t\t- Owner = _owner (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#11)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+            "impact": "Low",
+            "line": 12,
+            "message": "Proxy.proxy(address,bytes).target (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#12) lacks a zero-check on :\n\t\t- target.call.value(msg.value)(data) (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#14)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "High",
+            "contract": "Proxy",
+            "filename": "dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+            "function": "onlyOwner",
+            "impact": "Low",
+            "line": 10,
+            "message": "Modifier Proxy.onlyOwner() (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#10) does not always execute _; or revert\n",
+            "name": "incorrect-modifier"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.24 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData.\nIt is used by:\n\t- ^0.4.24 (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "contract": "Proxy",
+            "filename": "dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+            "function": "proxy",
+            "impact": "Informational",
+            "line": 12,
+            "line_end": 15,
+            "message": "Low level call in Proxy.proxy(address,bytes) (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#12-15):\n\t- target.call.value(msg.value)(data) (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#14)\n",
+            "name": "low-level-calls"
+        },
+        {
+            "confidence": "High",
+            "contract": "DepositProxy",
+            "filename": "dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+            "function": "Vault",
+            "impact": "Informational",
+            "line": 24,
+            "line_end": 29,
+            "message": "Function DepositProxy.Vault() (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#24-29) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+            "impact": "Informational",
+            "line": 20,
+            "message": "Variable DepositProxy.Deposits (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#20) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+            "impact": "Informational",
+            "line": 19,
+            "message": "Variable DepositProxy.Owner (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#19) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+            "impact": "Informational",
+            "line": 11,
+            "message": "Parameter Proxy.transferOwner(address)._owner (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#11) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+            "impact": "Informational",
+            "line": 10,
+            "message": "Variable Proxy.Owner (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#10) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "Proxy",
+            "filename": "dataset/unchecked_low_level_calls/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol",
+            "function": "proxy",
+            "impact": "Optimization",
+            "line": 12,
+            "line_end": 15,
+            "message": "proxy(address,bytes) should be declared external:\n\t- Proxy.proxy(address,bytes) (../sb/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol#12-15)\n",
+            "name": "external-function"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

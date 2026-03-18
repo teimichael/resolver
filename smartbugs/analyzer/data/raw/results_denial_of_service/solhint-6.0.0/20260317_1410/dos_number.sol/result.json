@@ -1,0 +1,252 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.25 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'DosNumber'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'DosNumber'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'DosNumber'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in function 'insertNnumbers'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @param tag in function 'insertNnumbers'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Mismatch in @param names for function 'insertNnumbers'. Expected: [value, numbers], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 29,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 40,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 32,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "GC: For [ i ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "GC: For [ array ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 19,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 22,
+            "message": "GC: For [ numElements ] variable, increment/decrement by 1 using: [ ++variable ] to save gas",
+            "name": "gas-increment-by-one"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Missing @notice tag in function 'clear'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 32,
+            "message": "Missing @notice tag in function 'clearDOS'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 35,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 36,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Missing @notice tag in function 'getLengthArray'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Missing @return tag in function 'getLengthArray'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Mismatch in @return count for function 'getLengthArray'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 51,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 44,
+            "message": "Missing @notice tag in function 'getRealLengthArray'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 44,
+            "message": "Missing @return tag in function 'getRealLengthArray'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 44,
+            "message": "Mismatch in @return count for function 'getRealLengthArray'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 55,
+            "filename": "dataset/denial_of_service/dos_number.sol",
+            "level": "warning",
+            "line": 44,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

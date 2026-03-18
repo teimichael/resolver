@@ -1,0 +1,224 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "impact": "High",
+            "line": 73,
+            "line_end": 97,
+            "message": "LogFile (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#73-97) contract sets array length with a user-controlled value:\n\t- History.push(LastMsg) (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#94)\n",
+            "name": "controlled-array-length"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "PRIVATE_ETH_CELL",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "function": "Collect",
+            "impact": "High",
+            "line": 47,
+            "line_end": 60,
+            "message": "Reentrancy in PRIVATE_ETH_CELL.Collect(uint256) (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#47-60):\n\tExternal calls:\n\t- msg.sender.call.value(_am)() (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#54)\n\tState variables written after the call(s):\n\t- balances[msg.sender] -= _am (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#56)\n\tPRIVATE_ETH_CELL.balances (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#11) can be used in cross function reentrancies:\n\t- PRIVATE_ETH_CELL.Collect(uint256) (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#47-60)\n\t- PRIVATE_ETH_CELL.Deposit() (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#39-45)\n\t- PRIVATE_ETH_CELL.balances (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#11)\n",
+            "name": "reentrancy-eth"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData\n\t- NestedArrayFunctionCallDecoder.\nIt is used by:\n\t- ^0.4.19 (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "contract": "PRIVATE_ETH_CELL",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "function": "Collect",
+            "impact": "Informational",
+            "line": 47,
+            "line_end": 60,
+            "message": "Low level call in PRIVATE_ETH_CELL.Collect(uint256) (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#47-60):\n\t- msg.sender.call.value(_am)() (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#54)\n",
+            "name": "low-level-calls"
+        },
+        {
+            "confidence": "High",
+            "contract": "PRIVATE_ETH_CELL",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "function": "SetMinSum",
+            "impact": "Informational",
+            "line": 19,
+            "line_end": 24,
+            "message": "Function PRIVATE_ETH_CELL.SetMinSum(uint256) (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#19-24) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "PRIVATE_ETH_CELL",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "function": "SetLogFile",
+            "impact": "Informational",
+            "line": 26,
+            "line_end": 31,
+            "message": "Function PRIVATE_ETH_CELL.SetLogFile(address) (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#26-31) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "PRIVATE_ETH_CELL",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "function": "Collect",
+            "impact": "Informational",
+            "line": 47,
+            "line_end": 60,
+            "message": "Function PRIVATE_ETH_CELL.Collect(uint256) (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#47-60) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "impact": "Informational",
+            "line": 19,
+            "message": "Parameter PRIVATE_ETH_CELL.SetMinSum(uint256)._val (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#19) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "impact": "Informational",
+            "line": 9,
+            "line_end": 69,
+            "message": "Contract PRIVATE_ETH_CELL (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#9-69) is not in CapWords\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "impact": "Informational",
+            "line": 87,
+            "message": "Parameter LogFile.AddMessage(address,uint256,string)._adr (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#87) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "impact": "Informational",
+            "line": 85,
+            "message": "Variable LogFile.LastMsg (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#85) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "impact": "Informational",
+            "line": 87,
+            "message": "Parameter LogFile.AddMessage(address,uint256,string)._val (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#87) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "impact": "Informational",
+            "line": 15,
+            "message": "Variable PRIVATE_ETH_CELL.Log (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#15) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "impact": "Informational",
+            "line": 13,
+            "message": "Variable PRIVATE_ETH_CELL.MinSum (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#13) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "impact": "Informational",
+            "line": 87,
+            "message": "Parameter LogFile.AddMessage(address,uint256,string)._data (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#87) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "impact": "Informational",
+            "line": 47,
+            "message": "Parameter PRIVATE_ETH_CELL.Collect(uint256)._am (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#47) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "PRIVATE_ETH_CELL",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "function": "Initialized",
+            "impact": "Informational",
+            "line": 33,
+            "line_end": 37,
+            "message": "Function PRIVATE_ETH_CELL.Initialized() (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#33-37) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "impact": "Informational",
+            "line": 83,
+            "message": "Variable LogFile.History (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#83) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "LogFile",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "function": "AddMessage",
+            "impact": "Informational",
+            "line": 87,
+            "line_end": 95,
+            "message": "Function LogFile.AddMessage(address,uint256,string) (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#87-95) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "impact": "Informational",
+            "line": 26,
+            "message": "Parameter PRIVATE_ETH_CELL.SetLogFile(address)._log (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#26) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "PRIVATE_ETH_CELL",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "function": "Deposit",
+            "impact": "Informational",
+            "line": 39,
+            "line_end": 45,
+            "message": "Function PRIVATE_ETH_CELL.Deposit() (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#39-45) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "LogFile",
+            "filename": "dataset/reentrancy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol",
+            "function": "AddMessage",
+            "impact": "Optimization",
+            "line": 87,
+            "line_end": 95,
+            "message": "AddMessage(address,uint256,string) should be declared external:\n\t- LogFile.AddMessage(address,uint256,string) (../sb/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol#87-95)\n",
+            "name": "external-function"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "14",
+            "column_end": "43",
+            "filename": "dataset/arithmetic/token.sol",
+            "line": "20",
+            "line_end": "20",
+            "name": "Result of expression can be over- or under-flown by external entity"
+        },
+        {
+            "column": "6",
+            "column_end": "36",
+            "filename": "dataset/arithmetic/token.sol",
+            "line": "22",
+            "line_end": "22",
+            "name": "Result of expression can be over- or under-flown by external entity"
+        },
+        {
+            "column": "6",
+            "column_end": "29",
+            "filename": "dataset/arithmetic/token.sol",
+            "line": "23",
+            "line_end": "23",
+            "name": "Result of expression can be over- or under-flown by external entity"
+        }
+    ],
+    "infos": [
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

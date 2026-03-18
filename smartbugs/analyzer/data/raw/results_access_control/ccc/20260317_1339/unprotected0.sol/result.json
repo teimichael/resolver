@@ -1,0 +1,24 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "6",
+            "column_end": "9",
+            "filename": "dataset/access_control/unprotected0.sol",
+            "line": "25",
+            "line_end": "29",
+            "name": "Non constructor function insufficiently restricts writes to to access control variables"
+        }
+    ],
+    "infos": [
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

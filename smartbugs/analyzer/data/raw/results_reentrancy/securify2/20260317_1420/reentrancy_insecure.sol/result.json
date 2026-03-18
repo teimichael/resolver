@@ -1,0 +1,17 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [
+        "exception (securify.staticanalysis.souffle.exceptions.SouffleError: Error during souffle execution:  )"
+    ],
+    "findings": [],
+    "infos": [
+        "pragma directive defines a prior version to 0.5.17. Changing pragma version to 0.5.17...."
+    ],
+    "parser": {
+        "id": "securify2",
+        "mode": "solidity",
+        "version": "2025-09-12"
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "EtherBank",
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "function": "withdrawBalance",
+            "message": "EtherBank.withdrawBalance: CEI violation: storage write to `userBalances` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "EtherBank",
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "function": "addToBalance",
+            "message": "EtherBank.addToBalance: Potential arithmetic overflow/underflow in storage write `userBalances` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

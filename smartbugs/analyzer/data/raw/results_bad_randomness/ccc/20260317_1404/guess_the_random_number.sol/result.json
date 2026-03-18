@@ -1,0 +1,42 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "69",
+            "column_end": "72",
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "line": "15",
+            "line_end": "15",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "50",
+            "column_end": "62",
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "line": "15",
+            "line_end": "15",
+            "name": "A deterministic or predictable value may be used as bad random number."
+        },
+        {
+            "column": "34",
+            "column_end": "67",
+            "filename": "dataset/bad_randomness/guess_the_random_number.sol",
+            "line": "15",
+            "line_end": "15",
+            "name": "A deterministic or predictable value may be used as bad random number."
+        }
+    ],
+    "infos": [
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.blockhash",
+        "Could not find the scope address needed to resolve the call address.transfer",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

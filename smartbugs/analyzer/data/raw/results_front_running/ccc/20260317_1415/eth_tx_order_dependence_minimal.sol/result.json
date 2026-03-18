@@ -1,0 +1,49 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "9",
+            "column_end": "36",
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "line": "31",
+            "line_end": "31",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "9",
+            "column_end": "31",
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "line": "23",
+            "line_end": "23",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "9",
+            "column_end": "31",
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "line": "23",
+            "line_end": "23",
+            "name": "Operation may lead to a denial of essential contract function."
+        },
+        {
+            "column": "9",
+            "column_end": "36",
+            "filename": "dataset/front_running/eth_tx_order_dependence_minimal.sol",
+            "line": "31",
+            "line_end": "31",
+            "name": "Operation may lead to a denial of essential contract function."
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.transfer",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

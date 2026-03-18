@@ -1,0 +1,26 @@
+{
+  "name": "DoS Policy for DosGas Critical Methods (JSON)",
+  "description": "Critical creditor-list management paths should not rely on heavy storage rewrite patterns under this policy.",
+  "intent": [
+    "policy: prohibit storage-write effects in the creditor list growth/reset methods",
+    "effect_mode=replace with empty effects surfaces gas-sensitive write behaviors"
+  ],
+  "targets": [
+    {
+      "contract": "DosGas",
+      "method": "addCreditors",
+      "inject": {
+        "declared_effects": [],
+        "effect_mode": "replace"
+      }
+    },
+    {
+      "contract": "DosGas",
+      "method": "emptyCreditors",
+      "inject": {
+        "declared_effects": [],
+        "effect_mode": "replace"
+      }
+    }
+  ]
+}

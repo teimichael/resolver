@@ -1,0 +1,49 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "13",
+            "column_end": "50",
+            "filename": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+            "line": "17",
+            "line_end": "17",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "23",
+            "column_end": "42",
+            "filename": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+            "line": "14",
+            "line_end": "14",
+            "name": "Result of expression can be over- or under-flown by external entity"
+        },
+        {
+            "column": "9",
+            "column_end": "11",
+            "filename": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+            "line": "15",
+            "line_end": "18",
+            "name": "Operation may lead to a denial of essential contract function."
+        },
+        {
+            "column": "13",
+            "column_end": "50",
+            "filename": "dataset/unchecked_low_level_calls/0xe894d54dca59cb53fe9cbc5155093605c7068220.sol",
+            "line": "17",
+            "line_end": "17",
+            "name": "Operation may lead to a denial of essential contract function."
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.call",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

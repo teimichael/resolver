@@ -1,0 +1,53 @@
+{
+  "name": "Owner Preservation for Missing.Constructor (JSON)",
+  "description": "Owner must remain unchanged by Constructor after deployment.",
+  "intent": [
+    "post: State_{Missing,owner}(pi_out, self) == State_{Missing,owner}(pi_in, self)",
+    "declared effect: rd(self, (Missing,owner))",
+    "disallowed by policy: wr(self, (Missing,owner))"
+  ],
+  "targets": [
+    {
+      "contract": "Missing",
+      "method": "Constructor",
+      "inject": {
+        "pre_reads": [
+          {
+            "field": "owner",
+            "as": "owner_before_spec",
+            "trace": "in"
+          }
+        ],
+        "post_reads": [
+          {
+            "field": "owner",
+            "as": "owner_after_spec",
+            "trace": "out"
+          }
+        ],
+        "asserts": [
+          {
+            "op": "==",
+            "left": {
+              "var": "owner_after_spec"
+            },
+            "right": {
+              "var": "owner_before_spec"
+            }
+          }
+        ],
+        "declared_effects": [
+          {
+            "kind": "read",
+            "addr": "this",
+            "field": {
+              "contract": "Missing",
+              "name": "owner"
+            }
+          }
+        ],
+        "effect_mode": "replace"
+      }
+    }
+  ]
+}

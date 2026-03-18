@@ -1,0 +1,32 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "27",
+            "column_end": "42",
+            "filename": "dataset/bad_randomness/random_number_generator.sol",
+            "line": "12",
+            "line_end": "12",
+            "name": "Miners can manipulate program execution by selecting when to include the timestamp"
+        },
+        {
+            "column": "25",
+            "column_end": "40",
+            "filename": "dataset/bad_randomness/random_number_generator.sol",
+            "line": "22",
+            "line_end": "22",
+            "name": "A deterministic or predictable value may be used as bad random number."
+        }
+    ],
+    "infos": [
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

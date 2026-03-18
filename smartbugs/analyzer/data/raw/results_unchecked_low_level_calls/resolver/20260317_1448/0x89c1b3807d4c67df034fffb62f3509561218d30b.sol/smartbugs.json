@@ -1,0 +1,50 @@
+{
+    "docker": {
+        "command": null,
+        "detach": true,
+        "entrypoint": "'/sb/bin/do_solidity.sh' '/sb/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol' '30' '/sb/bin' '0'",
+        "image": "smartbugs/resolver:latest",
+        "user": 0,
+        "volumes": {
+            "/tmp/tmp_u6m27l5": {
+                "bind": "/sb",
+                "mode": "rw"
+            }
+        }
+    },
+    "filename": "dataset/unchecked_low_level_calls/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol",
+    "platform": {
+        "cpu": "AMD EPYC 7B12",
+        "python": "3.12.3.final.0 (64 bit)",
+        "release": "6.14.0-1014-gcp",
+        "smartbugs": "2.0.16",
+        "system": "Linux",
+        "version": "#15~24.04.1-Ubuntu SMP Fri Jul 25 23:26:08 UTC 2025"
+    },
+    "result": {
+        "duration": 1.083493947982788,
+        "exit_code": 1,
+        "logs": "result.log",
+        "output": null,
+        "start": 1773760275.9765399
+    },
+    "runid": "20260317_1448",
+    "solc": "0.4.26",
+    "tool": {
+        "bin": "scripts",
+        "command": null,
+        "cpu_quota": null,
+        "entrypoint": "'$BIN/do_solidity.sh' '$FILENAME' '$TIMEOUT' '$BIN' '$MAIN'",
+        "id": "resolver",
+        "image": "smartbugs/resolver:latest",
+        "info": "ResolType is a refinement type system designed to verify smart contract properties, with a particular focus on cross-contract modularity, delegated execution, and relational postconditions.",
+        "mem_limit": null,
+        "mode": "solidity",
+        "name": "Resolver",
+        "origin": "local",
+        "output": null,
+        "parser": "parser.py",
+        "solc": true,
+        "version": "0.1.0"
+    }
+}

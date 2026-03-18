@@ -1,0 +1,57 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "contract": "Caller",
+            "filename": "dataset/unchecked_low_level_calls/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol",
+            "function": "callAddress",
+            "impact": "Medium",
+            "line": 10,
+            "line_end": 13,
+            "message": "Caller.callAddress(address) (../sb/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol#10-13) ignores return value by a.call() (../sb/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol#12)\n",
+            "name": "unchecked-lowlevel"
+        },
+        {
+            "confidence": "Medium",
+            "filename": "dataset/unchecked_low_level_calls/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol",
+            "impact": "Low",
+            "line": 10,
+            "message": "Caller.callAddress(address).a (../sb/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol#10) lacks a zero-check on :\n\t\t- a.call() (../sb/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol#12)\n",
+            "name": "missing-zero-check"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.10 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ExpExponentCleanup\n\t- NestedArrayFunctionCallDecoder\n\t- ZeroFunctionSelector\n\t- DelegateCallReturnValue\n\t- ECRecoverMalformedInput\n\t- SkipEmptyStringLiteral\n\t- ConstantOptimizerSubtraction.\nIt is used by:\n\t- ^0.4.10 (../sb/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/unchecked_low_level_calls/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "contract": "Caller",
+            "filename": "dataset/unchecked_low_level_calls/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol",
+            "function": "callAddress",
+            "impact": "Informational",
+            "line": 10,
+            "line_end": 13,
+            "message": "Low level call in Caller.callAddress(address) (../sb/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol#10-13):\n\t- a.call() (../sb/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol#12)\n",
+            "name": "low-level-calls"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

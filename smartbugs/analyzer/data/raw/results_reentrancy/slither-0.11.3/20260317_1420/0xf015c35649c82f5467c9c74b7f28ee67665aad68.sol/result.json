@@ -1,0 +1,221 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "confidence": "Medium",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "impact": "High",
+            "line": 62,
+            "line_end": 86,
+            "message": "Log (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#62-86) contract sets array length with a user-controlled value:\n\t- History.push(LastMsg) (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#83)\n",
+            "name": "controlled-array-length"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "MY_BANK",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "function": "Collect",
+            "impact": "High",
+            "line": 21,
+            "line_end": 35,
+            "message": "Reentrancy in MY_BANK.Collect(uint256) (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#21-35):\n\tExternal calls:\n\t- msg.sender.call.value(_am)() (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#29)\n\tState variables written after the call(s):\n\t- acc.balance -= _am (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#31)\n\tMY_BANK.Acc (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#50) can be used in cross function reentrancies:\n\t- MY_BANK.Acc (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#50)\n\t- MY_BANK.Collect(uint256) (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#21-35)\n\t- MY_BANK.Put(uint256) (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#11-19)\n",
+            "name": "reentrancy-eth"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "MY_BANK",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "function": "Collect",
+            "impact": "Low",
+            "line": 21,
+            "line_end": 35,
+            "message": "MY_BANK.Collect(uint256) (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#21-35) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- acc.balance >= MinSum && acc.balance >= _am && now > acc.unlockTime (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#26)\n",
+            "name": "timestamp"
+        },
+        {
+            "confidence": "Medium",
+            "contract": "MY_BANK",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "function": "Put",
+            "impact": "Low",
+            "line": 11,
+            "line_end": 19,
+            "message": "MY_BANK.Put(uint256) (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#11-19) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- _unlockTime > now (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#17)\n",
+            "name": "timestamp"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "impact": "Informational",
+            "line": 7,
+            "message": "Version constraint ^0.4.25 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x.\nIt is used by:\n\t- ^0.4.25 (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#7)\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "impact": "Informational",
+            "message": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+            "name": "solc-version"
+        },
+        {
+            "confidence": "High",
+            "contract": "MY_BANK",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "function": "Collect",
+            "impact": "Informational",
+            "line": 21,
+            "line_end": 35,
+            "message": "Low level call in MY_BANK.Collect(uint256) (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#21-35):\n\t- msg.sender.call.value(_am)() (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#29)\n",
+            "name": "low-level-calls"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "impact": "Informational",
+            "line": 72,
+            "message": "Variable Log.History (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#72) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "impact": "Informational",
+            "line": 74,
+            "message": "Variable Log.LastMsg (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#74) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "impact": "Informational",
+            "line": 21,
+            "message": "Parameter MY_BANK.Collect(uint256)._am (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#21) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "impact": "Informational",
+            "line": 9,
+            "line_end": 59,
+            "message": "Contract MY_BANK (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#9-59) is not in CapWords\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "impact": "Informational",
+            "line": 76,
+            "message": "Parameter Log.AddMessage(address,uint256,string)._adr (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#76) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "Log",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "function": "AddMessage",
+            "impact": "Informational",
+            "line": 76,
+            "line_end": 84,
+            "message": "Function Log.AddMessage(address,uint256,string) (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#76-84) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "impact": "Informational",
+            "line": 11,
+            "message": "Parameter MY_BANK.Put(uint256)._unlockTime (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#11) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "impact": "Informational",
+            "line": 50,
+            "message": "Variable MY_BANK.Acc (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#50) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "MY_BANK",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "function": "Collect",
+            "impact": "Informational",
+            "line": 21,
+            "line_end": 35,
+            "message": "Function MY_BANK.Collect(uint256) (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#21-35) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "impact": "Informational",
+            "line": 76,
+            "message": "Parameter Log.AddMessage(address,uint256,string)._data (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#76) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "impact": "Informational",
+            "line": 52,
+            "message": "Variable MY_BANK.LogFile (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#52) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "impact": "Informational",
+            "line": 54,
+            "message": "Variable MY_BANK.MinSum (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#54) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "contract": "MY_BANK",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "function": "Put",
+            "impact": "Informational",
+            "line": 11,
+            "line_end": 19,
+            "message": "Function MY_BANK.Put(uint256) (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#11-19) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "impact": "Informational",
+            "line": 76,
+            "message": "Parameter Log.AddMessage(address,uint256,string)._val (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#76) is not in mixedCase\n",
+            "name": "naming-convention"
+        },
+        {
+            "confidence": "High",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "impact": "Optimization",
+            "line": 54,
+            "message": "MY_BANK.MinSum (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#54) should be constant \n",
+            "name": "constable-states"
+        },
+        {
+            "confidence": "High",
+            "contract": "Log",
+            "filename": "dataset/reentrancy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol",
+            "function": "AddMessage",
+            "impact": "Optimization",
+            "line": 76,
+            "line_end": 84,
+            "message": "AddMessage(address,uint256,string) should be declared external:\n\t- Log.AddMessage(address,uint256,string) (../sb/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol#76-84)\n",
+            "name": "external-function"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "slither-0.11.3",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

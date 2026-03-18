@@ -1,0 +1,43 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "10",
+            "column_end": "29",
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "line": "109",
+            "line_end": "109",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "14",
+            "column_end": "46",
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "line": "141",
+            "line_end": "141",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "14",
+            "column_end": "46",
+            "filename": "dataset/unchecked_low_level_calls/etherpot_lotto.sol",
+            "line": "141",
+            "line_end": "141",
+            "name": "Reentrancy Vulnerability"
+        }
+    ],
+    "infos": [
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.blockhash",
+        "Could not find the scope address needed to resolve the call address.send",
+        "Could not find the scope var needed to resolve the call var.send",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

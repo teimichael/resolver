@@ -1,0 +1,228 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 2,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.11 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'MyToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'MyToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'MyToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in event 'Transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @param tag in event 'Transfer'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Mismatch in @param names for event 'Transfer'. Expected: [_from, _to, _value], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "GC: [_value] on Event [Transfer] could be Indexed",
+            "name": "gas-indexed-events"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in function 'MyToken'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Explicitly mark visibility in function (Set ignoreConstructors to true if using solidity >=0.7.0)",
+            "name": "func-visibility"
+        },
+        {
+            "column": 19,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Avoid to use tx.origin",
+            "name": "avoid-tx-origin"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Missing @notice tag in function 'sendCoin'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Missing @param tag in function 'sendCoin'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Mismatch in @param names for function 'sendCoin'. Expected: [to, amount], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Missing @return tag in function 'sendCoin'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Mismatch in @return names for function 'sendCoin'. Expected: [sufficient], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 36,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Missing @notice tag in function 'getBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Missing @param tag in function 'getBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Mismatch in @param names for function 'getBalance'. Expected: [addr], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Missing @return tag in function 'getBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Mismatch in @return count for function 'getBalance'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 57,
+            "filename": "dataset/short_addresses/short_address_example.sol",
+            "level": "warning",
+            "line": 26,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

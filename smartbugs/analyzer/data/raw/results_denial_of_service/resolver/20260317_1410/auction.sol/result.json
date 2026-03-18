@@ -1,0 +1,44 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "DosAuction",
+            "filename": "dataset/denial_of_service/auction.sol",
+            "function": "bid",
+            "message": "DosAuction.bid: CEI violation: storage write to `currentFrontrunner` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "DosAuction",
+            "filename": "dataset/denial_of_service/auction.sol",
+            "function": "bid",
+            "message": "DosAuction.bid: CEI violation: storage write to `currentBid` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "DosAuction",
+            "filename": "dataset/denial_of_service/auction.sol",
+            "message": "DosAuction: Assertion may not hold: msg.value > currentBid_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "DosAuction",
+            "filename": "dataset/denial_of_service/auction.sol",
+            "message": "DosAuction: Assertion may not hold: __call_send_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

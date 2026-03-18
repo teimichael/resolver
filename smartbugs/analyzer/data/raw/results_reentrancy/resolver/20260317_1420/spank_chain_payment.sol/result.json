@@ -1,0 +1,683 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "joinChannel",
+            "message": "LedgerChannel.joinChannel: CEI violation: storage write to `numChannels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "consensusCloseChannel",
+            "message": "LedgerChannel.consensusCloseChannel: CEI violation: storage write to `numChannels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "consensusCloseChannel",
+            "message": "LedgerChannel.consensusCloseChannel: CEI violation: storage write to `numChannels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "consensusCloseChannel",
+            "message": "LedgerChannel.consensusCloseChannel: CEI violation: storage write to `numChannels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "consensusCloseChannel",
+            "message": "LedgerChannel.consensusCloseChannel: CEI violation: storage write to `numChannels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "updateLCstate",
+            "message": "LedgerChannel.updateLCstate: CEI violation: storage write to `Channels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "updateLCstate",
+            "message": "LedgerChannel.updateLCstate: CEI violation: storage write to `Channels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "updateLCstate",
+            "message": "LedgerChannel.updateLCstate: CEI violation: storage write to `Channels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "updateLCstate",
+            "message": "LedgerChannel.updateLCstate: CEI violation: storage write to `Channels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "updateLCstate",
+            "message": "LedgerChannel.updateLCstate: CEI violation: storage write to `Channels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "updateLCstate",
+            "message": "LedgerChannel.updateLCstate: CEI violation: storage write to `Channels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "updateLCstate",
+            "message": "LedgerChannel.updateLCstate: CEI violation: storage write to `Channels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "updateLCstate",
+            "message": "LedgerChannel.updateLCstate: CEI violation: storage write to `Channels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "updateLCstate",
+            "message": "LedgerChannel.updateLCstate: CEI violation: storage write to `Channels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "updateLCstate",
+            "message": "LedgerChannel.updateLCstate: CEI violation: storage write to `Channels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "byzantineCloseChannel",
+            "message": "LedgerChannel.byzantineCloseChannel: CEI violation: storage write to `Channels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "byzantineCloseChannel",
+            "message": "LedgerChannel.byzantineCloseChannel: CEI violation: storage write to `Channels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "byzantineCloseChannel",
+            "message": "LedgerChannel.byzantineCloseChannel: CEI violation: storage write to `numChannels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "byzantineCloseChannel",
+            "message": "LedgerChannel.byzantineCloseChannel: CEI violation: storage write to `numChannels` occurs after external call",
+            "name": "cei_violation",
+            "severity": "high"
+        },
+        {
+            "contract": "ECTools",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "ECTools: Assertion may not hold: _hashedMsg_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ECTools",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "ECTools: Assertion may not hold: _addr_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ECTools",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "ECTools: Assertion may not hold: (len_0 % 2) == 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ECTools",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "ECTools: Assertion may not hold: true == false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ECTools",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "ECTools: Assertion may not hold: len_0 > 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ECTools",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "ECTools: Assertion may not hold: _startIndex_0 <= _endIndex_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "ECTools",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "ECTools: Assertion may not hold: _endIndex_0 <= strBytes_0.length",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "StandardToken",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "StandardToken: Assertion may not hold: balances_0[msg.sender] >= _value_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "StandardToken",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "StandardToken: Assertion may not hold: (balances_0[_from_0] >= _value_0 \u2227 allowed_0[_from_0][msg.sender] >= _value_0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "HumanStandardToken",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "HumanStandardToken: Assertion may not hold: __low_call_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: Channels_0[_lcID_0].partyAddresses[0] == 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: _partyI_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: (_balances_0[0] >= 0 \u2227 _balances_0[1] >= 0)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: msg.value == _balances_0[0]",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: __call_transferFrom_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: (msg.sender == Channels_0[_lcID_0].partyAddresses[0] \u2227 Channels_0[_lcID_0].isOpen == false)",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: now > Channels_0[_lcID_0].LCopenTimeout",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: __call_transfer_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: Channels_0[_lcID_0].isOpen == false",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: msg.sender == Channels_0[_lcID_0].partyAddresses[1]",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: msg.value == _balances_0[0]",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: __call_transferFrom_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: Channels_0[_lcID_0].isOpen == true",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: (recipient_0 == Channels_0[_lcID_0].partyAddresses[0] \u2228 recipient_0 == Channels_0[_lcID_0].partyAddresses[1])",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: __call_transferFrom_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: msg.value == _balance_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: __call_transferFrom_3 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: msg.value == _balance_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: Channels_0[_lcID_0].isOpen == true",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: totalEthDeposit_0 == (_balances_0[0] + _balances_0[1])",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: totalTokenDeposit_0 == (_balances_0[2] + _balances_0[3])",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: Channels_0[_lcID_0].partyAddresses[0] == __call_recoverSigner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: Channels_0[_lcID_0].partyAddresses[1] == __call_recoverSigner_1",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: __call_transfer_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: __call_transfer_1 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: channel_0.isOpen != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: channel_0.sequence < updateParams_0[0]",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: (channel_0.ethBalances[0] + channel_0.ethBalances[1]) >= (updateParams_0[2] + updateParams_0[3])",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: (channel_0.erc20Balances[0] + channel_0.erc20Balances[1]) >= (updateParams_0[4] + updateParams_0[5])",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: channel_0.updateLCtimeout > now",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: channel_0.partyAddresses[0] == __call_recoverSigner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: channel_0.partyAddresses[1] == __call_recoverSigner_1",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: Channels_0[_lcID_0].isOpen != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: \u00acvirtualChannels_0[_vcID_0].isClose != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: Channels_0[_lcID_0].updateLCtimeout < now",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: virtualChannels_0[_vcID_0].updateVCtimeout == 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: _partyA_0 == __call_recoverSigner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: __call__isContained == true",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: Channels_0[_lcID_0].isOpen != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: \u00acvirtualChannels_0[_vcID_0].isClose != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: virtualChannels_0[_vcID_0].sequence < updateSeq_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: (virtualChannels_0[_vcID_0].ethBalances[1] < updateBal_0[1] \u2227 virtualChannels_0[_vcID_0].erc20Balances[1] < updateBal_0[3])",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: (virtualChannels_0[_vcID_0].bond[0] == (updateBal_0[0] + updateBal_0[1]) \u2227 virtualChannels_0[_vcID_0].bond[1] == (updateBal_0[2] + updateBal_0[3]))",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: Channels_0[_lcID_0].updateLCtimeout < now",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: virtualChannels_0[_vcID_0].partyA == __call_recoverSigner_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: Channels_0[_lcID_0].isOpen != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: virtualChannels_0[_vcID_0].isInSettlementState != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: virtualChannels_0[_vcID_0].updateVCtimeout < now",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: \u00acvirtualChannels_0[_vcID_0].isClose != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: channel_0.isOpen != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: channel_0.isUpdateLCSettling == true",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: channel_0.numOpenVC == 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: channel_0.updateLCtimeout < now",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: possibleTotalEthBeforeDeposit_0 == totalEthDeposit_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: possibleTotalTokenBeforeDeposit_0 == totalTokenDeposit_0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: __call_transfer_0 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "message": "LedgerChannel: Assertion may not hold: __call_transfer_1 != 0",
+            "name": "assertion_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "StandardToken",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "transfer",
+            "message": "StandardToken.transfer: Potential arithmetic overflow/underflow in storage write `balances` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "StandardToken",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "transferFrom",
+            "message": "StandardToken.transferFrom: Potential arithmetic overflow/underflow in storage write `balances` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "StandardToken",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "transferFrom",
+            "message": "StandardToken.transferFrom: Potential arithmetic overflow/underflow in storage write `balances` (operators: +, -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "joinChannel",
+            "message": "LedgerChannel.joinChannel: Potential arithmetic overflow/underflow in storage write `numChannels` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "consensusCloseChannel",
+            "message": "LedgerChannel.consensusCloseChannel: Potential arithmetic overflow/underflow in storage write `numChannels` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "LedgerChannel",
+            "filename": "dataset/reentrancy/spank_chain_payment.sol",
+            "function": "byzantineCloseChannel",
+            "message": "LedgerChannel.byzantineCloseChannel: Potential arithmetic overflow/underflow in storage write `numChannels` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

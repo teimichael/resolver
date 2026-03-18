@@ -1,0 +1,116 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/front_running/FindThisHash.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.22 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/front_running/FindThisHash.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'FindThisHash'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/front_running/FindThisHash.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'FindThisHash'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/front_running/FindThisHash.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'FindThisHash'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/FindThisHash.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in variable 'hash'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/FindThisHash.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Constant name must be in capitalized SNAKE_CASE",
+            "name": "const-name-snakecase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/FindThisHash.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 34,
+            "filename": "dataset/front_running/FindThisHash.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Code contains empty blocks",
+            "name": "no-empty-blocks"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/FindThisHash.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in function 'solve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/FindThisHash.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @param tag in function 'solve'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/front_running/FindThisHash.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Mismatch in @param names for function 'solve'. Expected: [solution], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/front_running/FindThisHash.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 25,
+            "filename": "dataset/front_running/FindThisHash.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Use \"keccak256\" instead of deprecated \"sha3\"",
+            "name": "avoid-sha3"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

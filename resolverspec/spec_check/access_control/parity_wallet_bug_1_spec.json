@@ -1,0 +1,42 @@
+{
+  "name": "Authorization Check for WalletLibrary.initWallet (JSON)",
+  "description": "initWallet should only be callable by an already authorized owner context.",
+  "intent": [
+    "precondition: ownerIndex[msg.sender] > 0",
+    "detect missing initialization-time access control"
+  ],
+  "targets": [
+    {
+      "contract": "WalletLibrary",
+      "method": "initWallet",
+      "inject": {
+        "pre_reads": [
+          {
+            "field": "m_ownerIndex",
+            "as": "owner_index_before_spec",
+            "trace": "in"
+          }
+        ],
+        "asserts": [
+          {
+            "op": ">",
+            "left": {
+              "index": {
+                "base": {
+                  "var": "owner_index_before_spec"
+                },
+                "index": {
+                  "special": "msg.sender"
+                }
+              }
+            },
+            "right": {
+              "int": 0
+            }
+          }
+        ],
+        "effect_mode": "preserve"
+      }
+    }
+  ]
+}

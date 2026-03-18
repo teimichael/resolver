@@ -1,0 +1,172 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.15 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'Reentrance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'Reentrance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'Reentrance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in function 'getBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @param tag in function 'getBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Mismatch in @param names for function 'getBalance'. Expected: [u], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @return tag in function 'getBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Mismatch in @return count for function 'getBalance'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 54,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Missing @notice tag in function 'addToBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @notice tag in function 'withdrawBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 6,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 17,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 24,
+            "message": "Avoid to use \".call.value()()\"",
+            "name": "avoid-call-value"
+        },
+        {
+            "column": 14,
+            "filename": "dataset/reentrancy/reentrancy_simple.sol",
+            "level": "warning",
+            "line": 25,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

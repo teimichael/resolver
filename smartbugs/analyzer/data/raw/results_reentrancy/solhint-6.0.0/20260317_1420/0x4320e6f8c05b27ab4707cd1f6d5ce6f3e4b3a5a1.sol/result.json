@@ -1,0 +1,468 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 8,
+            "message": "Found more than One contract per file. 2 contracts found!",
+            "name": "one-contract-per-file"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "error",
+            "line": 8,
+            "message": "Compiler version ^0.4.19 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @title tag in contract 'ACCURAL_DEPOSIT'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @author tag in contract 'ACCURAL_DEPOSIT'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in contract 'ACCURAL_DEPOSIT'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Contract, Structs and Enums should be in CapWords",
+            "name": "contract-name-capwords"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Missing @notice tag in variable 'balances'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in variable 'MinSum'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Variable name must be in mixedCase MinSum",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 16,
+            "message": "Variable name must be in mixedCase Log",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @notice tag in function 'SetMinSum'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Missing @param tag in function 'SetMinSum'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Mismatch in @param names for function 'SetMinSum'. Expected: [_val], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Function name must be in mixedCase",
+            "name": "func-name-mixedcase"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 20,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 23,
+            "message": "Provide an error message for revert",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Missing @notice tag in function 'SetLogFile'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Missing @param tag in function 'SetLogFile'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Mismatch in @param names for function 'SetLogFile'. Expected: [_log], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 27,
+            "message": "Function name must be in mixedCase",
+            "name": "func-name-mixedcase"
+        },
+        {
+            "column": 24,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 30,
+            "message": "Provide an error message for revert",
+            "name": "reason-string"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Missing @notice tag in function 'Initialized'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 34,
+            "message": "Function name must be in mixedCase",
+            "name": "func-name-mixedcase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Missing @notice tag in function 'Deposit'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 40,
+            "message": "Function name must be in mixedCase",
+            "name": "func-name-mixedcase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Missing @notice tag in function 'Collect'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Missing @param tag in function 'Collect'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Mismatch in @param names for function 'Collect'. Expected: [_am], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Function name must be in mixedCase",
+            "name": "func-name-mixedcase"
+        },
+        {
+            "column": 22,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 48,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 12,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 52,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 44,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 52,
+            "message": "GC: Non strict inequality found. Try converting to a strict one",
+            "name": "gas-strict-inequalities"
+        },
+        {
+            "column": 16,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 55,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 16,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 55,
+            "message": "Avoid to use \".call.value()()\"",
+            "name": "avoid-call-value"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 63,
+            "message": "Missing @notice tag in function '<anonymous>'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 74,
+            "message": "Missing @title tag in contract 'LogFile'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 74,
+            "message": "Missing @author tag in contract 'LogFile'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 74,
+            "message": "Missing @notice tag in contract 'LogFile'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 76,
+            "message": "GC: For [ Message ] struct, packing seems inefficient. Try rearranging to achieve 32bytes slots",
+            "name": "gas-struct-packing"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 78,
+            "message": "Variable name must be in mixedCase Sender",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 79,
+            "message": "Variable name must be in mixedCase Data",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 80,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 80,
+            "message": "Variable name must be in mixedCase Val",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 81,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 81,
+            "message": "Variable name must be in mixedCase Time",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 84,
+            "message": "Missing @notice tag in variable 'History'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 84,
+            "message": "Variable name must be in mixedCase History",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 86,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 86,
+            "message": "Variable name must be in mixedCase LastMsg",
+            "name": "var-name-mixedcase"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 88,
+            "message": "Missing @notice tag in function 'AddMessage'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 88,
+            "message": "Missing @param tag in function 'AddMessage'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 88,
+            "message": "Mismatch in @param names for function 'AddMessage'. Expected: [_adr, _val, _data], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 88,
+            "message": "Function name must be in mixedCase",
+            "name": "func-name-mixedcase"
+        },
+        {
+            "column": 38,
+            "filename": "dataset/reentrancy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol",
+            "level": "warning",
+            "line": 88,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

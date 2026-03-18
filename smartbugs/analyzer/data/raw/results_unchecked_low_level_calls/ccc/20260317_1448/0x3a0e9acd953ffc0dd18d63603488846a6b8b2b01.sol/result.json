@@ -1,0 +1,58 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [
+        {
+            "column": "17",
+            "column_end": "39",
+            "filename": "dataset/unchecked_low_level_calls/0x3a0e9acd953ffc0dd18d63603488846a6b8b2b01.sol",
+            "line": "97",
+            "line_end": "97",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "9",
+            "column_end": "72",
+            "filename": "dataset/unchecked_low_level_calls/0x3a0e9acd953ffc0dd18d63603488846a6b8b2b01.sol",
+            "line": "44",
+            "line_end": "44",
+            "name": "Missing Check of Return Value from external Call"
+        },
+        {
+            "column": "5",
+            "column_end": "6",
+            "filename": "dataset/unchecked_low_level_calls/0x3a0e9acd953ffc0dd18d63603488846a6b8b2b01.sol",
+            "line": "54",
+            "line_end": "60",
+            "name": "Non constructor function insufficiently restricts writes to to access control variables"
+        },
+        {
+            "column": "17",
+            "column_end": "39",
+            "filename": "dataset/unchecked_low_level_calls/0x3a0e9acd953ffc0dd18d63603488846a6b8b2b01.sol",
+            "line": "97",
+            "line_end": "97",
+            "name": "Reentrancy Vulnerability"
+        },
+        {
+            "column": "13",
+            "column_end": "43",
+            "filename": "dataset/unchecked_low_level_calls/0x3a0e9acd953ffc0dd18d63603488846a6b8b2b01.sol",
+            "line": "72",
+            "line_end": "72",
+            "name": "Result of expression can be over- or under-flown by external entity"
+        }
+    ],
+    "infos": [
+        "Could not find the scope address needed to resolve the call address.call",
+        "Could not find the scope address needed to resolve the call address.value",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

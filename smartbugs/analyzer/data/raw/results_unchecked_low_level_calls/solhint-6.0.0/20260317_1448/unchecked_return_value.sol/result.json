@@ -1,0 +1,116 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/unchecked_return_value.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version 0.4.25 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/unchecked_return_value.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @title tag in contract 'ReturnValue'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/unchecked_return_value.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @author tag in contract 'ReturnValue'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/unchecked_low_level_calls/unchecked_return_value.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Missing @notice tag in contract 'ReturnValue'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/unchecked_return_value.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @notice tag in function 'callchecked'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/unchecked_return_value.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Missing @param tag in function 'callchecked'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/unchecked_return_value.sol",
+            "level": "warning",
+            "line": 11,
+            "message": "Mismatch in @param names for function 'callchecked'. Expected: [callee], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/unchecked_return_value.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Provide an error message for require",
+            "name": "reason-string"
+        },
+        {
+            "column": 13,
+            "filename": "dataset/unchecked_low_level_calls/unchecked_return_value.sol",
+            "level": "warning",
+            "line": 12,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/unchecked_return_value.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @notice tag in function 'callnotchecked'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/unchecked_return_value.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Missing @param tag in function 'callnotchecked'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/unchecked_low_level_calls/unchecked_return_value.sol",
+            "level": "warning",
+            "line": 15,
+            "message": "Mismatch in @param names for function 'callnotchecked'. Expected: [callee], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/unchecked_low_level_calls/unchecked_return_value.sol",
+            "level": "warning",
+            "line": 17,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}

@@ -1,0 +1,76 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "contract": "WalletLibrary",
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "function": "initMultiowned",
+            "message": "WalletLibrary.initMultiowned: Potential arithmetic overflow/underflow in storage write `m_numOwners` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "WalletLibrary",
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "function": "initMultiowned",
+            "message": "WalletLibrary.initMultiowned: Potential arithmetic overflow/underflow in storage write `m_owners` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "WalletLibrary",
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "function": "initMultiowned",
+            "message": "WalletLibrary.initMultiowned: Potential arithmetic overflow/underflow in storage write `m_ownerIndex` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "WalletLibrary",
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "function": "addOwner",
+            "message": "WalletLibrary.addOwner: Potential arithmetic overflow/underflow in storage write `m_numOwners` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "WalletLibrary",
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "function": "addOwner",
+            "message": "WalletLibrary.addOwner: Potential arithmetic overflow/underflow in storage write `m_owners` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "WalletLibrary",
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "function": "addOwner",
+            "message": "WalletLibrary.addOwner: Potential arithmetic overflow/underflow in storage write `m_ownerIndex` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "WalletLibrary",
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "function": "reorganizeOwners",
+            "message": "WalletLibrary.reorganizeOwners: Potential arithmetic overflow/underflow in storage write `m_numOwners` (operators: -)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        },
+        {
+            "contract": "WalletLibrary",
+            "filename": "dataset/access_control/parity_wallet_bug_1.sol",
+            "function": "underLimit",
+            "message": "WalletLibrary.underLimit: Potential arithmetic overflow/underflow in storage write `m_spentToday` (operators: +)",
+            "name": "arithmetic_warning",
+            "severity": "medium"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "resolver",
+        "mode": "solidity",
+        "version": "2026/03/14"
+    }
+}

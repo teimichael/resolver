@@ -1,0 +1,180 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "error",
+            "line": 7,
+            "message": "Compiler version ^0.4.0 does not satisfy the ^0.8.24 semver requirement",
+            "name": "compiler-version"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 8,
+            "message": "Missing @title tag in contract 'EtherBank'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 8,
+            "message": "Missing @author tag in contract 'EtherBank'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 1,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 8,
+            "message": "Missing @notice tag in contract 'EtherBank'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Explicitly mark visibility of state",
+            "name": "state-visibility"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 9,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @notice tag in function 'getBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @param tag in function 'getBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Mismatch in @param names for function 'getBalance'. Expected: [user], Found: []",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Missing @return tag in function 'getBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Mismatch in @return count for function 'getBalance'. Expected: 1, Found: 0",
+            "name": "use-natspec"
+        },
+        {
+            "column": 5,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 56,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 10,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Missing @notice tag in function 'addToBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 14,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Missing @notice tag in function 'withdrawBalance'",
+            "name": "use-natspec"
+        },
+        {
+            "column": 2,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 18,
+            "message": "Explicitly mark visibility in function",
+            "name": "func-visibility"
+        },
+        {
+            "column": 3,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 19,
+            "message": "Rule is set with explicit type [var/s: uint]",
+            "name": "explicit-types"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Avoid to use low level calls.",
+            "name": "avoid-low-level-calls"
+        },
+        {
+            "column": 9,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "Avoid to use \".call.value()()\"",
+            "name": "avoid-call-value"
+        },
+        {
+            "column": 55,
+            "filename": "dataset/reentrancy/etherbank.sol",
+            "level": "warning",
+            "line": 21,
+            "message": "\"throw\" is deprecated, avoid to use it",
+            "name": "avoid-throw"
+        }
+    ],
+    "infos": [],
+    "parser": {
+        "id": "solhint-6.0.0",
+        "mode": "solidity",
+        "version": "2025/09/14"
+    }
+}
